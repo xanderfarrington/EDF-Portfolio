@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-28T14:54:11+00:00",
+  "last_updated": "2026-11-28T22:20:26+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 149,
-      "new_mentions_this_run": 1,
+      "new_mentions_this_run": 8,
       "latest_mention": {
         "id": "e04332a97328ab8f",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - Stock Titan",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 777,
+      "count": 778,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "c02f96823a522b44",
-        "title": "Alabama Power files for $160M rate cut starting in January - The Cullman Tribune",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd1d3RTA1R21CejcyYjZrWXJkdHVvY3pXcUt5NEZDLUNTZktRaEQybG5xaS1BN2VzeUhRUmxkeGNRdml5R09tSkFXYnZrbE1rdEViWlZnYUgtelBtbjduaERiLUhpSFhySTEzcFdxUHRaSnhUSHFVV21KeHRXZFlWQUdNX016SWQ0d19XaU8yeUEtR3lwb3VQbVJPdGF2cFpZSUE?oc=5",
+        "id": "cb071ab6c51fadef",
+        "title": "alabama power - The Georgia Virtue",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMFBwSTQ2STh0cjVhd214R2YxTWI3X1o1ZXZUeW4tTFJtdkk3ZkJua1Nvd2g0YUxNWDVvOHFUcTY1V1RUU1BfTVI5UFhqSkRNeEY5MVI3aWNjdlAxTjRBeXYydmhWWUNIakpvaFoyNUdDZmpVSFpjWG5IN3RmQXVaNE5IcDRtTkRXbFktSTRxLUJXQjN5YkR1TGFQaDBXS0dWamlDSkUwWnlJUTEyaWM2aUljZ2dtbFNvNDJUQVQ0WkgxRTkxeXh1Ui02LVRZbVE?oc=5",
         "domain": "news.google.com",
-        "source": "The Cullman Tribune",
+        "source": "The Georgia Virtue",
         "language": "English",
-        "published_at": "2026-11-27T15:29:29+00:00",
-        "summary": "Alabama Power files for $160M rate cut starting in January The Cullman Tribune",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQd1d3RTA1R21CejcyYjZrWXJkdHVvY3pXcUt5NEZDLUNTZktRaEQybG5xaS1BN2VzeUhRUmxkeGNRdml5R09tSkFXYnZrbE1rdEViWlZnYUgtelBtbjduaERiLUhpSFhySTEzcFdxUHRaSnhUSHFVV21KeHRXZFlWQUdNX016SWQ0d19XaU8yeUEtR3lwb3VQbVJPdGF2cFpZSUE?oc=5\" target=\"_blank\">Alabama Power files for $160M rate cut starting in January</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Cullman Tribune</font>",
+        "published_at": "2026-11-28T13:02:48+00:00",
+        "summary": "alabama power The Georgia Virtue",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQMFBwSTQ2STh0cjVhd214R2YxTWI3X1o1ZXZUeW4tTFJtdkk3ZkJua1Nvd2g0YUxNWDVvOHFUcTY1V1RUU1BfTVI5UFhqSkRNeEY5MVI3aWNjdlAxTjRBeXYydmhWWUNIakpvaFoyNUdDZmpVSFpjWG5IN3RmQXVaNE5IcDRtTkRXbFktSTRxLUJXQjN5YkR1TGFQaDBXS0dWamlDSkUwWnlJUTEyaWM2aUljZ2dtbFNvNDJUQVQ0WkgxRTkxeXh1Ui02LVRZbVE?oc=5\" target=\"_blank\">alabama power</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Georgia Virtue</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-11-27T22:26:46+00:00"
+        "collected_at": "2026-11-28T22:19:59+00:00"
       }
     },
     {
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1085,
-      "new_mentions_this_run": 24,
+      "count": 1086,
+      "new_mentions_this_run": 6,
       "latest_mention": {
-        "id": "55dd8bfce79820c0",
-        "title": "Advocates Call to End Georgia’s Reliance on Coal - Southern Alliance for Clean Energy",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQUZabkFzNWdGNENHdHpGc2c4SlA5RC1NZDZfeGRBRDBTMVVDX1FmdGIxdTYtZzdIdnhDQVk3ODItN25WdXdERFRhbXJkR3VBUDJORTRwdGxORl8yYUFVSEdRR1hIcE5aRF9GZmozSnIxZHhLbkRITkhLVTNMWFV0M2V2aw?oc=5",
+        "id": "9ff0fa0d4965ca34",
+        "title": "Georgia Power turns to advanced drones as winter storms threaten electricity supply - The Cool Down",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQngzZXdQUkdxeGl4N2lBVDAyTVRMRV9udVpMdllrUXVEMnFEenQ5VEgtclB5QmpySU81Wld4RWNzN0s1QU9LQnJodm5vdC1xNWM4RFdiUWJrMDhUYkNjcGQwakxfbUphdHZlNVhxNjNYOFdDRjhvV1hVdGd5U28wQWkxQ005QQ?oc=5",
         "domain": "news.google.com",
-        "source": "Southern Alliance for Clean Energy",
+        "source": "The Cool Down",
         "language": "English",
-        "published_at": "2026-11-25T21:59:50+00:00",
-        "summary": "Advocates Call to End Georgia’s Reliance on Coal Southern Alliance for Clean Energy",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPQUZabkFzNWdGNENHdHpGc2c4SlA5RC1NZDZfeGRBRDBTMVVDX1FmdGIxdTYtZzdIdnhDQVk3ODItN25WdXdERFRhbXJkR3VBUDJORTRwdGxORl8yYUFVSEdRR1hIcE5aRF9GZmozSnIxZHhLbkRITkhLVTNMWFV0M2V2aw?oc=5\" target=\"_blank\">Advocates Call to End Georgia’s Reliance on Coal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Southern Alliance for Clean Energy</font>",
+        "published_at": "2026-11-28T15:29:00+00:00",
+        "summary": "Georgia Power turns to advanced drones as winter storms threaten electricity supply The Cool Down",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQQngzZXdQUkdxeGl4N2lBVDAyTVRMRV9udVpMdllrUXVEMnFEenQ5VEgtclB5QmpySU81Wld4RWNzN0s1QU9LQnJodm5vdC1xNWM4RFdiUWJrMDhUYkNjcGQwakxfbUphdHZlNVhxNjNYOFdDRjhvV1hVdGd5U28wQWkxQ005QQ?oc=5\" target=\"_blank\">Georgia Power turns to advanced drones as winter storms threaten electricity supply</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Cool Down</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-11-26T10:19:17+00:00"
+        "collected_at": "2026-11-28T22:20:15+00:00"
       }
     },
     {

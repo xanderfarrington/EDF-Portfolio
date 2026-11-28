@@ -2,10 +2,24 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-11-28T14:53:44+00:00",
+  "last_updated": "2026-11-28T22:19:59+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 777,
+  "count": 778,
   "mentions": [
+    {
+      "id": "cb071ab6c51fadef",
+      "title": "alabama power - The Georgia Virtue",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMFBwSTQ2STh0cjVhd214R2YxTWI3X1o1ZXZUeW4tTFJtdkk3ZkJua1Nvd2g0YUxNWDVvOHFUcTY1V1RUU1BfTVI5UFhqSkRNeEY5MVI3aWNjdlAxTjRBeXYydmhWWUNIakpvaFoyNUdDZmpVSFpjWG5IN3RmQXVaNE5IcDRtTkRXbFktSTRxLUJXQjN5YkR1TGFQaDBXS0dWamlDSkUwWnlJUTEyaWM2aUljZ2dtbFNvNDJUQVQ0WkgxRTkxeXh1Ui02LVRZbVE?oc=5",
+      "domain": "news.google.com",
+      "source": "The Georgia Virtue",
+      "language": "English",
+      "published_at": "2026-11-28T13:02:48+00:00",
+      "summary": "alabama power The Georgia Virtue",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQMFBwSTQ2STh0cjVhd214R2YxTWI3X1o1ZXZUeW4tTFJtdkk3ZkJua1Nvd2g0YUxNWDVvOHFUcTY1V1RUU1BfTVI5UFhqSkRNeEY5MVI3aWNjdlAxTjRBeXYydmhWWUNIakpvaFoyNUdDZmpVSFpjWG5IN3RmQXVaNE5IcDRtTkRXbFktSTRxLUJXQjN5YkR1TGFQaDBXS0dWamlDSkUwWnlJUTEyaWM2aUljZ2dtbFNvNDJUQVQ0WkgxRTkxeXh1Ui02LVRZbVE?oc=5\" target=\"_blank\">alabama power</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Georgia Virtue</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-11-28T22:19:59+00:00"
+    },
     {
       "id": "c02f96823a522b44",
       "title": "Alabama Power files for $160M rate cut starting in January - The Cullman Tribune",
