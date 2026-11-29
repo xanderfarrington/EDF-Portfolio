@@ -2,9 +2,9 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-11-29T14:53:05+00:00",
+  "last_updated": "2026-11-29T22:24:56+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 780,
+  "count": 781,
   "mentions": [
     {
       "id": "cb071ab6c51fadef",
@@ -1027,6 +1027,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-11-20T18:12:07+00:00"
+    },
+    {
+      "id": "f9add0bfef91f740",
+      "title": "Potential Alabama Power rate reduction - WBRC 6 News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUxuMC15eDlYaGhxOFlqXzNTTDRHSjBBWVNDNi12bmdsaE1qZE13QXZpRi1YdU9vZHpEWGEzTXdTUFY5eTl4bTktV0Q1Y2lwMTJaQWhpdEdEa0RodXdtaGEyN1NmT3M3aUdidXZVZDg1X0dIMFh5UnlpYS1yVndETldrcw?oc=5",
+      "domain": "news.google.com",
+      "source": "WBRC 6 News",
+      "language": "English",
+      "published_at": "2026-11-20T08:00:00+00:00",
+      "summary": "Potential Alabama Power rate reduction WBRC 6 News",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUxuMC15eDlYaGhxOFlqXzNTTDRHSjBBWVNDNi12bmdsaE1qZE13QXZpRi1YdU9vZHpEWGEzTXdTUFY5eTl4bTktV0Q1Y2lwMTJaQWhpdEdEa0RodXdtaGEyN1NmT3M3aUdidXZVZDg1X0dIMFh5UnlpYS1yVndETldrcw?oc=5\" target=\"_blank\">Potential Alabama Power rate reduction</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WBRC 6 News</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-11-29T22:24:56+00:00"
     },
     {
       "id": "3aeec95d98c9e777",
