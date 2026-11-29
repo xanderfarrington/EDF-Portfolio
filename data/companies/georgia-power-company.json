@@ -2,9 +2,9 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-11-29T05:01:28+00:00",
+  "last_updated": "2026-11-29T14:53:22+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1086,
+  "count": 1087,
   "mentions": [
     {
       "id": "9ff0fa0d4965ca34",
@@ -19,6 +19,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-11-28T22:20:15+00:00"
+    },
+    {
+      "id": "3fbc9b0654cf4f54",
+      "title": "Georgia Power turns to advanced drones as winter storms threaten electricity supply - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd0liWGt2UTZuekVwZnlRQU9jRDh0X3FJbGVSa0czclZpVm9oQ0RCeFBaWnExb3ZzRmc4b2Z0VHFWSzVwT24xaUczZXVxSWNlQnNxbFUwaU9UTmdHRE5SS29rMzRwaXFubXJBbFRmbXJUSVllV3NfVUowLUhZYk5Ucm0xQ0Zwdzd3Q0dWaFRvdEhxbWJYZmpsR1R6VVllcUw4?oc=5",
+      "domain": "news.google.com",
+      "source": "Yahoo",
+      "language": "English",
+      "published_at": "2026-11-28T15:29:00+00:00",
+      "summary": "Georgia Power turns to advanced drones as winter storms threaten electricity supply Yahoo",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNd0liWGt2UTZuekVwZnlRQU9jRDh0X3FJbGVSa0czclZpVm9oQ0RCeFBaWnExb3ZzRmc4b2Z0VHFWSzVwT24xaUczZXVxSWNlQnNxbFUwaU9UTmdHRE5SS29rMzRwaXFubXJBbFRmbXJUSVllV3NfVUowLUhZYk5Ucm0xQ0Zwdzd3Q0dWaFRvdEhxbWJYZmpsR1R6VVllcUw4?oc=5\" target=\"_blank\">Georgia Power turns to advanced drones as winter storms threaten electricity supply</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-11-29T14:53:22+00:00"
     },
     {
       "id": "55dd8bfce79820c0",
