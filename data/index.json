@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-28T22:20:26+00:00",
+  "last_updated": "2026-11-29T05:01:38+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 149,
-      "new_mentions_this_run": 8,
+      "new_mentions_this_run": 1,
       "latest_mention": {
         "id": "e04332a97328ab8f",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - Stock Titan",
@@ -26,7 +26,7 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 778,
+      "count": 780,
       "new_mentions_this_run": 25,
       "latest_mention": {
         "id": "cb071ab6c51fadef",
@@ -90,7 +90,7 @@
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
       "count": 1086,
-      "new_mentions_this_run": 6,
+      "new_mentions_this_run": 24,
       "latest_mention": {
         "id": "9ff0fa0d4965ca34",
         "title": "Georgia Power turns to advanced drones as winter storms threaten electricity supply - The Cool Down",
@@ -111,7 +111,7 @@
       "slug": "energy-dominance-financing",
       "file": "data/companies/energy-dominance-financing.json",
       "count": 77,
-      "new_mentions_this_run": 5,
+      "new_mentions_this_run": 0,
       "latest_mention": {
         "id": "6fafa278a3b282d6",
         "title": "Bridging Regional Grids: DOE's Energy Dominance Financing Commits $2.8B for 106-Mile Wyoming Intertie Transmission Project - TD World",

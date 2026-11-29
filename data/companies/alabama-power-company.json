@@ -2,9 +2,9 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-11-28T22:19:59+00:00",
+  "last_updated": "2026-11-29T05:01:11+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 778,
+  "count": 780,
   "mentions": [
     {
       "id": "cb071ab6c51fadef",
@@ -343,6 +343,20 @@
       "collected_at": "2026-11-24T01:27:17+00:00"
     },
     {
+      "id": "830d3506aae3ef5a",
+      "title": "What Alabama Power’s rate cut means for two families - WVTM Channel 13",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSzZDQXd3SVBsSlRqMjgtUm9nU05PVVlQLTEtbzE3cDhpWGYxRGZTVHNtbVQ3SDVMR05QcjVEV3U0WmNGTGN0Z3p6RERFSEZNcUQ1RnNrOFktbDNBTUV4SERxMXZXR3NzeWd3NXRJTkFzNHVGSEo0Ylpqc0RsTkNBeDlJTEU2andoZ054NVVsdjhLNXJ1YlJwcGdzb1RiS2RMUUlkNTN2cjdGcXJEWlhCV182Q3g?oc=5",
+      "domain": "news.google.com",
+      "source": "WVTM Channel 13",
+      "language": "English",
+      "published_at": "2026-11-23T21:18:00+00:00",
+      "summary": "What Alabama Power’s rate cut means for two families WVTM Channel 13",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPSzZDQXd3SVBsSlRqMjgtUm9nU05PVVlQLTEtbzE3cDhpWGYxRGZTVHNtbVQ3SDVMR05QcjVEV3U0WmNGTGN0Z3p6RERFSEZNcUQ1RnNrOFktbDNBTUV4SERxMXZXR3NzeWd3NXRJTkFzNHVGSEo0Ylpqc0RsTkNBeDlJTEU2andoZ054NVVsdjhLNXJ1YlJwcGdzb1RiS2RMUUlkNTN2cjdGcXJEWlhCV182Q3g?oc=5\" target=\"_blank\">What Alabama Power’s rate cut means for two families</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WVTM Channel 13</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-11-29T05:01:11+00:00"
+    },
+    {
       "id": "c2ed90f2dbad59c3",
       "title": "Alabama Power opens Walker County facility - The Business Journals",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPakk0VG9iakZOLVgwbVhXSXhwSkRyaU1ZcXB5d2QyMnFRR3V6enpWUDV3bFRHYWdWeFpMVUhLelRBMDA5dF84QzJIVGtJVkNncWZ6cnE0OXZ6aDBGVUdEOVN1LWZfRkliZ2VBWldIdVZVS2VfMUVHNWY1dlZnNVd1b2M4NTBJQ3FWd3MyUklyN0o2WS1aNG9aREVLM1Y?oc=5",
@@ -355,6 +369,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-11-24T01:27:17+00:00"
+    },
+    {
+      "id": "5de02ed9bed81003",
+      "title": "Alabama Power rate cut amounts to about $4 a month - Black Belt News Network",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZFpZLXFiYVlOeHZqNDVRZGhFZHBsMWNkazYxU25NcFIxaVNKVUIzbUNvMlRfNjRWUnRGSFhEQklabVpmdE15bktsXzFsSXFvYTdLZ2x4d3kzWWwyS2tCdWlaLUJwaVJpSVpyRGFndXlkU3NQbGRYTGFXQWtieUFlVVBzeU5GejJxY05FQUNBOW5YbHB2R0V0ZnNZdm5SdGNvTmVCYlUySnZ0Z1R0ZzgyTFpZckN0TmpXU3pZTWp4UHBXWEUzbm11a0dKeDZjb2pZYnhmNXh1bk0?oc=5",
+      "domain": "news.google.com",
+      "source": "Black Belt News Network",
+      "language": "English",
+      "published_at": "2026-11-23T16:02:39+00:00",
+      "summary": "Alabama Power rate cut amounts to about $4 a month Black Belt News Network",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZFpZLXFiYVlOeHZqNDVRZGhFZHBsMWNkazYxU25NcFIxaVNKVUIzbUNvMlRfNjRWUnRGSFhEQklabVpmdE15bktsXzFsSXFvYTdLZ2x4d3kzWWwyS2tCdWlaLUJwaVJpSVpyRGFndXlkU3NQbGRYTGFXQWtieUFlVVBzeU5GejJxY05FQUNBOW5YbHB2R0V0ZnNZdm5SdGNvTmVCYlUySnZ0Z1R0ZzgyTFpZckN0TmpXU3pZTWp4UHBXWEUzbm11a0dKeDZjb2pZYnhmNXh1bk0?oc=5\" target=\"_blank\">Alabama Power rate cut amounts to about $4 a month</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Black Belt News Network</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-11-29T05:01:11+00:00"
     },
     {
       "id": "d4f2439c1a81aa56",
