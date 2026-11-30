@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-30T05:41:28+00:00",
+  "last_updated": "2026-11-30T18:01:54+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 149,
-      "new_mentions_this_run": 7,
+      "new_mentions_this_run": 1,
       "latest_mention": {
         "id": "e04332a97328ab8f",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - Stock Titan",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 781,
-      "new_mentions_this_run": 25,
+      "count": 783,
+      "new_mentions_this_run": 24,
       "latest_mention": {
-        "id": "cb071ab6c51fadef",
-        "title": "alabama power - The Georgia Virtue",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMFBwSTQ2STh0cjVhd214R2YxTWI3X1o1ZXZUeW4tTFJtdkk3ZkJua1Nvd2g0YUxNWDVvOHFUcTY1V1RUU1BfTVI5UFhqSkRNeEY5MVI3aWNjdlAxTjRBeXYydmhWWUNIakpvaFoyNUdDZmpVSFpjWG5IN3RmQXVaNE5IcDRtTkRXbFktSTRxLUJXQjN5YkR1TGFQaDBXS0dWamlDSkUwWnlJUTEyaWM2aUljZ2dtbFNvNDJUQVQ0WkgxRTkxeXh1Ui02LVRZbVE?oc=5",
+        "id": "ca147fb1bd8b886e",
+        "title": "Coffee County Arts Alliance awarded Alabama Power Foundation grant - Dothan Eagle",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWhsTkpVeXBQR0JYWEdOUTcxd0xzR2dkUU9HQlZ6ME5IcnlNZkhnOHV0YkJtVTNSSGZyS2NiM0xDbVlkZGZGSzdFMkNTZ3VQb2ZxN2VZS1J0YzBkb25pQzVXczlrX1ZYbDJaZldQUVhsbkFZRS1LYzYxQ0ZpVEpLZHNaMEN6VnVlUDZDU1F2RHo0bWw0NF9lN3l1cWxFUzlxRnBmSnI5UUxDQQ?oc=5",
         "domain": "news.google.com",
-        "source": "The Georgia Virtue",
+        "source": "Dothan Eagle",
         "language": "English",
-        "published_at": "2026-11-28T13:02:48+00:00",
-        "summary": "alabama power The Georgia Virtue",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQMFBwSTQ2STh0cjVhd214R2YxTWI3X1o1ZXZUeW4tTFJtdkk3ZkJua1Nvd2g0YUxNWDVvOHFUcTY1V1RUU1BfTVI5UFhqSkRNeEY5MVI3aWNjdlAxTjRBeXYydmhWWUNIakpvaFoyNUdDZmpVSFpjWG5IN3RmQXVaNE5IcDRtTkRXbFktSTRxLUJXQjN5YkR1TGFQaDBXS0dWamlDSkUwWnlJUTEyaWM2aUljZ2dtbFNvNDJUQVQ0WkgxRTkxeXh1Ui02LVRZbVE?oc=5\" target=\"_blank\">alabama power</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Georgia Virtue</font>",
+        "published_at": "2026-11-30T15:19:57+00:00",
+        "summary": "Coffee County Arts Alliance awarded Alabama Power Foundation grant Dothan Eagle",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWhsTkpVeXBQR0JYWEdOUTcxd0xzR2dkUU9HQlZ6ME5IcnlNZkhnOHV0YkJtVTNSSGZyS2NiM0xDbVlkZGZGSzdFMkNTZ3VQb2ZxN2VZS1J0YzBkb25pQzVXczlrX1ZYbDJaZldQUVhsbkFZRS1LYzYxQ0ZpVEpLZHNaMEN6VnVlUDZDU1F2RHo0bWw0NF9lN3l1cWxFUzlxRnBmSnI5UUxDQQ?oc=5\" target=\"_blank\">Coffee County Arts Alliance awarded Alabama Power Foundation grant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dothan Eagle</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-11-28T22:19:59+00:00"
+        "collected_at": "2026-11-30T18:01:27+00:00"
       }
     },
     {
@@ -90,7 +90,7 @@
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
       "count": 1087,
-      "new_mentions_this_run": 5,
+      "new_mentions_this_run": 2,
       "latest_mention": {
         "id": "9ff0fa0d4965ca34",
         "title": "Georgia Power turns to advanced drones as winter storms threaten electricity supply - The Cool Down",
