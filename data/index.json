@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-01T09:11:00+00:00",
+  "last_updated": "2026-12-02T07:28:02+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 149,
-      "new_mentions_this_run": 8,
+      "new_mentions_this_run": 1,
       "latest_mention": {
         "id": "e04332a97328ab8f",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - Stock Titan",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 784,
+      "count": 791,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "61c474db7c1725d3",
-        "title": "Fenn Church Parked Two 18-Wheelers to Block Alabama Power. The Company Wants the Supreme Court to Keep Him 300 Feet Away. - Energy News Beat",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNT18tQ1VkdXdSaGlaYVB1VW5Nck1ScFU4RFlvM0VnTGQtX0hyelFSa0lHMjdSZlNBcUNxb19MdmZIZUJTUjNYZXJ6OWRkUjRpWC1FeHFadVRzZHQybjdJbWxBQ21td1NkZ0VJd3Z0T28tc2VOZkg3eE5Tam9iV3hVTk55YUdGZ2JmSFpmQXM5SDExazVFZjBNdU45RjQtMHZxTkI1eVpFS2I5bDN0R3QzWjZxaDRNZHVGa09jNUc5bjdEQndIWk1HNDF1b3RnVjEyc3BsdXF0TWtZWUJ6U1J2TmpxR21WcUFDMlhFdThQemNwZHZaVmQ2czNZZEs?oc=5",
+        "id": "ea8765b5c1da396f",
+        "title": "Alabama Power to give credit to customers in 2028 to offset planned rate increase - Alabama Reflector",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOURCMUdUeHkzNmZmaHdlR0t2ZGp5VlhmM3FhZk41SXZDNnlvbXlCTkRleFpQVEZWcG9WUEJEQ1VWcF9FbF8yOHFkX3A3NThfSm9IQ0F6YVRZX3VTQW1STnAwa1dNLVdPeGNLVWxSZmNQUkxqOHVlWUJEYUZJTGgyRHFwbElUWnhTUzVXeVZtNzRXZXRRVEk0T0RyNzIyRHU0RHRQN1prWkQ0WkZLTnJUWW9nRGhDSnJxVGlWYS1Mdw?oc=5",
         "domain": "news.google.com",
-        "source": "Energy News Beat",
+        "source": "Alabama Reflector",
         "language": "English",
-        "published_at": "2026-12-01T00:56:28+00:00",
-        "summary": "Fenn Church Parked Two 18-Wheelers to Block Alabama Power. The Company Wants the Supreme Court to Keep Him 300 Feet Away. Energy News Beat",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxNT18tQ1VkdXdSaGlaYVB1VW5Nck1ScFU4RFlvM0VnTGQtX0hyelFSa0lHMjdSZlNBcUNxb19MdmZIZUJTUjNYZXJ6OWRkUjRpWC1FeHFadVRzZHQybjdJbWxBQ21td1NkZ0VJd3Z0T28tc2VOZkg3eE5Tam9iV3hVTk55YUdGZ2JmSFpmQXM5SDExazVFZjBNdU45RjQtMHZxTkI1eVpFS2I5bDN0R3QzWjZxaDRNZHVGa09jNUc5bjdEQndIWk1HNDF1b3RnVjEyc3BsdXF0TWtZWUJ6U1J2TmpxR21WcUFDMlhFdThQemNwZHZaVmQ2czNZZEs?oc=5\" target=\"_blank\">Fenn Church Parked Two 18-Wheelers to Block Alabama Power. The Company Wants the Supreme Court to Keep Him 300 Feet Away.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Energy News Beat</font>",
+        "published_at": "2026-12-01T20:57:28+00:00",
+        "summary": "Alabama Power to give credit to customers in 2028 to offset planned rate increase Alabama Reflector",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNOURCMUdUeHkzNmZmaHdlR0t2ZGp5VlhmM3FhZk41SXZDNnlvbXlCTkRleFpQVEZWcG9WUEJEQ1VWcF9FbF8yOHFkX3A3NThfSm9IQ0F6YVRZX3VTQW1STnAwa1dNLVdPeGNLVWxSZmNQUkxqOHVlWUJEYUZJTGgyRHFwbElUWnhTUzVXeVZtNzRXZXRRVEk0T0RyNzIyRHU0RHRQN1prWkQ0WkZLTnJUWW9nRGhDSnJxVGlWYS1Mdw?oc=5\" target=\"_blank\">Alabama Power to give credit to customers in 2028 to offset planned rate increase</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Alabama Reflector</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-01T09:10:34+00:00"
+        "collected_at": "2026-12-02T07:27:35+00:00"
       }
     },
     {
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1087,
-      "new_mentions_this_run": 23,
+      "count": 1093,
+      "new_mentions_this_run": 9,
       "latest_mention": {
-        "id": "9ff0fa0d4965ca34",
-        "title": "Georgia Power turns to advanced drones as winter storms threaten electricity supply - The Cool Down",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQngzZXdQUkdxeGl4N2lBVDAyTVRMRV9udVpMdllrUXVEMnFEenQ5VEgtclB5QmpySU81Wld4RWNzN0s1QU9LQnJodm5vdC1xNWM4RFdiUWJrMDhUYkNjcGQwakxfbUphdHZlNVhxNjNYOFdDRjhvV1hVdGd5U28wQWkxQ005QQ?oc=5",
+        "id": "7f31ccb10073be0e",
+        "title": "Georgia Power Ambassadors donate to veterans' village - The Brunswick News",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdFRMb0lRTHhvM1lNVW53MTM1dDJ4Q3FjOW1mNFNFYmlrQTFYVUdtblRENmx3aVF6TXZHUmhHaW1TYkdLMFQ0UmRMZXc5VlNpSjA2dlgxZVNhOWhaWXVFRXU4MmJIcnhfUi1WLU9uQk10U2xabGJKVWFNTC1iUTJ4c2JFYmxFdmo4dkhOSkFoUUlXQUhhbXNpM3JINmNTN29fcV80RUhsYUF6ek5vN3VWendCdzR4VVNsTU4xTTBjUXNaX2JjZGpjZGxrVW9ZSllmVnpNUlBFY2pmUWphNE80?oc=5",
         "domain": "news.google.com",
-        "source": "The Cool Down",
+        "source": "The Brunswick News",
         "language": "English",
-        "published_at": "2026-11-28T15:29:00+00:00",
-        "summary": "Georgia Power turns to advanced drones as winter storms threaten electricity supply The Cool Down",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQQngzZXdQUkdxeGl4N2lBVDAyTVRMRV9udVpMdllrUXVEMnFEenQ5VEgtclB5QmpySU81Wld4RWNzN0s1QU9LQnJodm5vdC1xNWM4RFdiUWJrMDhUYkNjcGQwakxfbUphdHZlNVhxNjNYOFdDRjhvV1hVdGd5U28wQWkxQ005QQ?oc=5\" target=\"_blank\">Georgia Power turns to advanced drones as winter storms threaten electricity supply</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Cool Down</font>",
+        "published_at": "2026-12-02T05:00:00+00:00",
+        "summary": "Georgia Power Ambassadors donate to veterans' village The Brunswick News",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdFRMb0lRTHhvM1lNVW53MTM1dDJ4Q3FjOW1mNFNFYmlrQTFYVUdtblRENmx3aVF6TXZHUmhHaW1TYkdLMFQ0UmRMZXc5VlNpSjA2dlgxZVNhOWhaWXVFRXU4MmJIcnhfUi1WLU9uQk10U2xabGJKVWFNTC1iUTJ4c2JFYmxFdmo4dkhOSkFoUUlXQUhhbXNpM3JINmNTN29fcV80RUhsYUF6ek5vN3VWendCdzR4VVNsTU4xTTBjUXNaX2JjZGpjZGxrVW9ZSllmVnpNUlBFY2pmUWphNE80?oc=5\" target=\"_blank\">Georgia Power Ambassadors donate to veterans' village</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Brunswick News</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-11-28T22:20:15+00:00"
+        "collected_at": "2026-12-02T07:27:51+00:00"
       }
     },
     {
@@ -111,7 +111,7 @@
       "slug": "energy-dominance-financing",
       "file": "data/companies/energy-dominance-financing.json",
       "count": 77,
-      "new_mentions_this_run": 2,
+      "new_mentions_this_run": 4,
       "latest_mention": {
         "id": "6fafa278a3b282d6",
         "title": "Bridging Regional Grids: DOE's Energy Dominance Financing Commits $2.8B for 106-Mile Wyoming Intertie Transmission Project - TD World",
