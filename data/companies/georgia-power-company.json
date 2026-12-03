@@ -2,10 +2,38 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-02T07:27:51+00:00",
+  "last_updated": "2026-12-03T09:42:00+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1093,
+  "count": 1096,
   "mentions": [
+    {
+      "id": "77fd09907a591f5e",
+      "title": "Georgia Power donation supports Go Fish Education Center - Grice Connect",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMEVIamVnb0FnOU5GbnEyc0cyajhtY0FZMEd2RkNJR0RsQnpsN2M5WS1TQkJ5alpKSEpnV0FfWmJLYldaTlA0Szg4NHJMaC1OSEgtMUNiQ3N6b3hqNjFaYmhxS0JTYjF5TjZETjVyNk9CU2VxMVlRR3JvWjR3bml0Y3NlN013YnR2Mnh3RVFPZG15bUtUNmNPbF95X2hYbmNQNF9aVFJJTkvSAa4BQVVfeXFMTTg4ZkhzWWtka01OTkxDMUJBVS04U00xczFZMlpLamJMWXhOVGhQZmtQVEFSTTdrVnlHWjM0czBRWFNURjI5dWhOaUkwZHYwZ09zbERmUHdYeGVRcmZXbFFFRXJFY1hBN01TOUtOalhoc19HVUtybERiS0VZSkZGT0RJLWxmbjF2bEw5dm1IRWNBYVRGSWlhd1pXUUpwM3ZCRGN0SVB0SzlFUUI0T3d3?oc=5",
+      "domain": "news.google.com",
+      "source": "Grice Connect",
+      "language": "English",
+      "published_at": "2026-12-02T19:00:00+00:00",
+      "summary": "Georgia Power donation supports Go Fish Education Center Grice Connect",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMEVIamVnb0FnOU5GbnEyc0cyajhtY0FZMEd2RkNJR0RsQnpsN2M5WS1TQkJ5alpKSEpnV0FfWmJLYldaTlA0Szg4NHJMaC1OSEgtMUNiQ3N6b3hqNjFaYmhxS0JTYjF5TjZETjVyNk9CU2VxMVlRR3JvWjR3bml0Y3NlN013YnR2Mnh3RVFPZG15bUtUNmNPbF95X2hYbmNQNF9aVFJJTkvSAa4BQVVfeXFMTTg4ZkhzWWtka01OTkxDMUJBVS04U00xczFZMlpLamJMWXhOVGhQZmtQVEFSTTdrVnlHWjM0czBRWFNURjI5dWhOaUkwZHYwZ09zbERmUHdYeGVRcmZXbFFFRXJFY1hBN01TOUtOalhoc19HVUtybERiS0VZSkZGT0RJLWxmbjF2bEw5dm1IRWNBYVRGSWlhd1pXUUpwM3ZCRGN0SVB0SzlFUUI0T3d3?oc=5\" target=\"_blank\">Georgia Power donation supports Go Fish Education Center</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Grice Connect</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-03T09:42:00+00:00"
+    },
+    {
+      "id": "df8acc9b8611f431",
+      "title": "Winter energy savers: Tips from Georgia Power - 11Alive.com",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNzR0cVBhZjNDaS0zZHVvYlQzc180MVU1X2QxX1FpMmEzaVpRZkZVSFFMVm5vbEsxcnlwWmYyNTFGRFFUMnRnSzZUMmFMNGg5VXhBRjlTTTM2TnNabDR1TDZFZlE0Mkc5dVZWZ0d0RDV0Q1hvS19rdno4YTJmekpEdEQxYTVuQnZmbDgtcWFMVExkaVBTZGxmWDlvZ1R6SFo3WWMxOVdxUWJ6aG5DcmloWXRRN3VkMHdmQk9XT0k2Nk1IWllQSDlRVEFwR2h0eE9hMTAzbjZaRQ?oc=5",
+      "domain": "news.google.com",
+      "source": "11Alive.com",
+      "language": "English",
+      "published_at": "2026-12-02T15:20:00+00:00",
+      "summary": "Winter energy savers: Tips from Georgia Power 11Alive.com",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNzR0cVBhZjNDaS0zZHVvYlQzc180MVU1X2QxX1FpMmEzaVpRZkZVSFFMVm5vbEsxcnlwWmYyNTFGRFFUMnRnSzZUMmFMNGg5VXhBRjlTTTM2TnNabDR1TDZFZlE0Mkc5dVZWZ0d0RDV0Q1hvS19rdno4YTJmekpEdEQxYTVuQnZmbDgtcWFMVExkaVBTZGxmWDlvZ1R6SFo3WWMxOVdxUWJ6aG5DcmloWXRRN3VkMHdmQk9XT0k2Nk1IWllQSDlRVEFwR2h0eE9hMTAzbjZaRQ?oc=5\" target=\"_blank\">Winter energy savers: Tips from Georgia Power</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">11Alive.com</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-03T09:42:00+00:00"
+    },
     {
       "id": "7f31ccb10073be0e",
       "title": "Georgia Power Ambassadors donate to veterans' village - The Brunswick News",
@@ -89,6 +117,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-02T07:27:51+00:00"
+    },
+    {
+      "id": "8a3e4a94c056e497",
+      "title": "Advocates urge Georgia's utility leaders to move away from coal - Georgia Public Broadcasting",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUVIxbzZ5T19TamQyVGljclRQUmVLMEVPVXdPdHBHYkdDQ25wX09TRlgyWFRCMzZOOWZPY0ZmaWxxaFZqMjV4T1VuUThRYnFTRFFZdWNUU2NFR3k3ZEVvdWM2b2drLWxOR3hPWmdQSEE5NUhZWFNXZjBDQW03R09RQ1pXRm5td0dJRGl6UF93NDdmQ0Ft?oc=5",
+      "domain": "news.google.com",
+      "source": "Georgia Public Broadcasting",
+      "language": "English",
+      "published_at": "2026-11-30T19:22:00+00:00",
+      "summary": "Advocates urge Georgia's utility leaders to move away from coal Georgia Public Broadcasting",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOUVIxbzZ5T19TamQyVGljclRQUmVLMEVPVXdPdHBHYkdDQ25wX09TRlgyWFRCMzZOOWZPY0ZmaWxxaFZqMjV4T1VuUThRYnFTRFFZdWNUU2NFR3k3ZEVvdWM2b2drLWxOR3hPWmdQSEE5NUhZWFNXZjBDQW03R09RQ1pXRm5td0dJRGl6UF93NDdmQ0Ft?oc=5\" target=\"_blank\">Advocates urge Georgia's utility leaders to move away from coal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Georgia Public Broadcasting</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-03T09:42:00+00:00"
     },
     {
       "id": "9ff0fa0d4965ca34",
