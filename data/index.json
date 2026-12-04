@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-04T07:03:29+00:00",
+  "last_updated": "2026-12-04T16:35:24+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 149,
-      "new_mentions_this_run": 1,
+      "new_mentions_this_run": 0,
       "latest_mention": {
         "id": "e04332a97328ab8f",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - Stock Titan",
@@ -90,7 +90,7 @@
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
       "count": 1098,
-      "new_mentions_this_run": 4,
+      "new_mentions_this_run": 23,
       "latest_mention": {
         "id": "91aaf9755902db16",
         "title": "A 100-year-old underground network is growing in urban Georgia. Who gets the critical power - Columbus Ledger-Enquirer",
