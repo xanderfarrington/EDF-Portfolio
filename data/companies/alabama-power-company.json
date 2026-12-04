@@ -2,10 +2,38 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-12-03T09:41:44+00:00",
+  "last_updated": "2026-12-04T07:03:02+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 798,
+  "count": 801,
   "mentions": [
+    {
+      "id": "093ddc40a8c62004",
+      "title": "Tuberville names former Alabama Power lobbyist R.B. Walker as ADECA director and senior advisor - 1819 News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQXBUSmZBd3hQVURKTW5nd29HNzJtd2I3MDB4aTJvZnFBY0ZKcFlxT2lxNWVCWFVlb2hZem1UXzA0dzI5TWxzRWdMYUlwT1hQMmhSTFNtOVJqNHpINldyZ3Z2RGNDN1c4Z1l6aVJnZDJnc3pvY3ViMllUaDFPcUxkcVIzaVUyblpMT3ljR3c4bWFnZ1hvd3NXdmVHeFlDakUxSjEzLXRnTjkxSFRfcVM3ajhyX2tOeHlPYnhxVTlvb1NIdjQ?oc=5",
+      "domain": "news.google.com",
+      "source": "1819 News",
+      "language": "English",
+      "published_at": "2026-12-03T20:01:45+00:00",
+      "summary": "Tuberville names former Alabama Power lobbyist R.B. Walker as ADECA director and senior advisor 1819 News",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQXBUSmZBd3hQVURKTW5nd29HNzJtd2I3MDB4aTJvZnFBY0ZKcFlxT2lxNWVCWFVlb2hZem1UXzA0dzI5TWxzRWdMYUlwT1hQMmhSTFNtOVJqNHpINldyZ3Z2RGNDN1c4Z1l6aVJnZDJnc3pvY3ViMllUaDFPcUxkcVIzaVUyblpMT3ljR3c4bWFnZ1hvd3NXdmVHeFlDakUxSjEzLXRnTjkxSFRfcVM3ajhyX2tOeHlPYnhxVTlvb1NIdjQ?oc=5\" target=\"_blank\">Tuberville names former Alabama Power lobbyist R.B. Walker as ADECA director and senior advisor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">1819 News</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-04T07:03:02+00:00"
+    },
+    {
+      "id": "09c9d7b853af060b",
+      "title": "Alabama Power’s first utility-scale battery facility begins serving customers - WBMA",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMkN5d2JmdTJ3YmNYOW0zeml2Y0QwWV9RbXhFcW40OFhsbHBnYk5CVUxUU1pyZ09kNkU2YnRwVGMxZF9talV1SEcwYlMzY3lNM25OVjFxOWFETmw1XzhnTk8wdU1BeEhfVGJvRGcyY0R2NTIzMDh0Z1pybGY4Wkd5b2VEdVF5ZnM3VlhmZXFIb1FJcVNOODduWTVielZtWFp0UTlQWV9WTzkyUDZtSjk3UVpTbXhERUZBRWNyUjhzSEVwRjhqMUdncw?oc=5",
+      "domain": "news.google.com",
+      "source": "WBMA",
+      "language": "English",
+      "published_at": "2026-12-03T19:34:05+00:00",
+      "summary": "Alabama Power’s first utility-scale battery facility begins serving customers WBMA",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMkN5d2JmdTJ3YmNYOW0zeml2Y0QwWV9RbXhFcW40OFhsbHBnYk5CVUxUU1pyZ09kNkU2YnRwVGMxZF9talV1SEcwYlMzY3lNM25OVjFxOWFETmw1XzhnTk8wdU1BeEhfVGJvRGcyY0R2NTIzMDh0Z1pybGY4Wkd5b2VEdVF5ZnM3VlhmZXFIb1FJcVNOODduWTVielZtWFp0UTlQWV9WTzkyUDZtSjk3UVpTbXhERUZBRWNyUjhzSEVwRjhqMUdncw?oc=5\" target=\"_blank\">Alabama Power’s first utility-scale battery facility begins serving customers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WBMA</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-04T07:03:02+00:00"
+    },
     {
       "id": "4963099af954ffe2",
       "title": "Guest notebook: Bham power bills top Huntsville's by 41% - The Business Journals",
@@ -33,6 +61,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-03T09:41:44+00:00"
+    },
+    {
+      "id": "7249da1455d1d91c",
+      "title": "PSC approves Alabama Power plan to hold some costs steady through 2028 - WBMA",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONHlySjh1amZnR0lNR2NZZWs2Qkw2cDZCdWE5T2FiSGQ1T2NGNVByMGplTlRSRmRPYUFCSDVsS2YzYVNHVVFsaVB5a25LTUJGX3hhV21OdUhQb3Fva3J0Z2pGNm5TN2U5ajBpNndqcUxhTl9WTmc5anlYelZzTnItc3JCV2FhU2ZlOWV6clRoTkNOejd4T2lDeXNtRDUtOVNBRHZrU3g0Zk01akhJ?oc=5",
+      "domain": "news.google.com",
+      "source": "WBMA",
+      "language": "English",
+      "published_at": "2026-12-02T20:53:46+00:00",
+      "summary": "PSC approves Alabama Power plan to hold some costs steady through 2028 WBMA",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxONHlySjh1amZnR0lNR2NZZWs2Qkw2cDZCdWE5T2FiSGQ1T2NGNVByMGplTlRSRmRPYUFCSDVsS2YzYVNHVVFsaVB5a25LTUJGX3hhV21OdUhQb3Fva3J0Z2pGNm5TN2U5ajBpNndqcUxhTl9WTmc5anlYelZzTnItc3JCV2FhU2ZlOWV6clRoTkNOejd4T2lDeXNtRDUtOVNBRHZrU3g0Zk01akhJ?oc=5\" target=\"_blank\">PSC approves Alabama Power plan to hold some costs steady through 2028</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WBMA</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-04T07:03:02+00:00"
     },
     {
       "id": "82542d6ff85dd6e5",

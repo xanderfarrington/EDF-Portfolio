@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T09:42:10+00:00",
+  "last_updated": "2026-12-04T07:03:29+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 798,
+      "count": 801,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "4963099af954ffe2",
-        "title": "Guest notebook: Bham power bills top Huntsville's by 41% - The Business Journals",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOHd2N1U2X3BRTWFDN2tpZFJEVzZfTkkzTXFhcDVFSnIxM1RkczRYRGlsUnRzTDl4MVZXM01wUzlHelJNUzJYazRteEx6TzNOSlVmU1l1amRQdGliT2FLTFZTT09KNWhZVER4b3JqaTdwekhiTmotNzNPakw1Q3pWWjVXNmRsZTBmS0VhcEw4bUd2MzJVSG9UQmZxNFlpZm5odFE?oc=5",
+        "id": "093ddc40a8c62004",
+        "title": "Tuberville names former Alabama Power lobbyist R.B. Walker as ADECA director and senior advisor - 1819 News",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQXBUSmZBd3hQVURKTW5nd29HNzJtd2I3MDB4aTJvZnFBY0ZKcFlxT2lxNWVCWFVlb2hZem1UXzA0dzI5TWxzRWdMYUlwT1hQMmhSTFNtOVJqNHpINldyZ3Z2RGNDN1c4Z1l6aVJnZDJnc3pvY3ViMllUaDFPcUxkcVIzaVUyblpMT3ljR3c4bWFnZ1hvd3NXdmVHeFlDakUxSjEzLXRnTjkxSFRfcVM3ajhyX2tOeHlPYnhxVTlvb1NIdjQ?oc=5",
         "domain": "news.google.com",
-        "source": "The Business Journals",
+        "source": "1819 News",
         "language": "English",
-        "published_at": "2026-12-02T23:01:00+00:00",
-        "summary": "Guest notebook: Bham power bills top Huntsville's by 41% The Business Journals",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOOHd2N1U2X3BRTWFDN2tpZFJEVzZfTkkzTXFhcDVFSnIxM1RkczRYRGlsUnRzTDl4MVZXM01wUzlHelJNUzJYazRteEx6TzNOSlVmU1l1amRQdGliT2FLTFZTT09KNWhZVER4b3JqaTdwekhiTmotNzNPakw1Q3pWWjVXNmRsZTBmS0VhcEw4bUd2MzJVSG9UQmZxNFlpZm5odFE?oc=5\" target=\"_blank\">Guest notebook: Bham power bills top Huntsville's by 41%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Business Journals</font>",
+        "published_at": "2026-12-03T20:01:45+00:00",
+        "summary": "Tuberville names former Alabama Power lobbyist R.B. Walker as ADECA director and senior advisor 1819 News",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQXBUSmZBd3hQVURKTW5nd29HNzJtd2I3MDB4aTJvZnFBY0ZKcFlxT2lxNWVCWFVlb2hZem1UXzA0dzI5TWxzRWdMYUlwT1hQMmhSTFNtOVJqNHpINldyZ3Z2RGNDN1c4Z1l6aVJnZDJnc3pvY3ViMllUaDFPcUxkcVIzaVUyblpMT3ljR3c4bWFnZ1hvd3NXdmVHeFlDakUxSjEzLXRnTjkxSFRfcVM3ajhyX2tOeHlPYnhxVTlvb1NIdjQ?oc=5\" target=\"_blank\">Tuberville names former Alabama Power lobbyist R.B. Walker as ADECA director and senior advisor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">1819 News</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-03T09:41:44+00:00"
+        "collected_at": "2026-12-04T07:03:02+00:00"
       }
     },
     {
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1096,
-      "new_mentions_this_run": 10,
+      "count": 1098,
+      "new_mentions_this_run": 4,
       "latest_mention": {
-        "id": "77fd09907a591f5e",
-        "title": "Georgia Power donation supports Go Fish Education Center - Grice Connect",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMEVIamVnb0FnOU5GbnEyc0cyajhtY0FZMEd2RkNJR0RsQnpsN2M5WS1TQkJ5alpKSEpnV0FfWmJLYldaTlA0Szg4NHJMaC1OSEgtMUNiQ3N6b3hqNjFaYmhxS0JTYjF5TjZETjVyNk9CU2VxMVlRR3JvWjR3bml0Y3NlN013YnR2Mnh3RVFPZG15bUtUNmNPbF95X2hYbmNQNF9aVFJJTkvSAa4BQVVfeXFMTTg4ZkhzWWtka01OTkxDMUJBVS04U00xczFZMlpLamJMWXhOVGhQZmtQVEFSTTdrVnlHWjM0czBRWFNURjI5dWhOaUkwZHYwZ09zbERmUHdYeGVRcmZXbFFFRXJFY1hBN01TOUtOalhoc19HVUtybERiS0VZSkZGT0RJLWxmbjF2bEw5dm1IRWNBYVRGSWlhd1pXUUpwM3ZCRGN0SVB0SzlFUUI0T3d3?oc=5",
+        "id": "91aaf9755902db16",
+        "title": "A 100-year-old underground network is growing in urban Georgia. Who gets the critical power - Columbus Ledger-Enquirer",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GWFdnSHIyZzlYRTM0Q3lYdDhhMTlaT0ZOb21mX1VHV3ZaWndqUzh0NEFmNFhWOThQREpnME0tcEhuUEk3WkQ2OThOTkRLUTNSNEYyQl91OXRuejVsNC1DSmZFOWYtaEtBQzlZaTRseFlaOTcxWkHSAXZBVV95cUxOaERlNVY4MklLV1dabkllT3Zmb2Q4dFRrSDJpV0x2RE9DMmVvXy12VnYxMWkyYlI4NWRBZDJxMnR4dkFQWkV6WlpDbTBDYUhqRFRadG8xOFdXNzRsWjRlUktUQy1ZcHpWTjF0Zl9VY1V1bXFxdGJB?oc=5",
         "domain": "news.google.com",
-        "source": "Grice Connect",
+        "source": "Columbus Ledger-Enquirer",
         "language": "English",
-        "published_at": "2026-12-02T19:00:00+00:00",
-        "summary": "Georgia Power donation supports Go Fish Education Center Grice Connect",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMEVIamVnb0FnOU5GbnEyc0cyajhtY0FZMEd2RkNJR0RsQnpsN2M5WS1TQkJ5alpKSEpnV0FfWmJLYldaTlA0Szg4NHJMaC1OSEgtMUNiQ3N6b3hqNjFaYmhxS0JTYjF5TjZETjVyNk9CU2VxMVlRR3JvWjR3bml0Y3NlN013YnR2Mnh3RVFPZG15bUtUNmNPbF95X2hYbmNQNF9aVFJJTkvSAa4BQVVfeXFMTTg4ZkhzWWtka01OTkxDMUJBVS04U00xczFZMlpLamJMWXhOVGhQZmtQVEFSTTdrVnlHWjM0czBRWFNURjI5dWhOaUkwZHYwZ09zbERmUHdYeGVRcmZXbFFFRXJFY1hBN01TOUtOalhoc19HVUtybERiS0VZSkZGT0RJLWxmbjF2bEw5dm1IRWNBYVRGSWlhd1pXUUpwM3ZCRGN0SVB0SzlFUUI0T3d3?oc=5\" target=\"_blank\">Georgia Power donation supports Go Fish Education Center</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Grice Connect</font>",
+        "published_at": "2026-12-03T10:00:00+00:00",
+        "summary": "A 100-year-old underground network is growing in urban Georgia. Who gets the critical power Columbus Ledger-Enquirer",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5GWFdnSHIyZzlYRTM0Q3lYdDhhMTlaT0ZOb21mX1VHV3ZaWndqUzh0NEFmNFhWOThQREpnME0tcEhuUEk3WkQ2OThOTkRLUTNSNEYyQl91OXRuejVsNC1DSmZFOWYtaEtBQzlZaTRseFlaOTcxWkHSAXZBVV95cUxOaERlNVY4MklLV1dabkllT3Zmb2Q4dFRrSDJpV0x2RE9DMmVvXy12VnYxMWkyYlI4NWRBZDJxMnR4dkFQWkV6WlpDbTBDYUhqRFRadG8xOFdXNzRsWjRlUktUQy1ZcHpWTjF0Zl9VY1V1bXFxdGJB?oc=5\" target=\"_blank\">A 100-year-old underground network is growing in urban Georgia. Who gets the critical power</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Columbus Ledger-Enquirer</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-03T09:42:00+00:00"
+        "collected_at": "2026-12-04T07:03:18+00:00"
       }
     },
     {
