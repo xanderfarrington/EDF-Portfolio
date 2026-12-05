@@ -2,10 +2,24 @@
   "company": "AEP Transmission",
   "slug": "aep-transmission",
   "query": "\"AEP Transmission\"",
-  "last_updated": "2026-12-04T16:34:52+00:00",
+  "last_updated": "2026-12-05T00:29:10+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 149,
+  "count": 150,
   "mentions": [
+    {
+      "id": "1f20665c7d3173c6",
+      "title": "Ross County Open House on Massive New Power Line to Pike County - Scioto Post",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjBGeHJBenhtTzBzTk5Qb3BtTzAzT2t3bTRtNXJ0b0pqVWUweUcwRTY4RHNZdGM0WTBGQTA3aVd5YWVrUXdnZElyYzdueEpCYmRoV2JZSzNxSF9CTVlUX0ZkWFR5Yzc0TUVjdi1HLWhvZUpLUi01RWc1c3NrX2MzSGtxa3JtN09fdjdNNm9fSGVXa3E1VFE?oc=5",
+      "domain": "news.google.com",
+      "source": "Scioto Post",
+      "language": "English",
+      "published_at": "2026-12-03T15:56:00+00:00",
+      "summary": "Ross County Open House on Massive New Power Line to Pike County Scioto Post",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjBGeHJBenhtTzBzTk5Qb3BtTzAzT2t3bTRtNXJ0b0pqVWUweUcwRTY4RHNZdGM0WTBGQTA3aVd5YWVrUXdnZElyYzdueEpCYmRoV2JZSzNxSF9CTVlUX0ZkWFR5Yzc0TUVjdi1HLWhvZUpLUi01RWc1c3NrX2MzSGtxa3JtN09fdjdNNm9fSGVXa3E1VFE?oc=5\" target=\"_blank\">Ross County Open House on Massive New Power Line to Pike County</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Scioto Post</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-05T00:29:10+00:00"
+    },
     {
       "id": "e04332a97328ab8f",
       "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - Stock Titan",

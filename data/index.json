@@ -1,46 +1,46 @@
 {
-  "last_updated": "2026-12-04T16:35:24+00:00",
+  "last_updated": "2026-12-05T00:29:42+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
-      "count": 149,
-      "new_mentions_this_run": 0,
+      "count": 150,
+      "new_mentions_this_run": 4,
       "latest_mention": {
-        "id": "e04332a97328ab8f",
-        "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - Stock Titan",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yYnZqQTZvNG14Rlg3TDRhRFM1NHBWTTl4MVBDMFBUSDd3ZWVBSldrMUp3blJ2T1JiQ21hTHFDc2I2RDhMZEpsbGIwbHNkamNHMHc?oc=5",
+        "id": "1f20665c7d3173c6",
+        "title": "Ross County Open House on Massive New Power Line to Pike County - Scioto Post",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjBGeHJBenhtTzBzTk5Qb3BtTzAzT2t3bTRtNXJ0b0pqVWUweUcwRTY4RHNZdGM0WTBGQTA3aVd5YWVrUXdnZElyYzdueEpCYmRoV2JZSzNxSF9CTVlUX0ZkWFR5Yzc0TUVjdi1HLWhvZUpLUi01RWc1c3NrX2MzSGtxa3JtN09fdjdNNm9fSGVXa3E1VFE?oc=5",
         "domain": "news.google.com",
-        "source": "Stock Titan",
+        "source": "Scioto Post",
         "language": "English",
-        "published_at": "2026-11-20T08:00:00+00:00",
-        "summary": "American Electric Power Company (AEP) Stock Price, News & Analysis Stock Titan",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yYnZqQTZvNG14Rlg3TDRhRFM1NHBWTTl4MVBDMFBUSDd3ZWVBSldrMUp3blJ2T1JiQ21hTHFDc2I2RDhMZEpsbGIwbHNkamNHMHc?oc=5\" target=\"_blank\">American Electric Power Company (AEP) Stock Price, News & Analysis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Stock Titan</font>",
+        "published_at": "2026-12-03T15:56:00+00:00",
+        "summary": "Ross County Open House on Massive New Power Line to Pike County Scioto Post",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjBGeHJBenhtTzBzTk5Qb3BtTzAzT2t3bTRtNXJ0b0pqVWUweUcwRTY4RHNZdGM0WTBGQTA3aVd5YWVrUXdnZElyYzdueEpCYmRoV2JZSzNxSF9CTVlUX0ZkWFR5Yzc0TUVjdi1HLWhvZUpLUi01RWc1c3NrX2MzSGtxa3JtN09fdjdNNm9fSGVXa3E1VFE?oc=5\" target=\"_blank\">Ross County Open House on Massive New Power Line to Pike County</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Scioto Post</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-11-24T01:27:12+00:00"
+        "collected_at": "2026-12-05T00:29:10+00:00"
       }
     },
     {
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 801,
+      "count": 803,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "093ddc40a8c62004",
-        "title": "Tuberville names former Alabama Power lobbyist R.B. Walker as ADECA director and senior advisor - 1819 News",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQXBUSmZBd3hQVURKTW5nd29HNzJtd2I3MDB4aTJvZnFBY0ZKcFlxT2lxNWVCWFVlb2hZem1UXzA0dzI5TWxzRWdMYUlwT1hQMmhSTFNtOVJqNHpINldyZ3Z2RGNDN1c4Z1l6aVJnZDJnc3pvY3ViMllUaDFPcUxkcVIzaVUyblpMT3ljR3c4bWFnZ1hvd3NXdmVHeFlDakUxSjEzLXRnTjkxSFRfcVM3ajhyX2tOeHlPYnhxVTlvb1NIdjQ?oc=5",
+        "id": "5709cf182d18d291",
+        "title": "Alabama Power Foundation invests in Dallas County classrooms, supports Keith High journalism program - Black Belt News Network",
+        "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOdkpHdTdVWWM2OVNobG9fQ2NvQjV3Z2ZvUHExVmVQOFlfZEF6ZlJxTldqQ2I5MFpkVTZrUGltTXVfYjZ1VEh3SzR4RkhEdjByUlY2NTdySjJaa1NFbm8xYXVGMklEbGRhbDUwTTF1UTRMZTRhR3hyTDFmazNMMEhTdHJkaDBCcjlaTm1uM2VHSlNEbDkxcFFwWlBjbjVrWFd5SU9nak5FcEM4WmdPMGhrTWxDS2VXcFNrci0wa1lOYzZheExva3pveDBrU2tPeFdldThJWC0wVG9mMTZ4YmhjZGo2Rlg2aWxrNUUtX1YtSXRpb0dQcW1ZQVJrc1J2Zk5WaE5xcUwyenh4Z2haZTdTZkxYUjl6TG5QcHZpc1pyOWdYZw?oc=5",
         "domain": "news.google.com",
-        "source": "1819 News",
+        "source": "Black Belt News Network",
         "language": "English",
-        "published_at": "2026-12-03T20:01:45+00:00",
-        "summary": "Tuberville names former Alabama Power lobbyist R.B. Walker as ADECA director and senior advisor 1819 News",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQXBUSmZBd3hQVURKTW5nd29HNzJtd2I3MDB4aTJvZnFBY0ZKcFlxT2lxNWVCWFVlb2hZem1UXzA0dzI5TWxzRWdMYUlwT1hQMmhSTFNtOVJqNHpINldyZ3Z2RGNDN1c4Z1l6aVJnZDJnc3pvY3ViMllUaDFPcUxkcVIzaVUyblpMT3ljR3c4bWFnZ1hvd3NXdmVHeFlDakUxSjEzLXRnTjkxSFRfcVM3ajhyX2tOeHlPYnhxVTlvb1NIdjQ?oc=5\" target=\"_blank\">Tuberville names former Alabama Power lobbyist R.B. Walker as ADECA director and senior advisor</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">1819 News</font>",
+        "published_at": "2026-12-04T21:44:25+00:00",
+        "summary": "Alabama Power Foundation invests in Dallas County classrooms, supports Keith High journalism program Black Belt News Network",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiogJBVV95cUxOdkpHdTdVWWM2OVNobG9fQ2NvQjV3Z2ZvUHExVmVQOFlfZEF6ZlJxTldqQ2I5MFpkVTZrUGltTXVfYjZ1VEh3SzR4RkhEdjByUlY2NTdySjJaa1NFbm8xYXVGMklEbGRhbDUwTTF1UTRMZTRhR3hyTDFmazNMMEhTdHJkaDBCcjlaTm1uM2VHSlNEbDkxcFFwWlBjbjVrWFd5SU9nak5FcEM4WmdPMGhrTWxDS2VXcFNrci0wa1lOYzZheExva3pveDBrU2tPeFdldThJWC0wVG9mMTZ4YmhjZGo2Rlg2aWxrNUUtX1YtSXRpb0dQcW1ZQVJrc1J2Zk5WaE5xcUwyenh4Z2haZTdTZkxYUjl6TG5QcHZpc1pyOWdYZw?oc=5\" target=\"_blank\">Alabama Power Foundation invests in Dallas County classrooms, supports Keith High journalism program</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Black Belt News Network</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-04T07:03:02+00:00"
+        "collected_at": "2026-12-05T00:29:15+00:00"
       }
     },
     {
