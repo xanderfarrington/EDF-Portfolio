@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-05T00:29:42+00:00",
+  "last_updated": "2026-12-05T10:02:17+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 150,
-      "new_mentions_this_run": 4,
+      "new_mentions_this_run": 0,
       "latest_mention": {
         "id": "1f20665c7d3173c6",
         "title": "Ross County Open House on Massive New Power Line to Pike County - Scioto Post",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 803,
+      "count": 806,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "5709cf182d18d291",
-        "title": "Alabama Power Foundation invests in Dallas County classrooms, supports Keith High journalism program - Black Belt News Network",
-        "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOdkpHdTdVWWM2OVNobG9fQ2NvQjV3Z2ZvUHExVmVQOFlfZEF6ZlJxTldqQ2I5MFpkVTZrUGltTXVfYjZ1VEh3SzR4RkhEdjByUlY2NTdySjJaa1NFbm8xYXVGMklEbGRhbDUwTTF1UTRMZTRhR3hyTDFmazNMMEhTdHJkaDBCcjlaTm1uM2VHSlNEbDkxcFFwWlBjbjVrWFd5SU9nak5FcEM4WmdPMGhrTWxDS2VXcFNrci0wa1lOYzZheExva3pveDBrU2tPeFdldThJWC0wVG9mMTZ4YmhjZGo2Rlg2aWxrNUUtX1YtSXRpb0dQcW1ZQVJrc1J2Zk5WaE5xcUwyenh4Z2haZTdTZkxYUjl6TG5QcHZpc1pyOWdYZw?oc=5",
+        "id": "57f27d894f3e2e25",
+        "title": "Keith High journalism class gets Alabama Power Foundation grant - Black Belt News Network",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMm5IcW9icUlta1FjOXNHZUJRU1pmOUQwWlJVcllJSnRFM0tsaldnRndFaFdBMWVjTG11d2pxdHdTYXU3X0ZRYkRtWUFqVUxZbmF5VXlEVHNXbzM3V2RPUmFnMk92TW12Zjk0TDNRUkhQTXVGNElsUUJULWJ1SmRhV0FqY0NLTEh1SFozQ3dUNUtWU0JDZThwOTVfVXlhS2NEbXJXNjE3em05OG1CT1Z4MUxGS1ZxeWtvLThRMEMxSlFZWFZLYnYtUlhDMlQxYUF6SDJOejVwNFZISFBwYkpUbEVB?oc=5",
         "domain": "news.google.com",
         "source": "Black Belt News Network",
         "language": "English",
-        "published_at": "2026-12-04T21:44:25+00:00",
-        "summary": "Alabama Power Foundation invests in Dallas County classrooms, supports Keith High journalism program Black Belt News Network",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiogJBVV95cUxOdkpHdTdVWWM2OVNobG9fQ2NvQjV3Z2ZvUHExVmVQOFlfZEF6ZlJxTldqQ2I5MFpkVTZrUGltTXVfYjZ1VEh3SzR4RkhEdjByUlY2NTdySjJaa1NFbm8xYXVGMklEbGRhbDUwTTF1UTRMZTRhR3hyTDFmazNMMEhTdHJkaDBCcjlaTm1uM2VHSlNEbDkxcFFwWlBjbjVrWFd5SU9nak5FcEM4WmdPMGhrTWxDS2VXcFNrci0wa1lOYzZheExva3pveDBrU2tPeFdldThJWC0wVG9mMTZ4YmhjZGo2Rlg2aWxrNUUtX1YtSXRpb0dQcW1ZQVJrc1J2Zk5WaE5xcUwyenh4Z2haZTdTZkxYUjl6TG5QcHZpc1pyOWdYZw?oc=5\" target=\"_blank\">Alabama Power Foundation invests in Dallas County classrooms, supports Keith High journalism program</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Black Belt News Network</font>",
+        "published_at": "2026-12-05T03:18:51+00:00",
+        "summary": "Keith High journalism class gets Alabama Power Foundation grant Black Belt News Network",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMm5IcW9icUlta1FjOXNHZUJRU1pmOUQwWlJVcllJSnRFM0tsaldnRndFaFdBMWVjTG11d2pxdHdTYXU3X0ZRYkRtWUFqVUxZbmF5VXlEVHNXbzM3V2RPUmFnMk92TW12Zjk0TDNRUkhQTXVGNElsUUJULWJ1SmRhV0FqY0NLTEh1SFozQ3dUNUtWU0JDZThwOTVfVXlhS2NEbXJXNjE3em05OG1CT1Z4MUxGS1ZxeWtvLThRMEMxSlFZWFZLYnYtUlhDMlQxYUF6SDJOejVwNFZISFBwYkpUbEVB?oc=5\" target=\"_blank\">Keith High journalism class gets Alabama Power Foundation grant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Black Belt News Network</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-05T00:29:15+00:00"
+        "collected_at": "2026-12-05T10:01:50+00:00"
       }
     },
     {
