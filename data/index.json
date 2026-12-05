@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-05T10:02:17+00:00",
+  "last_updated": "2026-12-05T19:45:34+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 150,
-      "new_mentions_this_run": 0,
+      "new_mentions_this_run": 4,
       "latest_mention": {
         "id": "1f20665c7d3173c6",
         "title": "Ross County Open House on Massive New Power Line to Pike County - Scioto Post",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 806,
-      "new_mentions_this_run": 25,
+      "count": 808,
+      "new_mentions_this_run": 24,
       "latest_mention": {
-        "id": "57f27d894f3e2e25",
-        "title": "Keith High journalism class gets Alabama Power Foundation grant - Black Belt News Network",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMm5IcW9icUlta1FjOXNHZUJRU1pmOUQwWlJVcllJSnRFM0tsaldnRndFaFdBMWVjTG11d2pxdHdTYXU3X0ZRYkRtWUFqVUxZbmF5VXlEVHNXbzM3V2RPUmFnMk92TW12Zjk0TDNRUkhQTXVGNElsUUJULWJ1SmRhV0FqY0NLTEh1SFozQ3dUNUtWU0JDZThwOTVfVXlhS2NEbXJXNjE3em05OG1CT1Z4MUxGS1ZxeWtvLThRMEMxSlFZWFZLYnYtUlhDMlQxYUF6SDJOejVwNFZISFBwYkpUbEVB?oc=5",
+        "id": "604de38c71f308c8",
+        "title": "Alabama Power’s first utility-scale battery facility begins serving customers - WBMA",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbVhjZHdxdU5mYmk2bXBmRGdOMnpIQ21Qck90RzJSakdIN3ZsTlNEZk1taHl1ZGkwQ3lZMnd3d0J6ZFh6RnhhMUNjYXVWdHBnN0ZIWkpjbHdzRktBZUdVTF9RX1Q4M2RfSzlHWE9jd052RERzVFhJX2J6SjVJWk01ZEZWWDUtdkZDQlNHVXpvS0xodmZwTFZESHdoSTNING9GRFhoU0ZsMVY0VnBDY1Y3bGhiejE4LVZ6ZFhqY1R3?oc=5",
         "domain": "news.google.com",
-        "source": "Black Belt News Network",
+        "source": "WBMA",
         "language": "English",
-        "published_at": "2026-12-05T03:18:51+00:00",
-        "summary": "Keith High journalism class gets Alabama Power Foundation grant Black Belt News Network",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMm5IcW9icUlta1FjOXNHZUJRU1pmOUQwWlJVcllJSnRFM0tsaldnRndFaFdBMWVjTG11d2pxdHdTYXU3X0ZRYkRtWUFqVUxZbmF5VXlEVHNXbzM3V2RPUmFnMk92TW12Zjk0TDNRUkhQTXVGNElsUUJULWJ1SmRhV0FqY0NLTEh1SFozQ3dUNUtWU0JDZThwOTVfVXlhS2NEbXJXNjE3em05OG1CT1Z4MUxGS1ZxeWtvLThRMEMxSlFZWFZLYnYtUlhDMlQxYUF6SDJOejVwNFZISFBwYkpUbEVB?oc=5\" target=\"_blank\">Keith High journalism class gets Alabama Power Foundation grant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Black Belt News Network</font>",
+        "published_at": "2026-12-05T14:28:21+00:00",
+        "summary": "Alabama Power’s first utility-scale battery facility begins serving customers WBMA",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPbVhjZHdxdU5mYmk2bXBmRGdOMnpIQ21Qck90RzJSakdIN3ZsTlNEZk1taHl1ZGkwQ3lZMnd3d0J6ZFh6RnhhMUNjYXVWdHBnN0ZIWkpjbHdzRktBZUdVTF9RX1Q4M2RfSzlHWE9jd052RERzVFhJX2J6SjVJWk01ZEZWWDUtdkZDQlNHVXpvS0xodmZwTFZESHdoSTNING9GRFhoU0ZsMVY0VnBDY1Y3bGhiejE4LVZ6ZFhqY1R3?oc=5\" target=\"_blank\">Alabama Power’s first utility-scale battery facility begins serving customers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WBMA</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-05T10:01:50+00:00"
+        "collected_at": "2026-12-05T19:45:08+00:00"
       }
     },
     {
@@ -89,7 +89,7 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1098,
+      "count": 1099,
       "new_mentions_this_run": 23,
       "latest_mention": {
         "id": "91aaf9755902db16",

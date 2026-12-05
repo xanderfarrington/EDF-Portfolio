@@ -2,10 +2,24 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-12-05T10:01:50+00:00",
+  "last_updated": "2026-12-05T19:45:08+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 806,
+  "count": 808,
   "mentions": [
+    {
+      "id": "604de38c71f308c8",
+      "title": "Alabama Power’s first utility-scale battery facility begins serving customers - WBMA",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbVhjZHdxdU5mYmk2bXBmRGdOMnpIQ21Qck90RzJSakdIN3ZsTlNEZk1taHl1ZGkwQ3lZMnd3d0J6ZFh6RnhhMUNjYXVWdHBnN0ZIWkpjbHdzRktBZUdVTF9RX1Q4M2RfSzlHWE9jd052RERzVFhJX2J6SjVJWk01ZEZWWDUtdkZDQlNHVXpvS0xodmZwTFZESHdoSTNING9GRFhoU0ZsMVY0VnBDY1Y3bGhiejE4LVZ6ZFhqY1R3?oc=5",
+      "domain": "news.google.com",
+      "source": "WBMA",
+      "language": "English",
+      "published_at": "2026-12-05T14:28:21+00:00",
+      "summary": "Alabama Power’s first utility-scale battery facility begins serving customers WBMA",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPbVhjZHdxdU5mYmk2bXBmRGdOMnpIQ21Qck90RzJSakdIN3ZsTlNEZk1taHl1ZGkwQ3lZMnd3d0J6ZFh6RnhhMUNjYXVWdHBnN0ZIWkpjbHdzRktBZUdVTF9RX1Q4M2RfSzlHWE9jd052RERzVFhJX2J6SjVJWk01ZEZWWDUtdkZDQlNHVXpvS0xodmZwTFZESHdoSTNING9GRFhoU0ZsMVY0VnBDY1Y3bGhiejE4LVZ6ZFhqY1R3?oc=5\" target=\"_blank\">Alabama Power’s first utility-scale battery facility begins serving customers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WBMA</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-05T19:45:08+00:00"
+    },
     {
       "id": "57f27d894f3e2e25",
       "title": "Keith High journalism class gets Alabama Power Foundation grant - Black Belt News Network",
@@ -215,6 +229,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-03T09:41:44+00:00"
+    },
+    {
+      "id": "82ed92b90f81e991",
+      "title": "Alabama Power to offset planned rate increase with customer credit - AL.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVmZXZUU0Q2dpbnlqWkZaVWxXQWh6UHpxdmotVGgtNk1HZU4zTVZOSUhEdHpYNU9jN0J2OTYyRlZZbTV0c0dIWHk5SVExWFQxZVpEZGFwcVduZWNwT1MzVnk1NWdaNDVOSXRDRkdyZVJIcU53cGJEMnBta1pxNE9TVXhpZk1sR19KRHFnamhpN0xGQTRkR1JkRGhsZ0R3UkVyQ2lHNFlua0Nhb3RIcl9oTDlGcXk1UdIBygFBVV95cUxQR2J4US1SZUVnODlGM3lSTUl0RXVUSG4zX0gyRGtSSlQ0TExQVDFISEtQT2ppRnQ1UVoxNzNlczFSM1VDWkVDc3czS1JLcGxYV3F3R2QxRS0wVzFDbFR5VlFnaUZsSmlxRDZ6ZUxsUWJHeXprVnl4S3NRMk80d0RpNVZrVVJDNlJMMm9JMmtRam43aTNUdFU0STRnbTVDb2ZVWkRBaTZoWWNCX2d1bVJRTzVuVm51eWFSMWdsSUFzOS0tcG4wdnV4b2p3?oc=5",
+      "domain": "news.google.com",
+      "source": "AL.com",
+      "language": "English",
+      "published_at": "2026-12-02T11:54:00+00:00",
+      "summary": "Alabama Power to offset planned rate increase with customer credit AL.com",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOVmZXZUU0Q2dpbnlqWkZaVWxXQWh6UHpxdmotVGgtNk1HZU4zTVZOSUhEdHpYNU9jN0J2OTYyRlZZbTV0c0dIWHk5SVExWFQxZVpEZGFwcVduZWNwT1MzVnk1NWdaNDVOSXRDRkdyZVJIcU53cGJEMnBta1pxNE9TVXhpZk1sR19KRHFnamhpN0xGQTRkR1JkRGhsZ0R3UkVyQ2lHNFlua0Nhb3RIcl9oTDlGcXk1UdIBygFBVV95cUxQR2J4US1SZUVnODlGM3lSTUl0RXVUSG4zX0gyRGtSSlQ0TExQVDFISEtQT2ppRnQ1UVoxNzNlczFSM1VDWkVDc3czS1JLcGxYV3F3R2QxRS0wVzFDbFR5VlFnaUZsSmlxRDZ6ZUxsUWJHeXprVnl4S3NRMk80d0RpNVZrVVJDNlJMMm9JMmtRam43aTNUdFU0STRnbTVDb2ZVWkRBaTZoWWNCX2d1bVJRTzVuVm51eWFSMWdsSUFzOS0tcG4wdnV4b2p3?oc=5\" target=\"_blank\">Alabama Power to offset planned rate increase with customer credit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AL.com</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-05T19:45:08+00:00"
     },
     {
       "id": "ea8765b5c1da396f",

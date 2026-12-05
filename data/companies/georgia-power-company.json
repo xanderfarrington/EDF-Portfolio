@@ -2,9 +2,9 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-05T10:02:06+00:00",
+  "last_updated": "2026-12-05T19:45:24+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1098,
+  "count": 1099,
   "mentions": [
     {
       "id": "91aaf9755902db16",
@@ -33,6 +33,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-03T09:42:00+00:00"
+    },
+    {
+      "id": "6d0c5ccb01826c9e",
+      "title": "Georgia Power Celebrates 100 years of Network Underground Service in Communities across Georgia - The Savannah Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSkRUblF4V0hBdHNiMVYxMlRJRHhRVURzaTVNdFRSRGJwSXNtZkdITU8yOEw3OFJOUU1qdDIwa0hIcG1ydGdRMWhiVS1kOElGWWFEX1pGODZMUlU5N1JvUUx3SzdycEFWUUxBelEwcUN5dHBjektCS2hMVUtraFFhcV95M05IQ2gtaXRSMUgzNlUzd1B5RkhocndNZ1VBUVhmclV5QlJsMm93SGhfSDZLOW5PbnVac29aZzBFSXNQc1FBY2NrUER5WXNKYTN6Yk5sVHJB?oc=5",
+      "domain": "news.google.com",
+      "source": "The Savannah Tribune",
+      "language": "English",
+      "published_at": "2026-12-02T17:09:58+00:00",
+      "summary": "Georgia Power Celebrates 100 years of Network Underground Service in Communities across Georgia The Savannah Tribune",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSkRUblF4V0hBdHNiMVYxMlRJRHhRVURzaTVNdFRSRGJwSXNtZkdITU8yOEw3OFJOUU1qdDIwa0hIcG1ydGdRMWhiVS1kOElGWWFEX1pGODZMUlU5N1JvUUx3SzdycEFWUUxBelEwcUN5dHBjektCS2hMVUtraFFhcV95M05IQ2gtaXRSMUgzNlUzd1B5RkhocndNZ1VBUVhmclV5QlJsMm93SGhfSDZLOW5PbnVac29aZzBFSXNQc1FBY2NrUER5WXNKYTN6Yk5sVHJB?oc=5\" target=\"_blank\">Georgia Power Celebrates 100 years of Network Underground Service in Communities across Georgia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Savannah Tribune</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-05T19:45:24+00:00"
     },
     {
       "id": "df8acc9b8611f431",
