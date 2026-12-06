@@ -2,10 +2,24 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-12-06T01:23:43+00:00",
+  "last_updated": "2026-12-06T09:45:10+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 811,
+  "count": 812,
   "mentions": [
+    {
+      "id": "6ebda78034e8cbba",
+      "title": "LIVE UPDATES: Track power outages across Alabama throughout Sunday's severe weather risk - WVTM Channel 13",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd1F3eFpvY21vd0g0bEVzMi1GMWx3VVZxcDZ1Vi1WaDdTYjFXYXNoR19yRmg2eW5HVGtVWXVNQlVZRHVsai01aEx3SzN4WVFUZFRGRF9MR2k1V0Nab3JTV3JMNjd3UjhpYU1td1YxTjcweXY4UW9WR3ltWXFwWlkybFhhS2dyRFM2UTBuWk1mWDNRaDA?oc=5",
+      "domain": "news.google.com",
+      "source": "WVTM Channel 13",
+      "language": "English",
+      "published_at": "2026-12-05T22:14:00+00:00",
+      "summary": "LIVE UPDATES: Track power outages across Alabama throughout Sunday's severe weather risk WVTM Channel 13",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPd1F3eFpvY21vd0g0bEVzMi1GMWx3VVZxcDZ1Vi1WaDdTYjFXYXNoR19yRmg2eW5HVGtVWXVNQlVZRHVsai01aEx3SzN4WVFUZFRGRF9MR2k1V0Nab3JTV3JMNjd3UjhpYU1td1YxTjcweXY4UW9WR3ltWXFwWlkybFhhS2dyRFM2UTBuWk1mWDNRaDA?oc=5\" target=\"_blank\">LIVE UPDATES: Track power outages across Alabama throughout Sunday's severe weather risk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WVTM Channel 13</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-06T09:45:10+00:00"
+    },
     {
       "id": "604de38c71f308c8",
       "title": "Alabama Power’s first utility-scale battery facility begins serving customers - WBMA",

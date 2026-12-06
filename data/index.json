@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T01:24:10+00:00",
+  "last_updated": "2026-12-06T09:45:37+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 811,
-      "new_mentions_this_run": 24,
+      "count": 812,
+      "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "604de38c71f308c8",
-        "title": "Alabama Power’s first utility-scale battery facility begins serving customers - WBMA",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbVhjZHdxdU5mYmk2bXBmRGdOMnpIQ21Qck90RzJSakdIN3ZsTlNEZk1taHl1ZGkwQ3lZMnd3d0J6ZFh6RnhhMUNjYXVWdHBnN0ZIWkpjbHdzRktBZUdVTF9RX1Q4M2RfSzlHWE9jd052RERzVFhJX2J6SjVJWk01ZEZWWDUtdkZDQlNHVXpvS0xodmZwTFZESHdoSTNING9GRFhoU0ZsMVY0VnBDY1Y3bGhiejE4LVZ6ZFhqY1R3?oc=5",
+        "id": "6ebda78034e8cbba",
+        "title": "LIVE UPDATES: Track power outages across Alabama throughout Sunday's severe weather risk - WVTM Channel 13",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd1F3eFpvY21vd0g0bEVzMi1GMWx3VVZxcDZ1Vi1WaDdTYjFXYXNoR19yRmg2eW5HVGtVWXVNQlVZRHVsai01aEx3SzN4WVFUZFRGRF9MR2k1V0Nab3JTV3JMNjd3UjhpYU1td1YxTjcweXY4UW9WR3ltWXFwWlkybFhhS2dyRFM2UTBuWk1mWDNRaDA?oc=5",
         "domain": "news.google.com",
-        "source": "WBMA",
+        "source": "WVTM Channel 13",
         "language": "English",
-        "published_at": "2026-12-05T14:28:21+00:00",
-        "summary": "Alabama Power’s first utility-scale battery facility begins serving customers WBMA",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPbVhjZHdxdU5mYmk2bXBmRGdOMnpIQ21Qck90RzJSakdIN3ZsTlNEZk1taHl1ZGkwQ3lZMnd3d0J6ZFh6RnhhMUNjYXVWdHBnN0ZIWkpjbHdzRktBZUdVTF9RX1Q4M2RfSzlHWE9jd052RERzVFhJX2J6SjVJWk01ZEZWWDUtdkZDQlNHVXpvS0xodmZwTFZESHdoSTNING9GRFhoU0ZsMVY0VnBDY1Y3bGhiejE4LVZ6ZFhqY1R3?oc=5\" target=\"_blank\">Alabama Power’s first utility-scale battery facility begins serving customers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WBMA</font>",
+        "published_at": "2026-12-05T22:14:00+00:00",
+        "summary": "LIVE UPDATES: Track power outages across Alabama throughout Sunday's severe weather risk WVTM Channel 13",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPd1F3eFpvY21vd0g0bEVzMi1GMWx3VVZxcDZ1Vi1WaDdTYjFXYXNoR19yRmg2eW5HVGtVWXVNQlVZRHVsai01aEx3SzN4WVFUZFRGRF9MR2k1V0Nab3JTV3JMNjd3UjhpYU1td1YxTjcweXY4UW9WR3ltWXFwWlkybFhhS2dyRFM2UTBuWk1mWDNRaDA?oc=5\" target=\"_blank\">LIVE UPDATES: Track power outages across Alabama throughout Sunday's severe weather risk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WVTM Channel 13</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-05T19:45:08+00:00"
+        "collected_at": "2026-12-06T09:45:10+00:00"
       }
     },
     {
