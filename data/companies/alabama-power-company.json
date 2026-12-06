@@ -2,9 +2,9 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-12-05T19:45:08+00:00",
+  "last_updated": "2026-12-06T01:23:43+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 808,
+  "count": 811,
   "mentions": [
     {
       "id": "604de38c71f308c8",
@@ -63,6 +63,20 @@
       "collected_at": "2026-12-05T10:01:50+00:00"
     },
     {
+      "id": "027fbaf65edc70ed",
+      "title": "LIVE UPDATES: Track power outages across Alabama throughout Sunday's severe weather risk - wvtm",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd1F3eFpvY21vd0g0bEVzMi1GMWx3VVZxcDZ1Vi1WaDdTYjFXYXNoR19yRmg2eW5HVGtVWXVNQlVZRHVsai01aEx3SzN4WVFUZFRGRF9MR2k1V0Nab3JTV3JMNjd3UjhpYU1td1YxTjcweXY4UW9WR3ltWXFwWlkybFhhS2dyRFM2UTBuWk1mWDNRaDA?oc=5",
+      "domain": "news.google.com",
+      "source": "wvtm",
+      "language": "English",
+      "published_at": "2026-12-04T23:29:00+00:00",
+      "summary": "LIVE UPDATES: Track power outages across Alabama throughout Sunday's severe weather risk wvtm",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPd1F3eFpvY21vd0g0bEVzMi1GMWx3VVZxcDZ1Vi1WaDdTYjFXYXNoR19yRmg2eW5HVGtVWXVNQlVZRHVsai01aEx3SzN4WVFUZFRGRF9MR2k1V0Nab3JTV3JMNjd3UjhpYU1td1YxTjcweXY4UW9WR3ltWXFwWlkybFhhS2dyRFM2UTBuWk1mWDNRaDA?oc=5\" target=\"_blank\">LIVE UPDATES: Track power outages across Alabama throughout Sunday's severe weather risk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">wvtm</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-06T01:23:43+00:00"
+    },
+    {
       "id": "5709cf182d18d291",
       "title": "Alabama Power Foundation invests in Dallas County classrooms, supports Keith High journalism program - Black Belt News Network",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOdkpHdTdVWWM2OVNobG9fQ2NvQjV3Z2ZvUHExVmVQOFlfZEF6ZlJxTldqQ2I5MFpkVTZrUGltTXVfYjZ1VEh3SzR4RkhEdjByUlY2NTdySjJaa1NFbm8xYXVGMklEbGRhbDUwTTF1UTRMZTRhR3hyTDFmazNMMEhTdHJkaDBCcjlaTm1uM2VHSlNEbDkxcFFwWlBjbjVrWFd5SU9nak5FcEM4WmdPMGhrTWxDS2VXcFNrci0wa1lOYzZheExva3pveDBrU2tPeFdldThJWC0wVG9mMTZ4YmhjZGo2Rlg2aWxrNUUtX1YtSXRpb0dQcW1ZQVJrc1J2Zk5WaE5xcUwyenh4Z2haZTdTZkxYUjl6TG5QcHZpc1pyOWdYZw?oc=5",
@@ -91,6 +105,20 @@
       "collected_at": "2026-12-05T00:29:15+00:00"
     },
     {
+      "id": "9fc8db5678fed9d2",
+      "title": "Southern Company stock: Alabama Power rate cut approved - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMHhmbzlkeWQ5ejJVMXMtNkoyN2xNeEY5SUFFamhQNWdsS0dfQmhwLVJ1ZksyWHZjb2ZvdTJkY0h2a1ZVYVJOQzZnV3ZOTTdGSkdKa0s2QS1Vb282clBUTWo0UkplUm5XYW5SeF9nRUN5VFRtOTBIVXc1OXlqbXBXWDE3SHhKZ0RnNWpCWm8yR1JxeHRLZUlQRWFPMkVKVmhMa2ZaT0pmY0Z6MW83WmhudGR6Q1RMMnJY?oc=5",
+      "domain": "news.google.com",
+      "source": "AD HOC NEWS",
+      "language": "English",
+      "published_at": "2026-12-04T13:44:19+00:00",
+      "summary": "Southern Company stock: Alabama Power rate cut approved AD HOC NEWS",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMHhmbzlkeWQ5ejJVMXMtNkoyN2xNeEY5SUFFamhQNWdsS0dfQmhwLVJ1ZksyWHZjb2ZvdTJkY0h2a1ZVYVJOQzZnV3ZOTTdGSkdKa0s2QS1Vb282clBUTWo0UkplUm5XYW5SeF9nRUN5VFRtOTBIVXc1OXlqbXBXWDE3SHhKZ0RnNWpCWm8yR1JxeHRLZUlQRWFPMkVKVmhMa2ZaT0pmY0Z6MW83WmhudGR6Q1RMMnJY?oc=5\" target=\"_blank\">Southern Company stock: Alabama Power rate cut approved</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AD HOC NEWS</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-06T01:23:43+00:00"
+    },
+    {
       "id": "093ddc40a8c62004",
       "title": "Tuberville names former Alabama Power lobbyist R.B. Walker as ADECA director and senior advisor - 1819 News",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQXBUSmZBd3hQVURKTW5nd29HNzJtd2I3MDB4aTJvZnFBY0ZKcFlxT2lxNWVCWFVlb2hZem1UXzA0dzI5TWxzRWdMYUlwT1hQMmhSTFNtOVJqNHpINldyZ3Z2RGNDN1c4Z1l6aVJnZDJnc3pvY3ViMllUaDFPcUxkcVIzaVUyblpMT3ljR3c4bWFnZ1hvd3NXdmVHeFlDakUxSjEzLXRnTjkxSFRfcVM3ajhyX2tOeHlPYnhxVTlvb1NIdjQ?oc=5",
@@ -117,6 +145,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-04T07:03:02+00:00"
+    },
+    {
+      "id": "b84246d739364a2f",
+      "title": "Regulators extend freeze on several other charges for Alabama Power customers - Daily Energy Insider",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTXZNT3ByeExVUzZOZFN1elVNMWdod0U4NGpLclRXUGN1TWJEOVJJTEdCSzdIQUtFeC1QQkJ2T1EwLU0yRHN6NW9neUdtSUF5bU4yTVVqR0ItQXE1WHhNV1VicXFYV25Na0RCanhoU1JieTRZY0FELVlNNzFOcmhIMkI5OTNMZFBQZzYtanNkcFJROThJWHdhcWdVczc2UkZpaEoybFVqSXRFT1djVy1ONnQzRGdOb0hUSWZHd19hWnVOdw?oc=5",
+      "domain": "news.google.com",
+      "source": "Daily Energy Insider",
+      "language": "English",
+      "published_at": "2026-12-03T13:14:58+00:00",
+      "summary": "Regulators extend freeze on several other charges for Alabama Power customers Daily Energy Insider",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTXZNT3ByeExVUzZOZFN1elVNMWdod0U4NGpLclRXUGN1TWJEOVJJTEdCSzdIQUtFeC1QQkJ2T1EwLU0yRHN6NW9neUdtSUF5bU4yTVVqR0ItQXE1WHhNV1VicXFYV25Na0RCanhoU1JieTRZY0FELVlNNzFOcmhIMkI5OTNMZFBQZzYtanNkcFJROThJWHdhcWdVczc2UkZpaEoybFVqSXRFT1djVy1ONnQzRGdOb0hUSWZHd19hWnVOdw?oc=5\" target=\"_blank\">Regulators extend freeze on several other charges for Alabama Power customers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Daily Energy Insider</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-06T01:23:43+00:00"
     },
     {
       "id": "4963099af954ffe2",
