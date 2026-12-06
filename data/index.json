@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-06T09:45:37+00:00",
+  "last_updated": "2026-12-06T18:26:45+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 150,
-      "new_mentions_this_run": 3,
+      "new_mentions_this_run": 4,
       "latest_mention": {
         "id": "1f20665c7d3173c6",
         "title": "Ross County Open House on Massive New Power Line to Pike County - Scioto Post",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 812,
+      "count": 813,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "6ebda78034e8cbba",
-        "title": "LIVE UPDATES: Track power outages across Alabama throughout Sunday's severe weather risk - WVTM Channel 13",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd1F3eFpvY21vd0g0bEVzMi1GMWx3VVZxcDZ1Vi1WaDdTYjFXYXNoR19yRmg2eW5HVGtVWXVNQlVZRHVsai01aEx3SzN4WVFUZFRGRF9MR2k1V0Nab3JTV3JMNjd3UjhpYU1td1YxTjcweXY4UW9WR3ltWXFwWlkybFhhS2dyRFM2UTBuWk1mWDNRaDA?oc=5",
+        "id": "83acd50bf2299ef2",
+        "title": "‘This is just a pure land grab’ — Backers come out to support Fenn Church in Alabama Power eminent domain battle - 1819 News",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNEdkeHdyVVBFSlNXYnFJZGVBYkxYN2l1NDdSQU5tN0VTUFFlV1ZPdlhOZ185OU9lOHYwWkhSMnVBbTRyOGRrOEZCZU8wZS0wOV9Gdl9zTXZEMGJsdHptVVRxdl92bnZtdC13NDRBeGxnSmFtZkxvVHI2clFQUGZETWRMM1lSNEZVb1dXalhrZlIyLTFSWUplQ2JUODdrNkFYanJISmNJaWhtNEwtZmFId2t2XzAwNjJjc3lRRUlDZlZBNXkyTGZsNjY3cnNnbEdWQ3k2MlBB?oc=5",
         "domain": "news.google.com",
-        "source": "WVTM Channel 13",
+        "source": "1819 News",
         "language": "English",
-        "published_at": "2026-12-05T22:14:00+00:00",
-        "summary": "LIVE UPDATES: Track power outages across Alabama throughout Sunday's severe weather risk WVTM Channel 13",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPd1F3eFpvY21vd0g0bEVzMi1GMWx3VVZxcDZ1Vi1WaDdTYjFXYXNoR19yRmg2eW5HVGtVWXVNQlVZRHVsai01aEx3SzN4WVFUZFRGRF9MR2k1V0Nab3JTV3JMNjd3UjhpYU1td1YxTjcweXY4UW9WR3ltWXFwWlkybFhhS2dyRFM2UTBuWk1mWDNRaDA?oc=5\" target=\"_blank\">LIVE UPDATES: Track power outages across Alabama throughout Sunday's severe weather risk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WVTM Channel 13</font>",
+        "published_at": "2026-12-06T11:07:20+00:00",
+        "summary": "‘This is just a pure land grab’ — Backers come out to support Fenn Church in Alabama Power eminent domain battle 1819 News",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNEdkeHdyVVBFSlNXYnFJZGVBYkxYN2l1NDdSQU5tN0VTUFFlV1ZPdlhOZ185OU9lOHYwWkhSMnVBbTRyOGRrOEZCZU8wZS0wOV9Gdl9zTXZEMGJsdHptVVRxdl92bnZtdC13NDRBeGxnSmFtZkxvVHI2clFQUGZETWRMM1lSNEZVb1dXalhrZlIyLTFSWUplQ2JUODdrNkFYanJISmNJaWhtNEwtZmFId2t2XzAwNjJjc3lRRUlDZlZBNXkyTGZsNjY3cnNnbEdWQ3k2MlBB?oc=5\" target=\"_blank\">‘This is just a pure land grab’ — Backers come out to support Fenn Church in Alabama Power eminent domain battle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">1819 News</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-06T09:45:10+00:00"
+        "collected_at": "2026-12-06T18:26:18+00:00"
       }
     },
     {
