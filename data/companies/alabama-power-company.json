@@ -2,10 +2,24 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-12-06T18:26:18+00:00",
+  "last_updated": "2026-12-07T01:39:46+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 813,
+  "count": 814,
   "mentions": [
+    {
+      "id": "c404fc1c83c81e37",
+      "title": "How many lost power in Alabama's storms? Over 15,000 Sunday afternoon; when power comes back - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdEk1bGZ5cG5saXNNUG8zOE5lNnpRT3BPTkp6bmJFeU1GSDBfY2FUeVRENDVJbldCNmNWX0pxdTZSYnZISEp1ZnFDQS1oajgwUXNTdUpYTHVHR21JSjJZT2htYmFxUnF6VXVBdmZNY3FTR2R5amlLRXZTNXdCR3VKUzRLX2d2TDUxY1ZjS0RNVGVtd1doZXBIUWxHcmZxTFZxSTRhYnowR0wwZFE4UGpVdHNB?oc=5",
+      "domain": "news.google.com",
+      "source": "Nacionale",
+      "language": "English",
+      "published_at": "2026-12-06T21:32:52+00:00",
+      "summary": "How many lost power in Alabama's storms? Over 15,000 Sunday afternoon; when power comes back Nacionale",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQdEk1bGZ5cG5saXNNUG8zOE5lNnpRT3BPTkp6bmJFeU1GSDBfY2FUeVRENDVJbldCNmNWX0pxdTZSYnZISEp1ZnFDQS1oajgwUXNTdUpYTHVHR21JSjJZT2htYmFxUnF6VXVBdmZNY3FTR2R5amlLRXZTNXdCR3VKUzRLX2d2TDUxY1ZjS0RNVGVtd1doZXBIUWxHcmZxTFZxSTRhYnowR0wwZFE4UGpVdHNB?oc=5\" target=\"_blank\">How many lost power in Alabama's storms? Over 15,000 Sunday afternoon; when power comes back</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nacionale</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-07T01:39:46+00:00"
+    },
     {
       "id": "83acd50bf2299ef2",
       "title": "‘This is just a pure land grab’ — Backers come out to support Fenn Church in Alabama Power eminent domain battle - 1819 News",
