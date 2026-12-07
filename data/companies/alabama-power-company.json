@@ -2,10 +2,24 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-12-07T01:39:46+00:00",
+  "last_updated": "2026-12-07T10:51:38+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 814,
+  "count": 816,
   "mentions": [
+    {
+      "id": "cb6fcb28d1237245",
+      "title": "Thousands in central Alabama without power following weekend storms - AL.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN3VWbVM3OGdNblF2UVlXUHpmd0lzeXpZbXlYcG1KaFM1NW9wSFZTYXI5M0xXSGhBNlpmTkVxNjh1LVpRWWw5aHYzcVQxWkVmbFRPU293U2ZIVmJyQ3FvX0xnc0RhSE5uWVRubUpFcV81cGlrbkg5Tk9WZ2d1U2ZpS1ZVczFNQW9fT1lPcnNXZUR5RkpxTjRZZXNtRHUwcDFPQVlIVkRiVVY0RWpCMUdoUk1wdXFVUQ?oc=5",
+      "domain": "news.google.com",
+      "source": "AL.com",
+      "language": "English",
+      "published_at": "2026-12-06T22:57:00+00:00",
+      "summary": "Thousands in central Alabama without power following weekend storms AL.com",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPN3VWbVM3OGdNblF2UVlXUHpmd0lzeXpZbXlYcG1KaFM1NW9wSFZTYXI5M0xXSGhBNlpmTkVxNjh1LVpRWWw5aHYzcVQxWkVmbFRPU293U2ZIVmJyQ3FvX0xnc0RhSE5uWVRubUpFcV81cGlrbkg5Tk9WZ2d1U2ZpS1ZVczFNQW9fT1lPcnNXZUR5RkpxTjRZZXNtRHUwcDFPQVlIVkRiVVY0RWpCMUdoUk1wdXFVUQ?oc=5\" target=\"_blank\">Thousands in central Alabama without power following weekend storms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AL.com</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-07T10:51:38+00:00"
+    },
     {
       "id": "c404fc1c83c81e37",
       "title": "How many lost power in Alabama's storms? Over 15,000 Sunday afternoon; when power comes back - Nacionale",
@@ -19,6 +33,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-07T01:39:46+00:00"
+    },
+    {
+      "id": "e1685df1c9c776d7",
+      "title": "Alabama Power Co. (ALPPRO) Seasonal returns chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VVzFTaGZaQlBVc0tyaVpveXJwNE1mLWV6a0stdzdYeWlPSDNhNlZfMFExWjZLWF9TYkN4ZTA1QXJ2dDdNRHZSYVJRY0RXQ3BPbXJGNkpNQTl3eDE3R211dU1pUVQ?oc=5",
+      "domain": "news.google.com",
+      "source": "Yahoo Finance UK",
+      "language": "English",
+      "published_at": "2026-12-06T12:40:33+00:00",
+      "summary": "Alabama Power Co. (ALPPRO) Seasonal returns chart Yahoo Finance UK",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VVzFTaGZaQlBVc0tyaVpveXJwNE1mLWV6a0stdzdYeWlPSDNhNlZfMFExWjZLWF9TYkN4ZTA1QXJ2dDdNRHZSYVJRY0RXQ3BPbXJGNkpNQTl3eDE3R211dU1pUVQ?oc=5\" target=\"_blank\">Alabama Power Co. (ALPPRO) Seasonal returns chart</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance UK</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-07T10:51:38+00:00"
     },
     {
       "id": "83acd50bf2299ef2",

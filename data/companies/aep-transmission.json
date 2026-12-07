@@ -2,10 +2,24 @@
   "company": "AEP Transmission",
   "slug": "aep-transmission",
   "query": "\"AEP Transmission\"",
-  "last_updated": "2026-12-07T01:39:41+00:00",
+  "last_updated": "2026-12-07T10:51:33+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 150,
+  "count": 151,
   "mentions": [
+    {
+      "id": "cdb9f130ab0d7275",
+      "title": "AEP talks to Ross County residents about lines to Pike data center - Chillicothe Gazette",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQy02SFBkMHNlem4tbVhYdWhCLWtfald2VzNVWVRMSWd4MWRYVWtSek1RbmhpX1NtWUtpLTNFaFA2WWpHeU5fNG5pZ0FVamdRN2VrZnVVSWJEMTQ3Y1JXM2hJWjE3cjh6YW94NFhGR2tVWVZabU15dTl6c05iaWRVZU5IYzZHcVVhblZYcDJPMnhPN1pTYkhZVHM2MmU5T0FabURraEU1T29yaTVXdC1DeDFZNEVORlVRbkZjenlaWkQzWGdlc3BOdG9IZmxHWVVHTG1XQ2Nlcw?oc=5",
+      "domain": "news.google.com",
+      "source": "Chillicothe Gazette",
+      "language": "English",
+      "published_at": "2026-12-07T10:05:00+00:00",
+      "summary": "AEP talks to Ross County residents about lines to Pike data center Chillicothe Gazette",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQy02SFBkMHNlem4tbVhYdWhCLWtfald2VzNVWVRMSWd4MWRYVWtSek1RbmhpX1NtWUtpLTNFaFA2WWpHeU5fNG5pZ0FVamdRN2VrZnVVSWJEMTQ3Y1JXM2hJWjE3cjh6YW94NFhGR2tVWVZabU15dTl6c05iaWRVZU5IYzZHcVVhblZYcDJPMnhPN1pTYkhZVHM2MmU5T0FabURraEU1T29yaTVXdC1DeDFZNEVORlVRbkZjenlaWkQzWGdlc3BOdG9IZmxHWVVHTG1XQ2Nlcw?oc=5\" target=\"_blank\">AEP talks to Ross County residents about lines to Pike data center</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chillicothe Gazette</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-07T10:51:33+00:00"
+    },
     {
       "id": "1f20665c7d3173c6",
       "title": "Ross County Open House on Massive New Power Line to Pike County - Scioto Post",
