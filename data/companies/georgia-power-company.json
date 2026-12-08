@@ -2,10 +2,24 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-08T01:05:10+00:00",
+  "last_updated": "2026-12-08T12:42:35+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1099,
+  "count": 1100,
   "mentions": [
+    {
+      "id": "acd2959b0582583a",
+      "title": "Georgia Power warns customers of utility scams this holiday season - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWTRCZEtjTm5oOHViT3BCV2xNVUxPNTNyV2JEYV9HbEFSVFZDeWVrX200S3dFMkR0bEM1RjE1RXNpZnBjUmdWbGt3QVQ2d0hrOVB2SFJfNkQ3RkZka0xkVDNXNWxjWURHdnhRZjVSeEZteU5VWnlkSjdvT2F3N3plOWtseUxoaVc1?oc=5",
+      "domain": "news.google.com",
+      "source": "AOL.com",
+      "language": "English",
+      "published_at": "2026-12-08T00:49:00+00:00",
+      "summary": "Georgia Power warns customers of utility scams this holiday season AOL.com",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWTRCZEtjTm5oOHViT3BCV2xNVUxPNTNyV2JEYV9HbEFSVFZDeWVrX200S3dFMkR0bEM1RjE1RXNpZnBjUmdWbGt3QVQ2d0hrOVB2SFJfNkQ3RkZka0xkVDNXNWxjWURHdnhRZjVSeEZteU5VWnlkSjdvT2F3N3plOWtseUxoaVc1?oc=5\" target=\"_blank\">Georgia Power warns customers of utility scams this holiday season</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AOL.com</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-08T12:42:35+00:00"
+    },
     {
       "id": "91aaf9755902db16",
       "title": "A 100-year-old underground network is growing in urban Georgia. Who gets the critical power - Columbus Ledger-Enquirer",

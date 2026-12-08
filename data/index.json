@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T01:05:20+00:00",
+  "last_updated": "2026-12-08T12:42:45+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 818,
+      "count": 820,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "2920d8996e1daa2c",
-        "title": "Alabama Power crews work to restore power after most active tornado warning since 2011 - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSjVpZ0tOYXRoaFRncDhiR0ViWlhoR19tcDdibDNQMlJjLWdXd05rQlYtWmRsX0NoNWJ2TDNVNmRtRlMycVB0ZGYwLThjWmlWcTRabVl1TXloSW9QbGVyTmNHZWh4alZ1V2tSOWRhZHdDSHYxUlR6WXY3NEROaHFsOU1uNTZ3NktUNkE?oc=5",
+        "id": "4a79ca34203a50b2",
+        "title": "Alabama Power, AREA and Electric Cities join Resiliency Fund effort - Alabama Political Reporter",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1MzdXU0REVQMVBfMS0zWExJOWJONFQ2VjJXa18xYy12TUg2akhtZFEtZFYtaHk0UTcyaGwzNG12aUIwZmp6LVpsLVl4U1ZTRUJ3V3FMckk3a0Z6anZnS3Z4aklxVlI1RzRwVFVRc1BaQ1JQNUV2QzAyY1VjQVBLc2R4cTdKS18z?oc=5",
         "domain": "news.google.com",
-        "source": "Yahoo",
+        "source": "Alabama Political Reporter",
         "language": "English",
-        "published_at": "2026-12-07T23:19:13+00:00",
-        "summary": "Alabama Power crews work to restore power after most active tornado warning since 2011 Yahoo",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQSjVpZ0tOYXRoaFRncDhiR0ViWlhoR19tcDdibDNQMlJjLWdXd05rQlYtWmRsX0NoNWJ2TDNVNmRtRlMycVB0ZGYwLThjWmlWcTRabVl1TXloSW9QbGVyTmNHZWh4alZ1V2tSOWRhZHdDSHYxUlR6WXY3NEROaHFsOU1uNTZ3NktUNkE?oc=5\" target=\"_blank\">Alabama Power crews work to restore power after most active tornado warning since 2011</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
+        "published_at": "2026-12-08T12:05:03+00:00",
+        "summary": "Alabama Power, AREA and Electric Cities join Resiliency Fund effort Alabama Political Reporter",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1MzdXU0REVQMVBfMS0zWExJOWJONFQ2VjJXa18xYy12TUg2akhtZFEtZFYtaHk0UTcyaGwzNG12aUIwZmp6LVpsLVl4U1ZTRUJ3V3FMckk3a0Z6anZnS3Z4aklxVlI1RzRwVFVRc1BaQ1JQNUV2QzAyY1VjQVBLc2R4cTdKS18z?oc=5\" target=\"_blank\">Alabama Power, AREA and Electric Cities join Resiliency Fund effort</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Alabama Political Reporter</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-08T01:04:53+00:00"
+        "collected_at": "2026-12-08T12:42:18+00:00"
       }
     },
     {
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1099,
-      "new_mentions_this_run": 22,
+      "count": 1100,
+      "new_mentions_this_run": 21,
       "latest_mention": {
-        "id": "91aaf9755902db16",
-        "title": "A 100-year-old underground network is growing in urban Georgia. Who gets the critical power - Columbus Ledger-Enquirer",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GWFdnSHIyZzlYRTM0Q3lYdDhhMTlaT0ZOb21mX1VHV3ZaWndqUzh0NEFmNFhWOThQREpnME0tcEhuUEk3WkQ2OThOTkRLUTNSNEYyQl91OXRuejVsNC1DSmZFOWYtaEtBQzlZaTRseFlaOTcxWkHSAXZBVV95cUxOaERlNVY4MklLV1dabkllT3Zmb2Q4dFRrSDJpV0x2RE9DMmVvXy12VnYxMWkyYlI4NWRBZDJxMnR4dkFQWkV6WlpDbTBDYUhqRFRadG8xOFdXNzRsWjRlUktUQy1ZcHpWTjF0Zl9VY1V1bXFxdGJB?oc=5",
+        "id": "acd2959b0582583a",
+        "title": "Georgia Power warns customers of utility scams this holiday season - AOL.com",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWTRCZEtjTm5oOHViT3BCV2xNVUxPNTNyV2JEYV9HbEFSVFZDeWVrX200S3dFMkR0bEM1RjE1RXNpZnBjUmdWbGt3QVQ2d0hrOVB2SFJfNkQ3RkZka0xkVDNXNWxjWURHdnhRZjVSeEZteU5VWnlkSjdvT2F3N3plOWtseUxoaVc1?oc=5",
         "domain": "news.google.com",
-        "source": "Columbus Ledger-Enquirer",
+        "source": "AOL.com",
         "language": "English",
-        "published_at": "2026-12-03T10:00:00+00:00",
-        "summary": "A 100-year-old underground network is growing in urban Georgia. Who gets the critical power Columbus Ledger-Enquirer",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5GWFdnSHIyZzlYRTM0Q3lYdDhhMTlaT0ZOb21mX1VHV3ZaWndqUzh0NEFmNFhWOThQREpnME0tcEhuUEk3WkQ2OThOTkRLUTNSNEYyQl91OXRuejVsNC1DSmZFOWYtaEtBQzlZaTRseFlaOTcxWkHSAXZBVV95cUxOaERlNVY4MklLV1dabkllT3Zmb2Q4dFRrSDJpV0x2RE9DMmVvXy12VnYxMWkyYlI4NWRBZDJxMnR4dkFQWkV6WlpDbTBDYUhqRFRadG8xOFdXNzRsWjRlUktUQy1ZcHpWTjF0Zl9VY1V1bXFxdGJB?oc=5\" target=\"_blank\">A 100-year-old underground network is growing in urban Georgia. Who gets the critical power</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Columbus Ledger-Enquirer</font>",
+        "published_at": "2026-12-08T00:49:00+00:00",
+        "summary": "Georgia Power warns customers of utility scams this holiday season AOL.com",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWTRCZEtjTm5oOHViT3BCV2xNVUxPNTNyV2JEYV9HbEFSVFZDeWVrX200S3dFMkR0bEM1RjE1RXNpZnBjUmdWbGt3QVQ2d0hrOVB2SFJfNkQ3RkZka0xkVDNXNWxjWURHdnhRZjVSeEZteU5VWnlkSjdvT2F3N3plOWtseUxoaVc1?oc=5\" target=\"_blank\">Georgia Power warns customers of utility scams this holiday season</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AOL.com</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-04T07:03:18+00:00"
+        "collected_at": "2026-12-08T12:42:35+00:00"
       }
     },
     {
