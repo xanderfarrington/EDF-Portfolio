@@ -2,10 +2,24 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-12-08T12:42:18+00:00",
+  "last_updated": "2026-12-09T00:28:39+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 820,
+  "count": 821,
   "mentions": [
+    {
+      "id": "aceab222e4460f47",
+      "title": "Alabama Power rate hearing - WBRC",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aZ3RJVW9BWUtydUNuT05SMUgyc1RkXzhHT21ZNVN3NHdtNEFGRTFIeXo2LTRqRThjWDZEOTAwOU5rN19jaW1ZYldqNEZscVpOeXktdFlxcE12QjhKbWF4VHdJRG9RS2F3Q3V5QXlHWXYwVUE?oc=5",
+      "domain": "news.google.com",
+      "source": "WBRC",
+      "language": "English",
+      "published_at": "2026-12-08T22:29:48+00:00",
+      "summary": "Alabama Power rate hearing WBRC",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5aZ3RJVW9BWUtydUNuT05SMUgyc1RkXzhHT21ZNVN3NHdtNEFGRTFIeXo2LTRqRThjWDZEOTAwOU5rN19jaW1ZYldqNEZscVpOeXktdFlxcE12QjhKbWF4VHdJRG9RS2F3Q3V5QXlHWXYwVUE?oc=5\" target=\"_blank\">Alabama Power rate hearing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WBRC</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-09T00:28:39+00:00"
+    },
     {
       "id": "4a79ca34203a50b2",
       "title": "Alabama Power, AREA and Electric Cities join Resiliency Fund effort - Alabama Political Reporter",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T12:42:45+00:00",
+  "last_updated": "2026-12-09T00:29:06+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 820,
+      "count": 821,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "4a79ca34203a50b2",
-        "title": "Alabama Power, AREA and Electric Cities join Resiliency Fund effort - Alabama Political Reporter",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1MzdXU0REVQMVBfMS0zWExJOWJONFQ2VjJXa18xYy12TUg2akhtZFEtZFYtaHk0UTcyaGwzNG12aUIwZmp6LVpsLVl4U1ZTRUJ3V3FMckk3a0Z6anZnS3Z4aklxVlI1RzRwVFVRc1BaQ1JQNUV2QzAyY1VjQVBLc2R4cTdKS18z?oc=5",
+        "id": "aceab222e4460f47",
+        "title": "Alabama Power rate hearing - WBRC",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aZ3RJVW9BWUtydUNuT05SMUgyc1RkXzhHT21ZNVN3NHdtNEFGRTFIeXo2LTRqRThjWDZEOTAwOU5rN19jaW1ZYldqNEZscVpOeXktdFlxcE12QjhKbWF4VHdJRG9RS2F3Q3V5QXlHWXYwVUE?oc=5",
         "domain": "news.google.com",
-        "source": "Alabama Political Reporter",
+        "source": "WBRC",
         "language": "English",
-        "published_at": "2026-12-08T12:05:03+00:00",
-        "summary": "Alabama Power, AREA and Electric Cities join Resiliency Fund effort Alabama Political Reporter",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1MzdXU0REVQMVBfMS0zWExJOWJONFQ2VjJXa18xYy12TUg2akhtZFEtZFYtaHk0UTcyaGwzNG12aUIwZmp6LVpsLVl4U1ZTRUJ3V3FMckk3a0Z6anZnS3Z4aklxVlI1RzRwVFVRc1BaQ1JQNUV2QzAyY1VjQVBLc2R4cTdKS18z?oc=5\" target=\"_blank\">Alabama Power, AREA and Electric Cities join Resiliency Fund effort</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Alabama Political Reporter</font>",
+        "published_at": "2026-12-08T22:29:48+00:00",
+        "summary": "Alabama Power rate hearing WBRC",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5aZ3RJVW9BWUtydUNuT05SMUgyc1RkXzhHT21ZNVN3NHdtNEFGRTFIeXo2LTRqRThjWDZEOTAwOU5rN19jaW1ZYldqNEZscVpOeXktdFlxcE12QjhKbWF4VHdJRG9RS2F3Q3V5QXlHWXYwVUE?oc=5\" target=\"_blank\">Alabama Power rate hearing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WBRC</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-08T12:42:18+00:00"
+        "collected_at": "2026-12-09T00:28:39+00:00"
       }
     },
     {
@@ -68,42 +68,42 @@
       "name": "Crane Restart",
       "slug": "crane-restart",
       "file": "data/companies/crane-restart.json",
-      "count": 116,
-      "new_mentions_this_run": 0,
+      "count": 117,
+      "new_mentions_this_run": 1,
       "latest_mention": {
-        "id": "44f9b7556d1eb3d0",
-        "title": "CEG Stock Gains On Reported $5B Nuclear Financing Offer – A Look At Some Key Highlights - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNTRGazhSNzBfRmZ3N1BkbHJOR25VdURBaFkwb0RLd1QyOURMblhNMWRDcXQtbWFrS1NHcDdSMFNYZTBoWWxtS0h1MUJCbTRSYjZtNFlLUmJTMGxlMjJuMXZUemdpeGxjZUxMS1NFY21DVkl5TWE1bjE4OXlxekFPMlZPWXBaTVlHVXhnbkZkSlFueXBPdFFVY0dLUVg5Y1VBMXRBUnFZazdGU0RjT0ZnZ2dLZlJEUGdNU0UtbE0tM0tKcXZ1WGVmOTllU2dTanh6Q2h4VWpMS2dnMlpYVlE?oc=5",
+        "id": "9a1d598dba658fba",
+        "title": "Pa. residents may see steam at former Three Mile Island during planned testing - WGAL",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbHV5VlpGUFpYb0owYXNxUUhFZWVTWnc4X0hyaFFqNlFTcUo2VFFNcU0yYTBrbWVFYVNCeGZhWWZVdHlVcEZMVVBPNEZyNWp5enVyTmNJNU05U3QzeHNuc1ZzVW8yeEFCTTNqM0FLQm9qenY2QXRfVjBtcjNOeHZZSkpDNFRObmMzTXhRSjJ6WkFwa0NudnhPdkd6bmVKQQ?oc=5",
         "domain": "news.google.com",
-        "source": "TradingView",
+        "source": "WGAL",
         "language": "English",
-        "published_at": "2026-10-27T17:46:58+00:00",
-        "summary": "CEG Stock Gains On Reported $5B Nuclear Financing Offer – A Look At Some Key Highlights TradingView",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNTRGazhSNzBfRmZ3N1BkbHJOR25VdURBaFkwb0RLd1QyOURMblhNMWRDcXQtbWFrS1NHcDdSMFNYZTBoWWxtS0h1MUJCbTRSYjZtNFlLUmJTMGxlMjJuMXZUemdpeGxjZUxMS1NFY21DVkl5TWE1bjE4OXlxekFPMlZPWXBaTVlHVXhnbkZkSlFueXBPdFFVY0dLUVg5Y1VBMXRBUnFZazdGU0RjT0ZnZ2dLZlJEUGdNU0UtbE0tM0tKcXZ1WGVmOTllU2dTanh6Q2h4VWpMS2dnMlpYVlE?oc=5\" target=\"_blank\">CEG Stock Gains On Reported $5B Nuclear Financing Offer – A Look At Some Key Highlights</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+        "published_at": "2026-12-08T15:11:00+00:00",
+        "summary": "Pa. residents may see steam at former Three Mile Island during planned testing WGAL",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNbHV5VlpGUFpYb0owYXNxUUhFZWVTWnc4X0hyaFFqNlFTcUo2VFFNcU0yYTBrbWVFYVNCeGZhWWZVdHlVcEZMVVBPNEZyNWp5enVyTmNJNU05U3QzeHNuc1ZzVW8yeEFCTTNqM0FLQm9qenY2QXRfVjBtcjNOeHZZSkpDNFRObmMzTXhRSjJ6WkFwa0NudnhPdkd6bmVKQQ?oc=5\" target=\"_blank\">Pa. residents may see steam at former Three Mile Island during planned testing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WGAL</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-11-03T17:27:57+00:00"
+        "collected_at": "2026-12-09T00:28:50+00:00"
       }
     },
     {
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1100,
-      "new_mentions_this_run": 21,
+      "count": 1103,
+      "new_mentions_this_run": 22,
       "latest_mention": {
-        "id": "acd2959b0582583a",
-        "title": "Georgia Power warns customers of utility scams this holiday season - AOL.com",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWTRCZEtjTm5oOHViT3BCV2xNVUxPNTNyV2JEYV9HbEFSVFZDeWVrX200S3dFMkR0bEM1RjE1RXNpZnBjUmdWbGt3QVQ2d0hrOVB2SFJfNkQ3RkZka0xkVDNXNWxjWURHdnhRZjVSeEZteU5VWnlkSjdvT2F3N3plOWtseUxoaVc1?oc=5",
+        "id": "718990ddf1f47257",
+        "title": "Georgia Power awarded grid resilience grant totaling $5.5 million - The Georgia Virtue",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaFRYdHJwYk04UDhlRFJ5OWpOYV81OFRRaG9wNUt0cTd0VWVCbk1GYXhnZGp1cEhsUUs4TXVZUkgzaFY0c0VGNU15WngzTHY1RkhHRUFuc295SmxlR2FzQ2JrRXZJWENNaWFWU3RxZkc2QW5VN284M3N1eTRZMUVLTTNNdUZKU1lPbTJ2QUk5VTdEeGg1RlBHX25UMnRqTmhhdUFjSEJRWVJhYlJ5STBDeQ?oc=5",
         "domain": "news.google.com",
-        "source": "AOL.com",
+        "source": "The Georgia Virtue",
         "language": "English",
-        "published_at": "2026-12-08T00:49:00+00:00",
-        "summary": "Georgia Power warns customers of utility scams this holiday season AOL.com",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWTRCZEtjTm5oOHViT3BCV2xNVUxPNTNyV2JEYV9HbEFSVFZDeWVrX200S3dFMkR0bEM1RjE1RXNpZnBjUmdWbGt3QVQ2d0hrOVB2SFJfNkQ3RkZka0xkVDNXNWxjWURHdnhRZjVSeEZteU5VWnlkSjdvT2F3N3plOWtseUxoaVc1?oc=5\" target=\"_blank\">Georgia Power warns customers of utility scams this holiday season</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AOL.com</font>",
+        "published_at": "2026-12-08T17:48:46+00:00",
+        "summary": "Georgia Power awarded grid resilience grant totaling $5.5 million The Georgia Virtue",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNaFRYdHJwYk04UDhlRFJ5OWpOYV81OFRRaG9wNUt0cTd0VWVCbk1GYXhnZGp1cEhsUUs4TXVZUkgzaFY0c0VGNU15WngzTHY1RkhHRUFuc295SmxlR2FzQ2JrRXZJWENNaWFWU3RxZkc2QW5VN284M3N1eTRZMUVLTTNNdUZKU1lPbTJ2QUk5VTdEeGg1RlBHX25UMnRqTmhhdUFjSEJRWVJhYlJ5STBDeQ?oc=5\" target=\"_blank\">Georgia Power awarded grid resilience grant totaling $5.5 million</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Georgia Virtue</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-08T12:42:35+00:00"
+        "collected_at": "2026-12-09T00:28:56+00:00"
       }
     },
     {
