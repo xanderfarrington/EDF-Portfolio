@@ -2,9 +2,9 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-12-09T14:03:50+00:00",
+  "last_updated": "2026-12-10T06:01:41+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 823,
+  "count": 824,
   "mentions": [
     {
       "id": "3b75a5b21e676ca7",
@@ -103,6 +103,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-08T01:04:53+00:00"
+    },
+    {
+      "id": "d4a73993db6f296c",
+      "title": "Alabama Power crews work to restore power after most active tornado warning since 2011 - WRBL",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdEpHLWtocFhJZ2dEWHJLNXRhVVViLXlqTXZpVGFwZmNUMjZUOHNrM1NRRFpuWTdibjRSQzRRdnlrMGdrUUZOSExtU3VIWFdwMmw3bjVmS2tnM3g2RnhaMU0zU1JoWWFOc2E3Y2FKNEJtb2V3TFZxcUZEc1hZOExhakZNb3NRYTZ3WjVVd00tSnEybXFrd3UyV3l4eDc1Vm5oVW54elR3T0dKdGUyczYxY21YNnN0bDFjZ291Ykx6aDF3N0tl0gHKAUFVX3lxTFAtUmFISkQzU1BCUmxhZ1NVQmtqbFp4VklsS054aF8wYk5TNkh4bkdWZkJLaDUtTkF3ZU1LYzQtRTR2TGVFREhEbVNEallheGFDMm9HVWd4a1VQS2xJX2lzcGJkOFlramp3bFVxNFF1Vnl3V0lBYUFBLWw1YWJtMHB3YnBXUHhMMEF5Q2ljUVZEM2hxTGxPaVp2QU5DdU9wdFd3VGY5VWY5ay1Pd0VYemhVX3F3UTI2S0xLUXE2ck9DVVNHYVUtdERTLWc?oc=5",
+      "domain": "news.google.com",
+      "source": "WRBL",
+      "language": "English",
+      "published_at": "2026-12-07T17:53:36+00:00",
+      "summary": "Alabama Power crews work to restore power after most active tornado warning since 2011 WRBL",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOdEpHLWtocFhJZ2dEWHJLNXRhVVViLXlqTXZpVGFwZmNUMjZUOHNrM1NRRFpuWTdibjRSQzRRdnlrMGdrUUZOSExtU3VIWFdwMmw3bjVmS2tnM3g2RnhaMU0zU1JoWWFOc2E3Y2FKNEJtb2V3TFZxcUZEc1hZOExhakZNb3NRYTZ3WjVVd00tSnEybXFrd3UyV3l4eDc1Vm5oVW54elR3T0dKdGUyczYxY21YNnN0bDFjZ291Ykx6aDF3N0tl0gHKAUFVX3lxTFAtUmFISkQzU1BCUmxhZ1NVQmtqbFp4VklsS054aF8wYk5TNkh4bkdWZkJLaDUtTkF3ZU1LYzQtRTR2TGVFREhEbVNEallheGFDMm9HVWd4a1VQS2xJX2lzcGJkOFlramp3bFVxNFF1Vnl3V0lBYUFBLWw1YWJtMHB3YnBXUHhMMEF5Q2ljUVZEM2hxTGxPaVp2QU5DdU9wdFd3VGY5VWY5ay1Pd0VYemhVX3F3UTI2S0xLUXE2ck9DVVNHYVUtdERTLWc?oc=5\" target=\"_blank\">Alabama Power crews work to restore power after most active tornado warning since 2011</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WRBL</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-10T06:01:41+00:00"
     },
     {
       "id": "cb6fcb28d1237245",

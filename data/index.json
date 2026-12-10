@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-09T14:04:18+00:00",
+  "last_updated": "2026-12-10T06:02:07+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 151,
-      "new_mentions_this_run": 4,
+      "new_mentions_this_run": 3,
       "latest_mention": {
         "id": "cdb9f130ab0d7275",
         "title": "AEP talks to Ross County residents about lines to Pike data center - Chillicothe Gazette",
@@ -26,7 +26,7 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 823,
+      "count": 824,
       "new_mentions_this_run": 25,
       "latest_mention": {
         "id": "3b75a5b21e676ca7",
@@ -69,7 +69,7 @@
       "slug": "crane-restart",
       "file": "data/companies/crane-restart.json",
       "count": 118,
-      "new_mentions_this_run": 2,
+      "new_mentions_this_run": 0,
       "latest_mention": {
         "id": "84d9f0f186ecfdf6",
         "title": "Crane Clean Energy Center to conduct simulated systems testing through December - FOX43",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1103,
-      "new_mentions_this_run": 0,
+      "count": 1111,
+      "new_mentions_this_run": 23,
       "latest_mention": {
-        "id": "718990ddf1f47257",
-        "title": "Georgia Power awarded grid resilience grant totaling $5.5 million - The Georgia Virtue",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaFRYdHJwYk04UDhlRFJ5OWpOYV81OFRRaG9wNUt0cTd0VWVCbk1GYXhnZGp1cEhsUUs4TXVZUkgzaFY0c0VGNU15WngzTHY1RkhHRUFuc295SmxlR2FzQ2JrRXZJWENNaWFWU3RxZkc2QW5VN284M3N1eTRZMUVLTTNNdUZKU1lPbTJ2QUk5VTdEeGg1RlBHX25UMnRqTmhhdUFjSEJRWVJhYlJ5STBDeQ?oc=5",
+        "id": "8d61e4cfe6c9dfb3",
+        "title": "Georgia Power shares emergency response preparations at Plant Vogtle - WFXG",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVllHZnJNVTRYQWctX0d0YS1rNHlPbkZCR0M4YXJpOFVxb0NGTVNOSGUyNGNSeXZCemVhck9Bc1NkbHUyNVhyRVIyX2xrdkZEZXN6LUZXUGtRc1hfOHNWU21pX3lha1p6TlBxSzJDazNtZ2ktU0ZpajJvQzh1ZlE5bEFZZzNSekc4WE1ZOGV5YUVrRDNnMDhrUS03LXNzLXhkSG9BTm5XckVaYnRtS28wakROQV90MWZqeHFFeUxSZENHWTd6aEZ0ejQxSVVOSHpFOXREVlFwSVhOQUdsVU8xWDBGaw?oc=5",
         "domain": "news.google.com",
-        "source": "The Georgia Virtue",
+        "source": "WFXG",
         "language": "English",
-        "published_at": "2026-12-08T17:48:46+00:00",
-        "summary": "Georgia Power awarded grid resilience grant totaling $5.5 million The Georgia Virtue",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNaFRYdHJwYk04UDhlRFJ5OWpOYV81OFRRaG9wNUt0cTd0VWVCbk1GYXhnZGp1cEhsUUs4TXVZUkgzaFY0c0VGNU15WngzTHY1RkhHRUFuc295SmxlR2FzQ2JrRXZJWENNaWFWU3RxZkc2QW5VN284M3N1eTRZMUVLTTNNdUZKU1lPbTJ2QUk5VTdEeGg1RlBHX25UMnRqTmhhdUFjSEJRWVJhYlJ5STBDeQ?oc=5\" target=\"_blank\">Georgia Power awarded grid resilience grant totaling $5.5 million</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Georgia Virtue</font>",
+        "published_at": "2026-12-10T01:26:03+00:00",
+        "summary": "Georgia Power shares emergency response preparations at Plant Vogtle WFXG",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVllHZnJNVTRYQWctX0d0YS1rNHlPbkZCR0M4YXJpOFVxb0NGTVNOSGUyNGNSeXZCemVhck9Bc1NkbHUyNVhyRVIyX2xrdkZEZXN6LUZXUGtRc1hfOHNWU21pX3lha1p6TlBxSzJDazNtZ2ktU0ZpajJvQzh1ZlE5bEFZZzNSekc4WE1ZOGV5YUVrRDNnMDhrUS03LXNzLXhkSG9BTm5XckVaYnRtS28wakROQV90MWZqeHFFeUxSZENHWTd6aEZ0ejQxSVVOSHpFOXREVlFwSVhOQUdsVU8xWDBGaw?oc=5\" target=\"_blank\">Georgia Power shares emergency response preparations at Plant Vogtle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WFXG</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-09T00:28:56+00:00"
+        "collected_at": "2026-12-10T06:01:57+00:00"
       }
     },
     {
@@ -111,7 +111,7 @@
       "slug": "energy-dominance-financing",
       "file": "data/companies/energy-dominance-financing.json",
       "count": 77,
-      "new_mentions_this_run": 4,
+      "new_mentions_this_run": 0,
       "latest_mention": {
         "id": "6fafa278a3b282d6",
         "title": "Bridging Regional Grids: DOE's Energy Dominance Financing Commits $2.8B for 106-Mile Wyoming Intertie Transmission Project - TD World",
