@@ -2,10 +2,38 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-11T00:58:10+00:00",
+  "last_updated": "2026-12-11T17:29:09+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1112,
+  "count": 1115,
   "mentions": [
+    {
+      "id": "f7be84abf0d150be",
+      "title": "Georgia Power Loses Bid to Shift Blame in Mesothelioma Case - Mesothelioma.net",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOekFaS2dFbzZHeUVpWU5fdkUwWG5GaTY0N1JKNTQwcHlqcnRhWFYxdnA3T1dTWjRBaXBDaGRHRmZUREVkOE9qaGsycGQwUlBXNzVxZGRKd2w0Zm5VVVZxVW5MMmItUU9lSExTUnl0VTZ3Wlh0bnpYMXV6U2NYVEF4QWdDQkw1NEpTbURubXUxSFprakdYRmJ6SjdzRXAyeDlRUnhFNDJ3?oc=5",
+      "domain": "news.google.com",
+      "source": "Mesothelioma.net",
+      "language": "English",
+      "published_at": "2026-12-11T15:02:19+00:00",
+      "summary": "Georgia Power Loses Bid to Shift Blame in Mesothelioma Case Mesothelioma.net",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOekFaS2dFbzZHeUVpWU5fdkUwWG5GaTY0N1JKNTQwcHlqcnRhWFYxdnA3T1dTWjRBaXBDaGRHRmZUREVkOE9qaGsycGQwUlBXNzVxZGRKd2w0Zm5VVVZxVW5MMmItUU9lSExTUnl0VTZ3Wlh0bnpYMXV6U2NYVEF4QWdDQkw1NEpTbURubXUxSFprakdYRmJ6SjdzRXAyeDlRUnhFNDJ3?oc=5\" target=\"_blank\">Georgia Power Loses Bid to Shift Blame in Mesothelioma Case</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mesothelioma.net</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-11T17:29:09+00:00"
+    },
+    {
+      "id": "886344ba3fa23cbf",
+      "title": "Georgia Power Awarded $5.5 Million Grant for Grid Resilience Project - AllOnGeorgia",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejZkejlFbTNuMDFyVk5ObkJBbHJ2UDI2Q1Y5bmIzSlp5bXV6aVVvbEV5MVR2Z3FJRDh0SURZYm9zYUx4M0kwaTEycklwaWhuYmFFb1JNWTd0WFd4LUlnaFQ3TmF2T190OU5hMi1aY2xzOUxTY2ZFZHIweEtzUjRDNlFvSlFyX1hmVnpUY0JmSzljWDBIWkZKbHlKMTdHQWpvZURFMjk4Q3piM0M5dnBaMkJaUW8?oc=5",
+      "domain": "news.google.com",
+      "source": "AllOnGeorgia",
+      "language": "English",
+      "published_at": "2026-12-11T14:51:00+00:00",
+      "summary": "Georgia Power Awarded $5.5 Million Grant for Grid Resilience Project AllOnGeorgia",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNejZkejlFbTNuMDFyVk5ObkJBbHJ2UDI2Q1Y5bmIzSlp5bXV6aVVvbEV5MVR2Z3FJRDh0SURZYm9zYUx4M0kwaTEycklwaWhuYmFFb1JNWTd0WFd4LUlnaFQ3TmF2T190OU5hMi1aY2xzOUxTY2ZFZHIweEtzUjRDNlFvSlFyX1hmVnpUY0JmSzljWDBIWkZKbHlKMTdHQWpvZURFMjk4Q3piM0M5dnBaMkJaUW8?oc=5\" target=\"_blank\">Georgia Power Awarded $5.5 Million Grant for Grid Resilience Project</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AllOnGeorgia</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-11T17:29:09+00:00"
+    },
     {
       "id": "8d61e4cfe6c9dfb3",
       "title": "Georgia Power shares emergency response preparations at Plant Vogtle - WFXG",
@@ -89,6 +117,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-11T00:58:10+00:00"
+    },
+    {
+      "id": "123739bdc6c31c53",
+      "title": "U.S. Soccer, Georgia Power Kick Off Disability Soccer Month with Amputee Soccer Initiative - U.S. Soccer",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVUVuU0FUdjktcUYzb29pNy1OX2dva0ZhOWdkQWZnWEFxTGtrMEJKSFZlaXhUS1d6SmNWVXhuZUM2eDV0VUlXVGhtNy16SXplZnZ6bUs0ZklCTUZEcnRyLTZxX3dQVlRRU1NpSWpiTTJDM0lNdlRWS3BsNFJTWU5KV2JET3dwYUt6eHowVEZieGVyYktqQkVBVS1KaDQxczF6ZnNTSG9XcmFCYlJ6ek5yTE9YV3JVZHltSUsweGdCcWY4eWJnTkRaU053?oc=5",
+      "domain": "news.google.com",
+      "source": "U.S. Soccer",
+      "language": "English",
+      "published_at": "2026-12-09T16:09:57+00:00",
+      "summary": "U.S. Soccer, Georgia Power Kick Off Disability Soccer Month with Amputee Soccer Initiative U.S. Soccer",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQVUVuU0FUdjktcUYzb29pNy1OX2dva0ZhOWdkQWZnWEFxTGtrMEJKSFZlaXhUS1d6SmNWVXhuZUM2eDV0VUlXVGhtNy16SXplZnZ6bUs0ZklCTUZEcnRyLTZxX3dQVlRRU1NpSWpiTTJDM0lNdlRWS3BsNFJTWU5KV2JET3dwYUt6eHowVEZieGVyYktqQkVBVS1KaDQxczF6ZnNTSG9XcmFCYlJ6ek5yTE9YV3JVZHltSUsweGdCcWY4eWJnTkRaU053?oc=5\" target=\"_blank\">U.S. Soccer, Georgia Power Kick Off Disability Soccer Month with Amputee Soccer Initiative</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">U.S. Soccer</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-11T17:29:09+00:00"
     },
     {
       "id": "556433bfa5190c20",

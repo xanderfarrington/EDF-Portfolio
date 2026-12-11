@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-11T00:58:20+00:00",
+  "last_updated": "2026-12-11T17:29:20+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 152,
-      "new_mentions_this_run": 4,
+      "new_mentions_this_run": 3,
       "latest_mention": {
         "id": "cdb9f130ab0d7275",
         "title": "AEP talks to Ross County residents about lines to Pike data center - Chillicothe Gazette",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1112,
+      "count": 1115,
       "new_mentions_this_run": 21,
       "latest_mention": {
-        "id": "8d61e4cfe6c9dfb3",
-        "title": "Georgia Power shares emergency response preparations at Plant Vogtle - WFXG",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVllHZnJNVTRYQWctX0d0YS1rNHlPbkZCR0M4YXJpOFVxb0NGTVNOSGUyNGNSeXZCemVhck9Bc1NkbHUyNVhyRVIyX2xrdkZEZXN6LUZXUGtRc1hfOHNWU21pX3lha1p6TlBxSzJDazNtZ2ktU0ZpajJvQzh1ZlE5bEFZZzNSekc4WE1ZOGV5YUVrRDNnMDhrUS03LXNzLXhkSG9BTm5XckVaYnRtS28wakROQV90MWZqeHFFeUxSZENHWTd6aEZ0ejQxSVVOSHpFOXREVlFwSVhOQUdsVU8xWDBGaw?oc=5",
+        "id": "f7be84abf0d150be",
+        "title": "Georgia Power Loses Bid to Shift Blame in Mesothelioma Case - Mesothelioma.net",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOekFaS2dFbzZHeUVpWU5fdkUwWG5GaTY0N1JKNTQwcHlqcnRhWFYxdnA3T1dTWjRBaXBDaGRHRmZUREVkOE9qaGsycGQwUlBXNzVxZGRKd2w0Zm5VVVZxVW5MMmItUU9lSExTUnl0VTZ3Wlh0bnpYMXV6U2NYVEF4QWdDQkw1NEpTbURubXUxSFprakdYRmJ6SjdzRXAyeDlRUnhFNDJ3?oc=5",
         "domain": "news.google.com",
-        "source": "WFXG",
+        "source": "Mesothelioma.net",
         "language": "English",
-        "published_at": "2026-12-10T01:26:03+00:00",
-        "summary": "Georgia Power shares emergency response preparations at Plant Vogtle WFXG",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVllHZnJNVTRYQWctX0d0YS1rNHlPbkZCR0M4YXJpOFVxb0NGTVNOSGUyNGNSeXZCemVhck9Bc1NkbHUyNVhyRVIyX2xrdkZEZXN6LUZXUGtRc1hfOHNWU21pX3lha1p6TlBxSzJDazNtZ2ktU0ZpajJvQzh1ZlE5bEFZZzNSekc4WE1ZOGV5YUVrRDNnMDhrUS03LXNzLXhkSG9BTm5XckVaYnRtS28wakROQV90MWZqeHFFeUxSZENHWTd6aEZ0ejQxSVVOSHpFOXREVlFwSVhOQUdsVU8xWDBGaw?oc=5\" target=\"_blank\">Georgia Power shares emergency response preparations at Plant Vogtle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WFXG</font>",
+        "published_at": "2026-12-11T15:02:19+00:00",
+        "summary": "Georgia Power Loses Bid to Shift Blame in Mesothelioma Case Mesothelioma.net",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOekFaS2dFbzZHeUVpWU5fdkUwWG5GaTY0N1JKNTQwcHlqcnRhWFYxdnA3T1dTWjRBaXBDaGRHRmZUREVkOE9qaGsycGQwUlBXNzVxZGRKd2w0Zm5VVVZxVW5MMmItUU9lSExTUnl0VTZ3Wlh0bnpYMXV6U2NYVEF4QWdDQkw1NEpTbURubXUxSFprakdYRmJ6SjdzRXAyeDlRUnhFNDJ3?oc=5\" target=\"_blank\">Georgia Power Loses Bid to Shift Blame in Mesothelioma Case</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mesothelioma.net</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-10T06:01:57+00:00"
+        "collected_at": "2026-12-11T17:29:09+00:00"
       }
     },
     {
