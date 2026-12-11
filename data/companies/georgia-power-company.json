@@ -2,9 +2,9 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-10T06:01:57+00:00",
+  "last_updated": "2026-12-11T00:58:10+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1111,
+  "count": 1112,
   "mentions": [
     {
       "id": "8d61e4cfe6c9dfb3",
@@ -75,6 +75,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-10T06:01:57+00:00"
+    },
+    {
+      "id": "1b9ed308d12430cd",
+      "title": "U.S. Soccer, Georgia Power Kick Off Disability Soccer Month with Amputee Soccer Initiative - US Soccer",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVUVuU0FUdjktcUYzb29pNy1OX2dva0ZhOWdkQWZnWEFxTGtrMEJKSFZlaXhUS1d6SmNWVXhuZUM2eDV0VUlXVGhtNy16SXplZnZ6bUs0ZklCTUZEcnRyLTZxX3dQVlRRU1NpSWpiTTJDM0lNdlRWS3BsNFJTWU5KV2JET3dwYUt6eHowVEZieGVyYktqQkVBVS1KaDQxczF6ZnNTSG9XcmFCYlJ6ek5yTE9YV3JVZHltSUsweGdCcWY4eWJnTkRaU053?oc=5",
+      "domain": "news.google.com",
+      "source": "US Soccer",
+      "language": "English",
+      "published_at": "2026-12-09T16:09:57+00:00",
+      "summary": "U.S. Soccer, Georgia Power Kick Off Disability Soccer Month with Amputee Soccer Initiative US Soccer",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQVUVuU0FUdjktcUYzb29pNy1OX2dva0ZhOWdkQWZnWEFxTGtrMEJKSFZlaXhUS1d6SmNWVXhuZUM2eDV0VUlXVGhtNy16SXplZnZ6bUs0ZklCTUZEcnRyLTZxX3dQVlRRU1NpSWpiTTJDM0lNdlRWS3BsNFJTWU5KV2JET3dwYUt6eHowVEZieGVyYktqQkVBVS1KaDQxczF6ZnNTSG9XcmFCYlJ6ek5yTE9YV3JVZHltSUsweGdCcWY4eWJnTkRaU053?oc=5\" target=\"_blank\">U.S. Soccer, Georgia Power Kick Off Disability Soccer Month with Amputee Soccer Initiative</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">US Soccer</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-11T00:58:10+00:00"
     },
     {
       "id": "556433bfa5190c20",

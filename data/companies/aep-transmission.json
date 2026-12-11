@@ -2,9 +2,9 @@
   "company": "AEP Transmission",
   "slug": "aep-transmission",
   "query": "\"AEP Transmission\"",
-  "last_updated": "2026-12-10T06:01:35+00:00",
+  "last_updated": "2026-12-11T00:57:48+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 151,
+  "count": 152,
   "mentions": [
     {
       "id": "cdb9f130ab0d7275",
@@ -19,6 +19,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-07T10:51:33+00:00"
+    },
+    {
+      "id": "2d7c3dc7a46b661a",
+      "title": "AEP Seeks Routes for 56-Mile Power Line to Piketon Data Center Campus - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZkhJWENkeTg1MmlpN3kwZ0hsTjhfaXhJN0wyRTBaRVZHQXZuTWVHcTVtMVY5dlRQSGk4Q05CZUdyY3MxZ1BGQWFvdGl1clBDN2owUXZ4bVh5U19wamZTOURyN3FCWVdYYWhSNjBJakx3a0JCOWVsQTNQQW4xYkNhZEgwWVlrTnZRS1E3SFJJdllzVE1PZFBIWWtwQ2ZWYU83MlZOQS1JRkVMRTBrb2o4U3dqWklldXFOZVdBSjRXd0d5SWh2Q0UtTjVGTGVVN3M?oc=5",
+      "domain": "news.google.com",
+      "source": "NewsBreak: Local News & Alerts",
+      "language": "English",
+      "published_at": "2026-12-06T23:03:10+00:00",
+      "summary": "AEP Seeks Routes for 56-Mile Power Line to Piketon Data Center Campus NewsBreak: Local News & Alerts",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNZkhJWENkeTg1MmlpN3kwZ0hsTjhfaXhJN0wyRTBaRVZHQXZuTWVHcTVtMVY5dlRQSGk4Q05CZUdyY3MxZ1BGQWFvdGl1clBDN2owUXZ4bVh5U19wamZTOURyN3FCWVdYYWhSNjBJakx3a0JCOWVsQTNQQW4xYkNhZEgwWVlrTnZRS1E3SFJJdllzVE1PZFBIWWtwQ2ZWYU83MlZOQS1JRkVMRTBrb2o4U3dqWklldXFOZVdBSjRXd0d5SWh2Q0UtTjVGTGVVN3M?oc=5\" target=\"_blank\">AEP Seeks Routes for 56-Mile Power Line to Piketon Data Center Campus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NewsBreak: Local News & Alerts</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-11T00:57:48+00:00"
     },
     {
       "id": "1f20665c7d3173c6",

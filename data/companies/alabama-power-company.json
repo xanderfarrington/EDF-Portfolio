@@ -2,10 +2,24 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-12-10T06:01:41+00:00",
+  "last_updated": "2026-12-11T00:57:53+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 824,
+  "count": 827,
   "mentions": [
+    {
+      "id": "a9c698f31815c8fb",
+      "title": "Fenn Church Says Alabama Power Could Lease His Easement to Broadband Firms. Here Is What the 2019 Law Says - Energy News Beat",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOazJXOU9SMzdLblhXMV83UWZCZmtPNVBQVU9YZm43ZEplTXJfWnNucjJQV1pxemJmYkJEVThvbEVzc1BkazVZeGloRTN2QnlNdTdDbl90TGN4bFNLMnBXcTJvNUhaenh3VWRkelF5aXd2dHo5WWstSVE5eWw5T0tLMDlkUGx1Yk8xMFk0VVZkRksxblllOFdFUmV3SFZsQ3NFZGRiTlYzRjBENjk4RVJHcFJyZGlwd2gyS0tPd3hvaS1tQ2wzd01va2RxTE0wTGFzcUExdkEwRzRQanNwVDN1eVpyOERuRVJ0X1E?oc=5",
+      "domain": "news.google.com",
+      "source": "Energy News Beat",
+      "language": "English",
+      "published_at": "2026-12-10T15:31:55+00:00",
+      "summary": "Fenn Church Says Alabama Power Could Lease His Easement to Broadband Firms. Here Is What the 2019 Law Says Energy News Beat",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxOazJXOU9SMzdLblhXMV83UWZCZmtPNVBQVU9YZm43ZEplTXJfWnNucjJQV1pxemJmYkJEVThvbEVzc1BkazVZeGloRTN2QnlNdTdDbl90TGN4bFNLMnBXcTJvNUhaenh3VWRkelF5aXd2dHo5WWstSVE5eWw5T0tLMDlkUGx1Yk8xMFk0VVZkRksxblllOFdFUmV3SFZsQ3NFZGRiTlYzRjBENjk4RVJHcFJyZGlwd2gyS0tPd3hvaS1tQ2wzd01va2RxTE0wTGFzcUExdkEwRzRQanNwVDN1eVpyOERuRVJ0X1E?oc=5\" target=\"_blank\">Fenn Church Says Alabama Power Could Lease His Easement to Broadband Firms. Here Is What the 2019 Law Says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Energy News Beat</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-11T00:57:53+00:00"
+    },
     {
       "id": "3b75a5b21e676ca7",
       "title": "Alabama Power, renewable energy advocate argue over reasons for 2027 rate cut - Alabama Reflector",
@@ -19,6 +33,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-09T14:03:50+00:00"
+    },
+    {
+      "id": "379c2b26cee798e7",
+      "title": "Alabama Power, renewable energy advocate argue over reasons for 2027 rate cut - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMmN5TG9GSS1VUkpXU0hMaVFZQ04wS2lwTG5zZDc2RWdvaklKeUo5TVpmY3lzQjRQY3d2b3BtR3B2RzRIVE9YX1QwaXNza0dDcmN3a05tUFVfWkZQc2FOMUpuWXJrSFJReUN3ZndlTVRkTm5iV2V2TDBHNGpWTnVyZ29JbFFxVkEtRTJrMUhIUTkxZ1A3c29UWUVyX2RGUDBK?oc=5",
+      "domain": "news.google.com",
+      "source": "Yahoo",
+      "language": "English",
+      "published_at": "2026-12-09T11:01:54+00:00",
+      "summary": "Alabama Power, renewable energy advocate argue over reasons for 2027 rate cut Yahoo",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNMmN5TG9GSS1VUkpXU0hMaVFZQ04wS2lwTG5zZDc2RWdvaklKeUo5TVpmY3lzQjRQY3d2b3BtR3B2RzRIVE9YX1QwaXNza0dDcmN3a05tUFVfWkZQc2FOMUpuWXJrSFJReUN3ZndlTVRkTm5iV2V2TDBHNGpWTnVyZ29JbFFxVkEtRTJrMUhIUTkxZ1A3c29UWUVyX2RGUDBK?oc=5\" target=\"_blank\">Alabama Power, renewable energy advocate argue over reasons for 2027 rate cut</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-11T00:57:53+00:00"
     },
     {
       "id": "7ebb667ad2a44ef4",
@@ -117,6 +145,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-10T06:01:41+00:00"
+    },
+    {
+      "id": "301c0903ce46e10e",
+      "title": "Thousands in central Alabama without power following weekend storms - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTklyTmlWTU5mckQyOU14aDZHVmZjUmhjV2JYckV4b3AzM2Jja1NrQ01VcXZEMk5NVnQ2OTBUM0RWV1NYRC1OaUV1aVpJX2ZLVkl6MmhraEo0aG9MM05QWEp0cWh0dnJJakNBS1R0ZXpETFlzTk5FUWFuOElSWXdzVXI2bGU2eXg1d1Y4dlRnaXN4b09qdjNTNHR6d2cyNXR3dHZKOWRsakdxLTItRC05Q0NfSy05bjY1cDl4OG5qOHBRVnZJWGI4T2pRcw?oc=5",
+      "domain": "news.google.com",
+      "source": "Yahoo",
+      "language": "English",
+      "published_at": "2026-12-06T22:58:06+00:00",
+      "summary": "Thousands in central Alabama without power following weekend storms Yahoo",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNTklyTmlWTU5mckQyOU14aDZHVmZjUmhjV2JYckV4b3AzM2Jja1NrQ01VcXZEMk5NVnQ2OTBUM0RWV1NYRC1OaUV1aVpJX2ZLVkl6MmhraEo0aG9MM05QWEp0cWh0dnJJakNBS1R0ZXpETFlzTk5FUWFuOElSWXdzVXI2bGU2eXg1d1Y4dlRnaXN4b09qdjNTNHR6d2cyNXR3dHZKOWRsakdxLTItRC05Q0NfSy05bjY1cDl4OG5qOHBRVnZJWGI4T2pRcw?oc=5\" target=\"_blank\">Thousands in central Alabama without power following weekend storms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-11T00:57:53+00:00"
     },
     {
       "id": "cb6fcb28d1237245",

@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-10T06:02:07+00:00",
+  "last_updated": "2026-12-11T00:58:20+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
-      "count": 151,
-      "new_mentions_this_run": 3,
+      "count": 152,
+      "new_mentions_this_run": 4,
       "latest_mention": {
         "id": "cdb9f130ab0d7275",
         "title": "AEP talks to Ross County residents about lines to Pike data center - Chillicothe Gazette",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 824,
-      "new_mentions_this_run": 25,
+      "count": 827,
+      "new_mentions_this_run": 24,
       "latest_mention": {
-        "id": "3b75a5b21e676ca7",
-        "title": "Alabama Power, renewable energy advocate argue over reasons for 2027 rate cut - Alabama Reflector",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVTQ0X19fWW81bThXX0t2b3BGZFNfRWJNWUZXbFNhNzNrTWwtaDUzbzNvYmNkaDJWbm1RRVdrT1J2NGNlSlRZUG9tcFVrSG85bmJJOVFWUnlVcnlOSkV2RGRETzBkU0NWYW9SV01RNDZmclJPdzV2NE1KSVI0XzNSMTRmMVhEMVNYVTZaNU1QaVlzS1ZlaDRnR25hMVRCRHh5dWtycmJ2c3FmQW1KdDNUa3IzTWw?oc=5",
+        "id": "a9c698f31815c8fb",
+        "title": "Fenn Church Says Alabama Power Could Lease His Easement to Broadband Firms. Here Is What the 2019 Law Says - Energy News Beat",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOazJXOU9SMzdLblhXMV83UWZCZmtPNVBQVU9YZm43ZEplTXJfWnNucjJQV1pxemJmYkJEVThvbEVzc1BkazVZeGloRTN2QnlNdTdDbl90TGN4bFNLMnBXcTJvNUhaenh3VWRkelF5aXd2dHo5WWstSVE5eWw5T0tLMDlkUGx1Yk8xMFk0VVZkRksxblllOFdFUmV3SFZsQ3NFZGRiTlYzRjBENjk4RVJHcFJyZGlwd2gyS0tPd3hvaS1tQ2wzd01va2RxTE0wTGFzcUExdkEwRzRQanNwVDN1eVpyOERuRVJ0X1E?oc=5",
         "domain": "news.google.com",
-        "source": "Alabama Reflector",
+        "source": "Energy News Beat",
         "language": "English",
-        "published_at": "2026-12-09T11:27:04+00:00",
-        "summary": "Alabama Power, renewable energy advocate argue over reasons for 2027 rate cut Alabama Reflector",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNVTQ0X19fWW81bThXX0t2b3BGZFNfRWJNWUZXbFNhNzNrTWwtaDUzbzNvYmNkaDJWbm1RRVdrT1J2NGNlSlRZUG9tcFVrSG85bmJJOVFWUnlVcnlOSkV2RGRETzBkU0NWYW9SV01RNDZmclJPdzV2NE1KSVI0XzNSMTRmMVhEMVNYVTZaNU1QaVlzS1ZlaDRnR25hMVRCRHh5dWtycmJ2c3FmQW1KdDNUa3IzTWw?oc=5\" target=\"_blank\">Alabama Power, renewable energy advocate argue over reasons for 2027 rate cut</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Alabama Reflector</font>",
+        "published_at": "2026-12-10T15:31:55+00:00",
+        "summary": "Fenn Church Says Alabama Power Could Lease His Easement to Broadband Firms. Here Is What the 2019 Law Says Energy News Beat",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxOazJXOU9SMzdLblhXMV83UWZCZmtPNVBQVU9YZm43ZEplTXJfWnNucjJQV1pxemJmYkJEVThvbEVzc1BkazVZeGloRTN2QnlNdTdDbl90TGN4bFNLMnBXcTJvNUhaenh3VWRkelF5aXd2dHo5WWstSVE5eWw5T0tLMDlkUGx1Yk8xMFk0VVZkRksxblllOFdFUmV3SFZsQ3NFZGRiTlYzRjBENjk4RVJHcFJyZGlwd2gyS0tPd3hvaS1tQ2wzd01va2RxTE0wTGFzcUExdkEwRzRQanNwVDN1eVpyOERuRVJ0X1E?oc=5\" target=\"_blank\">Fenn Church Says Alabama Power Could Lease His Easement to Broadband Firms. Here Is What the 2019 Law Says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Energy News Beat</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-09T14:03:50+00:00"
+        "collected_at": "2026-12-11T00:57:53+00:00"
       }
     },
     {
@@ -68,29 +68,29 @@
       "name": "Crane Restart",
       "slug": "crane-restart",
       "file": "data/companies/crane-restart.json",
-      "count": 118,
-      "new_mentions_this_run": 0,
+      "count": 120,
+      "new_mentions_this_run": 3,
       "latest_mention": {
-        "id": "84d9f0f186ecfdf6",
-        "title": "Crane Clean Energy Center to conduct simulated systems testing through December - FOX43",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOdnJOS19sRGJKZTZVQ2NxclA5ZmhqQzdfSU9CZTlhandSc3hCeWluam9TUVc4MlhKaHdJZTktVzNlbk9HVlNtZFp0OVRJZTNQeURTVzRiRmZXcVk3aFczS0sySnJjRVpwblY0VkxoUTc4MHJQYmFPT05IcEtybFJFVDRwQWhHeEpELVZvQ1hadXRfazk2YWYycW5iVkY3TE5HdzB5YzExX2x6ZF9jbXNRd1BqVllhVTF5cmVNOHB1bmZYekszWHl6QThnRE92RWM0eDI3OVhMNDE0bWVWOUVIQmhMY1pydWxacFhNY1hOTU1ZZ1NwdXlBU010WGpLOHdMTFJnOUFYMA?oc=5",
+        "id": "ec82a277a38a19e4",
+        "title": "Sky View 21 | Testing starts at Crane Clean Energy Center - WHP Harrisburg",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZFZDME82b2tyc1JIZDZ6c01aU21PVWtTdFNBRWVQaTMydE5Fdm1lbm9ZQXNTclc0TjItcHphb1pkS1ZieWpkVnNyLURfeUlnVEtWYjdpeUJ6MEF1SHRLN2c5YzdkWEZ4QVJsb3BTOWdXSmdOandSeFVKVlhadTk0c0t1c0c0aTV3QjgwWHRIX2JiRHpmUUZNNWhpS1Q?oc=5",
         "domain": "news.google.com",
-        "source": "FOX43",
+        "source": "WHP Harrisburg",
         "language": "English",
-        "published_at": "2026-12-09T01:43:00+00:00",
-        "summary": "Crane Clean Energy Center to conduct simulated systems testing through December FOX43",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxOdnJOS19sRGJKZTZVQ2NxclA5ZmhqQzdfSU9CZTlhandSc3hCeWluam9TUVc4MlhKaHdJZTktVzNlbk9HVlNtZFp0OVRJZTNQeURTVzRiRmZXcVk3aFczS0sySnJjRVpwblY0VkxoUTc4MHJQYmFPT05IcEtybFJFVDRwQWhHeEpELVZvQ1hadXRfazk2YWYycW5iVkY3TE5HdzB5YzExX2x6ZF9jbXNRd1BqVllhVTF5cmVNOHB1bmZYekszWHl6QThnRE92RWM0eDI3OVhMNDE0bWVWOUVIQmhMY1pydWxacFhNY1hOTU1ZZ1NwdXlBU010WGpLOHdMTFJnOUFYMA?oc=5\" target=\"_blank\">Crane Clean Energy Center to conduct simulated systems testing through December</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX43</font>",
+        "published_at": "2026-12-09T21:45:57+00:00",
+        "summary": "Sky View 21 | Testing starts at Crane Clean Energy Center WHP Harrisburg",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNZFZDME82b2tyc1JIZDZ6c01aU21PVWtTdFNBRWVQaTMydE5Fdm1lbm9ZQXNTclc0TjItcHphb1pkS1ZieWpkVnNyLURfeUlnVEtWYjdpeUJ6MEF1SHRLN2c5YzdkWEZ4QVJsb3BTOWdXSmdOandSeFVKVlhadTk0c0t1c0c0aTV3QjgwWHRIX2JiRHpmUUZNNWhpS1Q?oc=5\" target=\"_blank\">Sky View 21 | Testing starts at Crane Clean Energy Center</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WHP Harrisburg</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-09T14:04:02+00:00"
+        "collected_at": "2026-12-11T00:58:04+00:00"
       }
     },
     {
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1111,
-      "new_mentions_this_run": 23,
+      "count": 1112,
+      "new_mentions_this_run": 21,
       "latest_mention": {
         "id": "8d61e4cfe6c9dfb3",
         "title": "Georgia Power shares emergency response preparations at Plant Vogtle - WFXG",
@@ -111,7 +111,7 @@
       "slug": "energy-dominance-financing",
       "file": "data/companies/energy-dominance-financing.json",
       "count": 77,
-      "new_mentions_this_run": 0,
+      "new_mentions_this_run": 3,
       "latest_mention": {
         "id": "6fafa278a3b282d6",
         "title": "Bridging Regional Grids: DOE's Energy Dominance Financing Commits $2.8B for 106-Mile Wyoming Intertie Transmission Project - TD World",

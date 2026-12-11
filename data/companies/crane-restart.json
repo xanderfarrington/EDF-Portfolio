@@ -2,10 +2,24 @@
   "company": "Crane Restart",
   "slug": "crane-restart",
   "query": "\"Crane Restart\" OR \"Crane Clean Energy Center\" OR \"Three Mile Island restart\"",
-  "last_updated": "2026-12-10T06:01:52+00:00",
+  "last_updated": "2026-12-11T00:58:04+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 118,
+  "count": 120,
   "mentions": [
+    {
+      "id": "ec82a277a38a19e4",
+      "title": "Sky View 21 | Testing starts at Crane Clean Energy Center - WHP Harrisburg",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZFZDME82b2tyc1JIZDZ6c01aU21PVWtTdFNBRWVQaTMydE5Fdm1lbm9ZQXNTclc0TjItcHphb1pkS1ZieWpkVnNyLURfeUlnVEtWYjdpeUJ6MEF1SHRLN2c5YzdkWEZ4QVJsb3BTOWdXSmdOandSeFVKVlhadTk0c0t1c0c0aTV3QjgwWHRIX2JiRHpmUUZNNWhpS1Q?oc=5",
+      "domain": "news.google.com",
+      "source": "WHP Harrisburg",
+      "language": "English",
+      "published_at": "2026-12-09T21:45:57+00:00",
+      "summary": "Sky View 21 | Testing starts at Crane Clean Energy Center WHP Harrisburg",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNZFZDME82b2tyc1JIZDZ6c01aU21PVWtTdFNBRWVQaTMydE5Fdm1lbm9ZQXNTclc0TjItcHphb1pkS1ZieWpkVnNyLURfeUlnVEtWYjdpeUJ6MEF1SHRLN2c5YzdkWEZ4QVJsb3BTOWdXSmdOandSeFVKVlhadTk0c0t1c0c0aTV3QjgwWHRIX2JiRHpmUUZNNWhpS1Q?oc=5\" target=\"_blank\">Sky View 21 | Testing starts at Crane Clean Energy Center</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WHP Harrisburg</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-11T00:58:04+00:00"
+    },
     {
       "id": "84d9f0f186ecfdf6",
       "title": "Crane Clean Energy Center to conduct simulated systems testing through December - FOX43",
@@ -33,6 +47,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-09T00:28:50+00:00"
+    },
+    {
+      "id": "d016a77715eecd05",
+      "title": "Residents may see steam at Crane Clean Energy Center, former Three Mile Island, during planned testing - WGAL",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbHV5VlpGUFpYb0owYXNxUUhFZWVTWnc4X0hyaFFqNlFTcUo2VFFNcU0yYTBrbWVFYVNCeGZhWWZVdHlVcEZMVVBPNEZyNWp5enVyTmNJNU05U3QzeHNuc1ZzVW8yeEFCTTNqM0FLQm9qenY2QXRfVjBtcjNOeHZZSkpDNFRObmMzTXhRSjJ6WkFwa0NudnhPdkd6bmVKQQ?oc=5",
+      "domain": "news.google.com",
+      "source": "WGAL",
+      "language": "English",
+      "published_at": "2026-12-08T15:11:00+00:00",
+      "summary": "Residents may see steam at Crane Clean Energy Center, former Three Mile Island, during planned testing WGAL",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNbHV5VlpGUFpYb0owYXNxUUhFZWVTWnc4X0hyaFFqNlFTcUo2VFFNcU0yYTBrbWVFYVNCeGZhWWZVdHlVcEZMVVBPNEZyNWp5enVyTmNJNU05U3QzeHNuc1ZzVW8yeEFCTTNqM0FLQm9qenY2QXRfVjBtcjNOeHZZSkpDNFRObmMzTXhRSjJ6WkFwa0NudnhPdkd6bmVKQQ?oc=5\" target=\"_blank\">Residents may see steam at Crane Clean Energy Center, former Three Mile Island, during planned testing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WGAL</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-11T00:58:04+00:00"
     },
     {
       "id": "44f9b7556d1eb3d0",
