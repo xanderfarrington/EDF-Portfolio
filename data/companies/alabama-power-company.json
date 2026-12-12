@@ -2,10 +2,24 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-12-11T17:28:53+00:00",
+  "last_updated": "2026-12-12T09:03:12+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 827,
+  "count": 829,
   "mentions": [
+    {
+      "id": "ae5e0a087c6cdd23",
+      "title": "BCA, Manufacture Alabama, Energy Institute, PowerSouth back Alabama Power against Fenn Church - 1819 News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY1lob1RKNDE1em1oYjhMeXIxYlZGRk1kZDQwQ1IzOFlGaGlyMm9jTFpJSmxQVTlHSk1tRi0wemkzX2VaX3lrWWcweGVkdk9Kb1NTUDNPWHY5bWNXeEQ5RlFNTkZhYWg4bVdtOXFnb0pmVzM5UFowUEJKSDN4TVRVLWZpWVdEWU56TXZBLUVqVC1neDNLand1Mm04LWkxTWlLYVlWTWxWMTdLUHVqLWU0MjZoWGxlZlNQLWtFQU1n?oc=5",
+      "domain": "news.google.com",
+      "source": "1819 News",
+      "language": "English",
+      "published_at": "2026-12-11T20:06:13+00:00",
+      "summary": "BCA, Manufacture Alabama, Energy Institute, PowerSouth back Alabama Power against Fenn Church 1819 News",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNY1lob1RKNDE1em1oYjhMeXIxYlZGRk1kZDQwQ1IzOFlGaGlyMm9jTFpJSmxQVTlHSk1tRi0wemkzX2VaX3lrWWcweGVkdk9Kb1NTUDNPWHY5bWNXeEQ5RlFNTkZhYWg4bVdtOXFnb0pmVzM5UFowUEJKSDN4TVRVLWZpWVdEWU56TXZBLUVqVC1neDNLand1Mm04LWkxTWlLYVlWTWxWMTdLUHVqLWU0MjZoWGxlZlNQLWtFQU1n?oc=5\" target=\"_blank\">BCA, Manufacture Alabama, Energy Institute, PowerSouth back Alabama Power against Fenn Church</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">1819 News</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-12T09:03:12+00:00"
+    },
     {
       "id": "a9c698f31815c8fb",
       "title": "Fenn Church Says Alabama Power Could Lease His Easement to Broadband Firms. Here Is What the 2019 Law Says - Energy News Beat",
@@ -47,6 +61,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-11T00:57:53+00:00"
+    },
+    {
+      "id": "de5b78df955dd5c8",
+      "title": "Alabama Power rate hearing in Montgomery - WBRC",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWtHSmp0SVpHZ2dVS3Q5eDlBRUZRSU5zaWVXT1FXUmhhNy10bmRrVDl2aVpNejdvbkJhbHh4ZjdVd0dJZXpkdHZMTDdRcllOOUhVdENFdVVKOWVNcEFsZW5TeTZJVWZPMnRzRllBazJwTm9KZVhQMUNVdmx2ckR3Z3JGR0VUMDBpT29iM0llalJ0Qm5hNGc?oc=5",
+      "domain": "news.google.com",
+      "source": "WBRC",
+      "language": "English",
+      "published_at": "2026-12-09T03:36:59+00:00",
+      "summary": "Alabama Power rate hearing in Montgomery WBRC",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNLWtHSmp0SVpHZ2dVS3Q5eDlBRUZRSU5zaWVXT1FXUmhhNy10bmRrVDl2aVpNejdvbkJhbHh4ZjdVd0dJZXpkdHZMTDdRcllOOUhVdENFdVVKOWVNcEFsZW5TeTZJVWZPMnRzRllBazJwTm9KZVhQMUNVdmx2ckR3Z3JGR0VUMDBpT29iM0llalJ0Qm5hNGc?oc=5\" target=\"_blank\">Alabama Power rate hearing in Montgomery</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WBRC</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-12T09:03:12+00:00"
     },
     {
       "id": "7ebb667ad2a44ef4",

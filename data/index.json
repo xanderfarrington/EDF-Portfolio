@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T17:29:20+00:00",
+  "last_updated": "2026-12-12T09:03:39+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 827,
+      "count": 829,
       "new_mentions_this_run": 24,
       "latest_mention": {
-        "id": "a9c698f31815c8fb",
-        "title": "Fenn Church Says Alabama Power Could Lease His Easement to Broadband Firms. Here Is What the 2019 Law Says - Energy News Beat",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOazJXOU9SMzdLblhXMV83UWZCZmtPNVBQVU9YZm43ZEplTXJfWnNucjJQV1pxemJmYkJEVThvbEVzc1BkazVZeGloRTN2QnlNdTdDbl90TGN4bFNLMnBXcTJvNUhaenh3VWRkelF5aXd2dHo5WWstSVE5eWw5T0tLMDlkUGx1Yk8xMFk0VVZkRksxblllOFdFUmV3SFZsQ3NFZGRiTlYzRjBENjk4RVJHcFJyZGlwd2gyS0tPd3hvaS1tQ2wzd01va2RxTE0wTGFzcUExdkEwRzRQanNwVDN1eVpyOERuRVJ0X1E?oc=5",
+        "id": "ae5e0a087c6cdd23",
+        "title": "BCA, Manufacture Alabama, Energy Institute, PowerSouth back Alabama Power against Fenn Church - 1819 News",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY1lob1RKNDE1em1oYjhMeXIxYlZGRk1kZDQwQ1IzOFlGaGlyMm9jTFpJSmxQVTlHSk1tRi0wemkzX2VaX3lrWWcweGVkdk9Kb1NTUDNPWHY5bWNXeEQ5RlFNTkZhYWg4bVdtOXFnb0pmVzM5UFowUEJKSDN4TVRVLWZpWVdEWU56TXZBLUVqVC1neDNLand1Mm04LWkxTWlLYVlWTWxWMTdLUHVqLWU0MjZoWGxlZlNQLWtFQU1n?oc=5",
         "domain": "news.google.com",
-        "source": "Energy News Beat",
+        "source": "1819 News",
         "language": "English",
-        "published_at": "2026-12-10T15:31:55+00:00",
-        "summary": "Fenn Church Says Alabama Power Could Lease His Easement to Broadband Firms. Here Is What the 2019 Law Says Energy News Beat",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxOazJXOU9SMzdLblhXMV83UWZCZmtPNVBQVU9YZm43ZEplTXJfWnNucjJQV1pxemJmYkJEVThvbEVzc1BkazVZeGloRTN2QnlNdTdDbl90TGN4bFNLMnBXcTJvNUhaenh3VWRkelF5aXd2dHo5WWstSVE5eWw5T0tLMDlkUGx1Yk8xMFk0VVZkRksxblllOFdFUmV3SFZsQ3NFZGRiTlYzRjBENjk4RVJHcFJyZGlwd2gyS0tPd3hvaS1tQ2wzd01va2RxTE0wTGFzcUExdkEwRzRQanNwVDN1eVpyOERuRVJ0X1E?oc=5\" target=\"_blank\">Fenn Church Says Alabama Power Could Lease His Easement to Broadband Firms. Here Is What the 2019 Law Says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Energy News Beat</font>",
+        "published_at": "2026-12-11T20:06:13+00:00",
+        "summary": "BCA, Manufacture Alabama, Energy Institute, PowerSouth back Alabama Power against Fenn Church 1819 News",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNY1lob1RKNDE1em1oYjhMeXIxYlZGRk1kZDQwQ1IzOFlGaGlyMm9jTFpJSmxQVTlHSk1tRi0wemkzX2VaX3lrWWcweGVkdk9Kb1NTUDNPWHY5bWNXeEQ5RlFNTkZhYWg4bVdtOXFnb0pmVzM5UFowUEJKSDN4TVRVLWZpWVdEWU56TXZBLUVqVC1neDNLand1Mm04LWkxTWlLYVlWTWxWMTdLUHVqLWU0MjZoWGxlZlNQLWtFQU1n?oc=5\" target=\"_blank\">BCA, Manufacture Alabama, Energy Institute, PowerSouth back Alabama Power against Fenn Church</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">1819 News</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-11T00:57:53+00:00"
+        "collected_at": "2026-12-12T09:03:12+00:00"
       }
     },
     {
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1115,
-      "new_mentions_this_run": 21,
+      "count": 1119,
+      "new_mentions_this_run": 20,
       "latest_mention": {
-        "id": "f7be84abf0d150be",
-        "title": "Georgia Power Loses Bid to Shift Blame in Mesothelioma Case - Mesothelioma.net",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOekFaS2dFbzZHeUVpWU5fdkUwWG5GaTY0N1JKNTQwcHlqcnRhWFYxdnA3T1dTWjRBaXBDaGRHRmZUREVkOE9qaGsycGQwUlBXNzVxZGRKd2w0Zm5VVVZxVW5MMmItUU9lSExTUnl0VTZ3Wlh0bnpYMXV6U2NYVEF4QWdDQkw1NEpTbURubXUxSFprakdYRmJ6SjdzRXAyeDlRUnhFNDJ3?oc=5",
+        "id": "b2249169a815d5c2",
+        "title": "Savannah went underground first: Georgia Power’s electrical network turns 100 - WTOC",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT21WdjE0dVhYLWtuNDhKLVFtLTM2TVFQNE9sUjVqOElNaFdlWGNJSUhuLVVjMVZtWklybVp6cVpGTS1tM0tmZWRZZkhuLTVqanB4eG1QUGdYdXlkWGhWV3YyQjVwQXV4WVBJWEhhYTY4dExJRXBTSENxcHIwYmQtaFZFOFVhSkFJY0lXbnBDQ19HcmpudlBjaTBSNUdKOGtZeGRWZ2UxbUdwaWdh0gHAAUFVX3lxTE5lOXRuUG4zWnNFUkNYc0R3bVkwMGwzQ0JnUnRfOFpOb3RPejJLWHF3UjBaTUJCRjcxRGlQd0RYM2dtRDgyWm5BeXNxSXFmUWlxU0w4Y3dwb0twNXVyaWhwUXBJMDBueDRoNEpabDA0WFBFYjdaTjY0aklyUFVWeEZsQmxNRWlSM18yNGYxQk5fUXVOUVlvaUs3cmVYQXd0RTZlNlFfRHhZeDc2S1pQYnoyVTU2WndDWFZ5OUdKaTJYQQ?oc=5",
         "domain": "news.google.com",
-        "source": "Mesothelioma.net",
+        "source": "WTOC",
         "language": "English",
-        "published_at": "2026-12-11T15:02:19+00:00",
-        "summary": "Georgia Power Loses Bid to Shift Blame in Mesothelioma Case Mesothelioma.net",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOekFaS2dFbzZHeUVpWU5fdkUwWG5GaTY0N1JKNTQwcHlqcnRhWFYxdnA3T1dTWjRBaXBDaGRHRmZUREVkOE9qaGsycGQwUlBXNzVxZGRKd2w0Zm5VVVZxVW5MMmItUU9lSExTUnl0VTZ3Wlh0bnpYMXV6U2NYVEF4QWdDQkw1NEpTbURubXUxSFprakdYRmJ6SjdzRXAyeDlRUnhFNDJ3?oc=5\" target=\"_blank\">Georgia Power Loses Bid to Shift Blame in Mesothelioma Case</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mesothelioma.net</font>",
+        "published_at": "2026-12-11T22:34:00+00:00",
+        "summary": "Savannah went underground first: Georgia Power’s electrical network turns 100 WTOC",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQT21WdjE0dVhYLWtuNDhKLVFtLTM2TVFQNE9sUjVqOElNaFdlWGNJSUhuLVVjMVZtWklybVp6cVpGTS1tM0tmZWRZZkhuLTVqanB4eG1QUGdYdXlkWGhWV3YyQjVwQXV4WVBJWEhhYTY4dExJRXBTSENxcHIwYmQtaFZFOFVhSkFJY0lXbnBDQ19HcmpudlBjaTBSNUdKOGtZeGRWZ2UxbUdwaWdh0gHAAUFVX3lxTE5lOXRuUG4zWnNFUkNYc0R3bVkwMGwzQ0JnUnRfOFpOb3RPejJLWHF3UjBaTUJCRjcxRGlQd0RYM2dtRDgyWm5BeXNxSXFmUWlxU0w4Y3dwb0twNXVyaWhwUXBJMDBueDRoNEpabDA0WFBFYjdaTjY0aklyUFVWeEZsQmxNRWlSM18yNGYxQk5fUXVOUVlvaUs3cmVYQXd0RTZlNlFfRHhZeDc2S1pQYnoyVTU2WndDWFZ5OUdKaTJYQQ?oc=5\" target=\"_blank\">Savannah went underground first: Georgia Power’s electrical network turns 100</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WTOC</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-11T17:29:09+00:00"
+        "collected_at": "2026-12-12T09:03:28+00:00"
       }
     },
     {
@@ -111,7 +111,7 @@
       "slug": "energy-dominance-financing",
       "file": "data/companies/energy-dominance-financing.json",
       "count": 77,
-      "new_mentions_this_run": 3,
+      "new_mentions_this_run": 2,
       "latest_mention": {
         "id": "6fafa278a3b282d6",
         "title": "Bridging Regional Grids: DOE's Energy Dominance Financing Commits $2.8B for 106-Mile Wyoming Intertie Transmission Project - TD World",

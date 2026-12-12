@@ -2,10 +2,38 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-11T17:29:09+00:00",
+  "last_updated": "2026-12-12T09:03:28+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1115,
+  "count": 1119,
   "mentions": [
+    {
+      "id": "b2249169a815d5c2",
+      "title": "Savannah went underground first: Georgia Power’s electrical network turns 100 - WTOC",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT21WdjE0dVhYLWtuNDhKLVFtLTM2TVFQNE9sUjVqOElNaFdlWGNJSUhuLVVjMVZtWklybVp6cVpGTS1tM0tmZWRZZkhuLTVqanB4eG1QUGdYdXlkWGhWV3YyQjVwQXV4WVBJWEhhYTY4dExJRXBTSENxcHIwYmQtaFZFOFVhSkFJY0lXbnBDQ19HcmpudlBjaTBSNUdKOGtZeGRWZ2UxbUdwaWdh0gHAAUFVX3lxTE5lOXRuUG4zWnNFUkNYc0R3bVkwMGwzQ0JnUnRfOFpOb3RPejJLWHF3UjBaTUJCRjcxRGlQd0RYM2dtRDgyWm5BeXNxSXFmUWlxU0w4Y3dwb0twNXVyaWhwUXBJMDBueDRoNEpabDA0WFBFYjdaTjY0aklyUFVWeEZsQmxNRWlSM18yNGYxQk5fUXVOUVlvaUs3cmVYQXd0RTZlNlFfRHhZeDc2S1pQYnoyVTU2WndDWFZ5OUdKaTJYQQ?oc=5",
+      "domain": "news.google.com",
+      "source": "WTOC",
+      "language": "English",
+      "published_at": "2026-12-11T22:34:00+00:00",
+      "summary": "Savannah went underground first: Georgia Power’s electrical network turns 100 WTOC",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQT21WdjE0dVhYLWtuNDhKLVFtLTM2TVFQNE9sUjVqOElNaFdlWGNJSUhuLVVjMVZtWklybVp6cVpGTS1tM0tmZWRZZkhuLTVqanB4eG1QUGdYdXlkWGhWV3YyQjVwQXV4WVBJWEhhYTY4dExJRXBTSENxcHIwYmQtaFZFOFVhSkFJY0lXbnBDQ19HcmpudlBjaTBSNUdKOGtZeGRWZ2UxbUdwaWdh0gHAAUFVX3lxTE5lOXRuUG4zWnNFUkNYc0R3bVkwMGwzQ0JnUnRfOFpOb3RPejJLWHF3UjBaTUJCRjcxRGlQd0RYM2dtRDgyWm5BeXNxSXFmUWlxU0w4Y3dwb0twNXVyaWhwUXBJMDBueDRoNEpabDA0WFBFYjdaTjY0aklyUFVWeEZsQmxNRWlSM18yNGYxQk5fUXVOUVlvaUs3cmVYQXd0RTZlNlFfRHhZeDc2S1pQYnoyVTU2WndDWFZ5OUdKaTJYQQ?oc=5\" target=\"_blank\">Savannah went underground first: Georgia Power’s electrical network turns 100</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WTOC</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-12T09:03:28+00:00"
+    },
+    {
+      "id": "5b7ab861bcfedf70",
+      "title": "Georgia Power names John Asbell Southwest Region executive - Valdosta Daily Times",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTDQwdkhVTjdwb0pPUk9jdXd2LUJFYUJTOUZWdjlyQmhLcGVMQVJMN3NpMDk2SmVUc1FaRWhOTU1ESHV4d2tiT2Z4SDlHNGtZZ3QyaEQ0YnFYUkM2MmFhamcxRTU0cUFIRXp0RFlaMTFRTHo2bmh5ZmUxQ3lmRmJfMk5JLXNUUlgtOHh4RXZFeGlMMTlIWFlSYndUNzVmcW96VHhr?oc=5",
+      "domain": "news.google.com",
+      "source": "Valdosta Daily Times",
+      "language": "English",
+      "published_at": "2026-12-11T21:19:37+00:00",
+      "summary": "Georgia Power names John Asbell Southwest Region executive Valdosta Daily Times",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNTDQwdkhVTjdwb0pPUk9jdXd2LUJFYUJTOUZWdjlyQmhLcGVMQVJMN3NpMDk2SmVUc1FaRWhOTU1ESHV4d2tiT2Z4SDlHNGtZZ3QyaEQ0YnFYUkM2MmFhamcxRTU0cUFIRXp0RFlaMTFRTHo2bmh5ZmUxQ3lmRmJfMk5JLXNUUlgtOHh4RXZFeGlMMTlIWFlSYndUNzVmcW96VHhr?oc=5\" target=\"_blank\">Georgia Power names John Asbell Southwest Region executive</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Valdosta Daily Times</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-12T09:03:28+00:00"
+    },
     {
       "id": "f7be84abf0d150be",
       "title": "Georgia Power Loses Bid to Shift Blame in Mesothelioma Case - Mesothelioma.net",
@@ -33,6 +61,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-11T17:29:09+00:00"
+    },
+    {
+      "id": "c0849d871df6f7d4",
+      "title": "Georgia Power celebrates 100 years underground - WTOC",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRVpMb0dXc2xCQjVfMFZJbU0yS1V0V1VKZ3FBVG9UNUp4dzFObVJlNmdWTXVnT1hDb2dnTVlod1RxUE0xc1l3ZGQ1NTFGaFU2TUc4ZTNLcDNhVXVaM1owUm5DY1cyb09SOXRJb0lxWXk3ZHJ1bFVzZGduUllBWER4Z0xjQl8wNWR0NUtLZkNR?oc=5",
+      "domain": "news.google.com",
+      "source": "WTOC",
+      "language": "English",
+      "published_at": "2026-12-11T01:17:08+00:00",
+      "summary": "Georgia Power celebrates 100 years underground WTOC",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPRVpMb0dXc2xCQjVfMFZJbU0yS1V0V1VKZ3FBVG9UNUp4dzFObVJlNmdWTXVnT1hDb2dnTVlod1RxUE0xc1l3ZGQ1NTFGaFU2TUc4ZTNLcDNhVXVaM1owUm5DY1cyb09SOXRJb0lxWXk3ZHJ1bFVzZGduUllBWER4Z0xjQl8wNWR0NUtLZkNR?oc=5\" target=\"_blank\">Georgia Power celebrates 100 years underground</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WTOC</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-12T09:03:28+00:00"
     },
     {
       "id": "8d61e4cfe6c9dfb3",
@@ -383,6 +425,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-02T07:27:51+00:00"
+    },
+    {
+      "id": "8ddf48f7194ce4f6",
+      "title": "Falcons, Georgia Power to give coats to 400 Atlanta students - FOX 5 Atlanta",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOU1kNFNXalg1bzFxU3R2QkdOd3VWUGlIczg4M25EcUs2Xy1ZV2pheHVZd3E1dG1ONjlBV3ZHOUpzWW1abmZHOEgtdGtaeTBkWlRzWngwUmNKZTA0RjFBOWhRMFV2VGtzV3RXd20wVUloX1RsT1dRc0x5YVdoN3Raek5CMl9Va3l2MTVORU5Ca9IBlAFBVV95cUxOTE83OGl1cnhzSDdsN3ptWFJRZzluNENmVG5kU0ZfWUFLejZ1TUE1R3JMcHBfd285YmJCMko1b1p4d3NmVlV1WDREdWxMaW50SkZHNHVVQ3RJZlJyNG1HMUxHX3g0Rldyelp2VWtyN0xSOHNNSjZHRmkyREo3a1VIWTl0bFNuaVY5QnpWM0xWRXR4d2cz?oc=5",
+      "domain": "news.google.com",
+      "source": "FOX 5 Atlanta",
+      "language": "English",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "summary": "Falcons, Georgia Power to give coats to 400 Atlanta students FOX 5 Atlanta",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPOU1kNFNXalg1bzFxU3R2QkdOd3VWUGlIczg4M25EcUs2Xy1ZV2pheHVZd3E1dG1ONjlBV3ZHOUpzWW1abmZHOEgtdGtaeTBkWlRzWngwUmNKZTA0RjFBOWhRMFV2VGtzV3RXd20wVUloX1RsT1dRc0x5YVdoN3Raek5CMl9Va3l2MTVORU5Ca9IBlAFBVV95cUxOTE83OGl1cnhzSDdsN3ptWFJRZzluNENmVG5kU0ZfWUFLejZ1TUE1R3JMcHBfd285YmJCMko1b1p4d3NmVlV1WDREdWxMaW50SkZHNHVVQ3RJZlJyNG1HMUxHX3g0Rldyelp2VWtyN0xSOHNNSjZHRmkyREo3a1VIWTl0bFNuaVY5QnpWM0xWRXR4d2cz?oc=5\" target=\"_blank\">Falcons, Georgia Power to give coats to 400 Atlanta students</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FOX 5 Atlanta</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-12T09:03:28+00:00"
     },
     {
       "id": "8a3e4a94c056e497",
