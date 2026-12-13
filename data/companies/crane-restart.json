@@ -2,9 +2,9 @@
   "company": "Crane Restart",
   "slug": "crane-restart",
   "query": "\"Crane Restart\" OR \"Crane Clean Energy Center\" OR \"Three Mile Island restart\"",
-  "last_updated": "2026-12-13T01:43:30+00:00",
+  "last_updated": "2026-12-13T15:21:25+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 120,
+  "count": 121,
   "mentions": [
     {
       "id": "ec82a277a38a19e4",
@@ -33,6 +33,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-09T14:04:02+00:00"
+    },
+    {
+      "id": "1f9a5a87cf588919",
+      "title": "Crane Clean Energy Center to conduct simulated systems testing through December - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLW1PbTY0REJURXJqMU1pMFBIcUFwMjlySXpzWlN6VDRocUZlRV9IQXhwMEJrTXhjWExXSE8xbGNON2lIdC1GZG1QRXMtcnhCOEdIb0dSdDM3eVppOW1ocXFDMWpjckUyMWRxSERpeVRQdzVUSVRrOE83c0RzQUlvMDdzbzF2aFVBbjk4RkVUeDI?oc=5",
+      "domain": "news.google.com",
+      "source": "Yahoo",
+      "language": "English",
+      "published_at": "2026-12-09T01:43:00+00:00",
+      "summary": "Crane Clean Energy Center to conduct simulated systems testing through December Yahoo",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQLW1PbTY0REJURXJqMU1pMFBIcUFwMjlySXpzWlN6VDRocUZlRV9IQXhwMEJrTXhjWExXSE8xbGNON2lIdC1GZG1QRXMtcnhCOEdIb0dSdDM3eVppOW1ocXFDMWpjckUyMWRxSERpeVRQdzVUSVRrOE83c0RzQUlvMDdzbzF2aFVBbjk4RkVUeDI?oc=5\" target=\"_blank\">Crane Clean Energy Center to conduct simulated systems testing through December</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-13T15:21:25+00:00"
     },
     {
       "id": "9a1d598dba658fba",

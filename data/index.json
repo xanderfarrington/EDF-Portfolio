@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T01:43:46+00:00",
+  "last_updated": "2026-12-13T15:21:41+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -68,7 +68,7 @@
       "name": "Crane Restart",
       "slug": "crane-restart",
       "file": "data/companies/crane-restart.json",
-      "count": 120,
+      "count": 121,
       "new_mentions_this_run": 3,
       "latest_mention": {
         "id": "ec82a277a38a19e4",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1119,
-      "new_mentions_this_run": 19,
+      "count": 1120,
+      "new_mentions_this_run": 18,
       "latest_mention": {
-        "id": "b2249169a815d5c2",
-        "title": "Savannah went underground first: Georgia Power’s electrical network turns 100 - WTOC",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT21WdjE0dVhYLWtuNDhKLVFtLTM2TVFQNE9sUjVqOElNaFdlWGNJSUhuLVVjMVZtWklybVp6cVpGTS1tM0tmZWRZZkhuLTVqanB4eG1QUGdYdXlkWGhWV3YyQjVwQXV4WVBJWEhhYTY4dExJRXBTSENxcHIwYmQtaFZFOFVhSkFJY0lXbnBDQ19HcmpudlBjaTBSNUdKOGtZeGRWZ2UxbUdwaWdh0gHAAUFVX3lxTE5lOXRuUG4zWnNFUkNYc0R3bVkwMGwzQ0JnUnRfOFpOb3RPejJLWHF3UjBaTUJCRjcxRGlQd0RYM2dtRDgyWm5BeXNxSXFmUWlxU0w4Y3dwb0twNXVyaWhwUXBJMDBueDRoNEpabDA0WFBFYjdaTjY0aklyUFVWeEZsQmxNRWlSM18yNGYxQk5fUXVOUVlvaUs3cmVYQXd0RTZlNlFfRHhZeDc2S1pQYnoyVTU2WndDWFZ5OUdKaTJYQQ?oc=5",
+        "id": "a4137d35d756765a",
+        "title": "Water rates, Georgia Power easement on Alto agenda - Now Georgia",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TVlM4ZVNFczRNX2ZtNjJpYWZFZ05RaVpHZDZIemlnZlNFQ3J0VW80VjVlN0hCaVVpR2pMZ1lHdHVJQUgtNVBHeGtFTW1BSmozMEhmaWl1NlE0ZHZOZHJUUm5TMjFtQ0ZMU2pQSkNNTWRMQ1BvcWlNLXJpVGprZw?oc=5",
         "domain": "news.google.com",
-        "source": "WTOC",
+        "source": "Now Georgia",
         "language": "English",
-        "published_at": "2026-12-11T22:34:00+00:00",
-        "summary": "Savannah went underground first: Georgia Power’s electrical network turns 100 WTOC",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQT21WdjE0dVhYLWtuNDhKLVFtLTM2TVFQNE9sUjVqOElNaFdlWGNJSUhuLVVjMVZtWklybVp6cVpGTS1tM0tmZWRZZkhuLTVqanB4eG1QUGdYdXlkWGhWV3YyQjVwQXV4WVBJWEhhYTY4dExJRXBTSENxcHIwYmQtaFZFOFVhSkFJY0lXbnBDQ19HcmpudlBjaTBSNUdKOGtZeGRWZ2UxbUdwaWdh0gHAAUFVX3lxTE5lOXRuUG4zWnNFUkNYc0R3bVkwMGwzQ0JnUnRfOFpOb3RPejJLWHF3UjBaTUJCRjcxRGlQd0RYM2dtRDgyWm5BeXNxSXFmUWlxU0w4Y3dwb0twNXVyaWhwUXBJMDBueDRoNEpabDA0WFBFYjdaTjY0aklyUFVWeEZsQmxNRWlSM18yNGYxQk5fUXVOUVlvaUs3cmVYQXd0RTZlNlFfRHhZeDc2S1pQYnoyVTU2WndDWFZ5OUdKaTJYQQ?oc=5\" target=\"_blank\">Savannah went underground first: Georgia Power’s electrical network turns 100</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WTOC</font>",
+        "published_at": "2026-12-13T15:00:20+00:00",
+        "summary": "Water rates, Georgia Power easement on Alto agenda Now Georgia",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5TVlM4ZVNFczRNX2ZtNjJpYWZFZ05RaVpHZDZIemlnZlNFQ3J0VW80VjVlN0hCaVVpR2pMZ1lHdHVJQUgtNVBHeGtFTW1BSmozMEhmaWl1NlE0ZHZOZHJUUm5TMjFtQ0ZMU2pQSkNNTWRMQ1BvcWlNLXJpVGprZw?oc=5\" target=\"_blank\">Water rates, Georgia Power easement on Alto agenda</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Now Georgia</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-12T09:03:28+00:00"
+        "collected_at": "2026-12-13T15:21:30+00:00"
       }
     },
     {

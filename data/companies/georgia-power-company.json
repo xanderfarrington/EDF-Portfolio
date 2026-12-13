@@ -2,10 +2,24 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-13T01:43:35+00:00",
+  "last_updated": "2026-12-13T15:21:30+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1119,
+  "count": 1120,
   "mentions": [
+    {
+      "id": "a4137d35d756765a",
+      "title": "Water rates, Georgia Power easement on Alto agenda - Now Georgia",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TVlM4ZVNFczRNX2ZtNjJpYWZFZ05RaVpHZDZIemlnZlNFQ3J0VW80VjVlN0hCaVVpR2pMZ1lHdHVJQUgtNVBHeGtFTW1BSmozMEhmaWl1NlE0ZHZOZHJUUm5TMjFtQ0ZMU2pQSkNNTWRMQ1BvcWlNLXJpVGprZw?oc=5",
+      "domain": "news.google.com",
+      "source": "Now Georgia",
+      "language": "English",
+      "published_at": "2026-12-13T15:00:20+00:00",
+      "summary": "Water rates, Georgia Power easement on Alto agenda Now Georgia",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5TVlM4ZVNFczRNX2ZtNjJpYWZFZ05RaVpHZDZIemlnZlNFQ3J0VW80VjVlN0hCaVVpR2pMZ1lHdHVJQUgtNVBHeGtFTW1BSmozMEhmaWl1NlE0ZHZOZHJUUm5TMjFtQ0ZMU2pQSkNNTWRMQ1BvcWlNLXJpVGprZw?oc=5\" target=\"_blank\">Water rates, Georgia Power easement on Alto agenda</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Now Georgia</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-13T15:21:30+00:00"
+    },
     {
       "id": "b2249169a815d5c2",
       "title": "Savannah went underground first: Georgia Power’s electrical network turns 100 - WTOC",
