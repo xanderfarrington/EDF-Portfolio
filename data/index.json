@@ -1,46 +1,46 @@
 {
-  "last_updated": "2026-12-13T15:21:41+00:00",
+  "last_updated": "2026-12-14T06:00:26+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
-      "count": 152,
-      "new_mentions_this_run": 3,
+      "count": 153,
+      "new_mentions_this_run": 4,
       "latest_mention": {
-        "id": "cdb9f130ab0d7275",
-        "title": "AEP talks to Ross County residents about lines to Pike data center - Chillicothe Gazette",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQy02SFBkMHNlem4tbVhYdWhCLWtfald2VzNVWVRMSWd4MWRYVWtSek1RbmhpX1NtWUtpLTNFaFA2WWpHeU5fNG5pZ0FVamdRN2VrZnVVSWJEMTQ3Y1JXM2hJWjE3cjh6YW94NFhGR2tVWVZabU15dTl6c05iaWRVZU5IYzZHcVVhblZYcDJPMnhPN1pTYkhZVHM2MmU5T0FabURraEU1T29yaTVXdC1DeDFZNEVORlVRbkZjenlaWkQzWGdlc3BOdG9IZmxHWVVHTG1XQ2Nlcw?oc=5",
+        "id": "8e6eacf3c148d26e",
+        "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yYnZqQTZvNG14Rlg3TDRhRFM1NHBWTTl4MVBDMFBUSDd3ZWVBSldrMUp3blJ2T1JiQ21hTHFDc2I2RDhMZEpsbGIwbHNkamNHMHc?oc=5",
         "domain": "news.google.com",
-        "source": "Chillicothe Gazette",
+        "source": "StockTitan",
         "language": "English",
-        "published_at": "2026-12-07T10:05:00+00:00",
-        "summary": "AEP talks to Ross County residents about lines to Pike data center Chillicothe Gazette",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQy02SFBkMHNlem4tbVhYdWhCLWtfald2VzNVWVRMSWd4MWRYVWtSek1RbmhpX1NtWUtpLTNFaFA2WWpHeU5fNG5pZ0FVamdRN2VrZnVVSWJEMTQ3Y1JXM2hJWjE3cjh6YW94NFhGR2tVWVZabU15dTl6c05iaWRVZU5IYzZHcVVhblZYcDJPMnhPN1pTYkhZVHM2MmU5T0FabURraEU1T29yaTVXdC1DeDFZNEVORlVRbkZjenlaWkQzWGdlc3BOdG9IZmxHWVVHTG1XQ2Nlcw?oc=5\" target=\"_blank\">AEP talks to Ross County residents about lines to Pike data center</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chillicothe Gazette</font>",
+        "published_at": "2026-12-11T08:00:00+00:00",
+        "summary": "American Electric Power Company (AEP) Stock Price, News & Analysis StockTitan",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yYnZqQTZvNG14Rlg3TDRhRFM1NHBWTTl4MVBDMFBUSDd3ZWVBSldrMUp3blJ2T1JiQ21hTHFDc2I2RDhMZEpsbGIwbHNkamNHMHc?oc=5\" target=\"_blank\">American Electric Power Company (AEP) Stock Price, News & Analysis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">StockTitan</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-07T10:51:33+00:00"
+        "collected_at": "2026-12-14T05:59:54+00:00"
       }
     },
     {
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 829,
-      "new_mentions_this_run": 24,
+      "count": 830,
+      "new_mentions_this_run": 23,
       "latest_mention": {
-        "id": "ae5e0a087c6cdd23",
-        "title": "BCA, Manufacture Alabama, Energy Institute, PowerSouth back Alabama Power against Fenn Church - 1819 News",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY1lob1RKNDE1em1oYjhMeXIxYlZGRk1kZDQwQ1IzOFlGaGlyMm9jTFpJSmxQVTlHSk1tRi0wemkzX2VaX3lrWWcweGVkdk9Kb1NTUDNPWHY5bWNXeEQ5RlFNTkZhYWg4bVdtOXFnb0pmVzM5UFowUEJKSDN4TVRVLWZpWVdEWU56TXZBLUVqVC1neDNLand1Mm04LWkxTWlLYVlWTWxWMTdLUHVqLWU0MjZoWGxlZlNQLWtFQU1n?oc=5",
+        "id": "2f72d7896471dbab",
+        "title": "Landowner barricades property with 53-foot trailers, hosts BBQ in Alabama Power land fight - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU3IxOUY5bk1BWmJmZW5NX2VMQjlhLWtxT3RVbkpGc29GSnBJY3RKS2NEVTJlOVFieVFiY0lJY0pJQVpsSk1jOHYya3BWeFcyTHl2cmVHTjNnZE5PQTFzTTZSVkNtaGJ2eHJXck9LNnZpSDBHd09PMHozVktBUzZ5aENld1plUk1OZl9yY2ZDUWpJVmhTbGc?oc=5",
         "domain": "news.google.com",
-        "source": "1819 News",
+        "source": "Yahoo",
         "language": "English",
-        "published_at": "2026-12-11T20:06:13+00:00",
-        "summary": "BCA, Manufacture Alabama, Energy Institute, PowerSouth back Alabama Power against Fenn Church 1819 News",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNY1lob1RKNDE1em1oYjhMeXIxYlZGRk1kZDQwQ1IzOFlGaGlyMm9jTFpJSmxQVTlHSk1tRi0wemkzX2VaX3lrWWcweGVkdk9Kb1NTUDNPWHY5bWNXeEQ5RlFNTkZhYWg4bVdtOXFnb0pmVzM5UFowUEJKSDN4TVRVLWZpWVdEWU56TXZBLUVqVC1neDNLand1Mm04LWkxTWlLYVlWTWxWMTdLUHVqLWU0MjZoWGxlZlNQLWtFQU1n?oc=5\" target=\"_blank\">BCA, Manufacture Alabama, Energy Institute, PowerSouth back Alabama Power against Fenn Church</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">1819 News</font>",
+        "published_at": "2026-12-14T03:03:00+00:00",
+        "summary": "Landowner barricades property with 53-foot trailers, hosts BBQ in Alabama Power land fight Yahoo",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNU3IxOUY5bk1BWmJmZW5NX2VMQjlhLWtxT3RVbkpGc29GSnBJY3RKS2NEVTJlOVFieVFiY0lJY0pJQVpsSk1jOHYya3BWeFcyTHl2cmVHTjNnZE5PQTFzTTZSVkNtaGJ2eHJXck9LNnZpSDBHd09PMHozVktBUzZ5aENld1plUk1OZl9yY2ZDUWpJVmhTbGc?oc=5\" target=\"_blank\">Landowner barricades property with 53-foot trailers, hosts BBQ in Alabama Power land fight</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-12T09:03:12+00:00"
+        "collected_at": "2026-12-14T05:59:59+00:00"
       }
     },
     {
@@ -90,7 +90,7 @@
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
       "count": 1120,
-      "new_mentions_this_run": 18,
+      "new_mentions_this_run": 0,
       "latest_mention": {
         "id": "a4137d35d756765a",
         "title": "Water rates, Georgia Power easement on Alto agenda - Now Georgia",

@@ -2,10 +2,24 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-12-13T15:21:14+00:00",
+  "last_updated": "2026-12-14T05:59:59+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 829,
+  "count": 830,
   "mentions": [
+    {
+      "id": "2f72d7896471dbab",
+      "title": "Landowner barricades property with 53-foot trailers, hosts BBQ in Alabama Power land fight - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU3IxOUY5bk1BWmJmZW5NX2VMQjlhLWtxT3RVbkpGc29GSnBJY3RKS2NEVTJlOVFieVFiY0lJY0pJQVpsSk1jOHYya3BWeFcyTHl2cmVHTjNnZE5PQTFzTTZSVkNtaGJ2eHJXck9LNnZpSDBHd09PMHozVktBUzZ5aENld1plUk1OZl9yY2ZDUWpJVmhTbGc?oc=5",
+      "domain": "news.google.com",
+      "source": "Yahoo",
+      "language": "English",
+      "published_at": "2026-12-14T03:03:00+00:00",
+      "summary": "Landowner barricades property with 53-foot trailers, hosts BBQ in Alabama Power land fight Yahoo",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNU3IxOUY5bk1BWmJmZW5NX2VMQjlhLWtxT3RVbkpGc29GSnBJY3RKS2NEVTJlOVFieVFiY0lJY0pJQVpsSk1jOHYya3BWeFcyTHl2cmVHTjNnZE5PQTFzTTZSVkNtaGJ2eHJXck9LNnZpSDBHd09PMHozVktBUzZ5aENld1plUk1OZl9yY2ZDUWpJVmhTbGc?oc=5\" target=\"_blank\">Landowner barricades property with 53-foot trailers, hosts BBQ in Alabama Power land fight</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-14T05:59:59+00:00"
+    },
     {
       "id": "ae5e0a087c6cdd23",
       "title": "BCA, Manufacture Alabama, Energy Institute, PowerSouth back Alabama Power against Fenn Church - 1819 News",

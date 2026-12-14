@@ -2,10 +2,24 @@
   "company": "AEP Transmission",
   "slug": "aep-transmission",
   "query": "\"AEP Transmission\"",
-  "last_updated": "2026-12-13T15:21:08+00:00",
+  "last_updated": "2026-12-14T05:59:54+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 152,
+  "count": 153,
   "mentions": [
+    {
+      "id": "8e6eacf3c148d26e",
+      "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yYnZqQTZvNG14Rlg3TDRhRFM1NHBWTTl4MVBDMFBUSDd3ZWVBSldrMUp3blJ2T1JiQ21hTHFDc2I2RDhMZEpsbGIwbHNkamNHMHc?oc=5",
+      "domain": "news.google.com",
+      "source": "StockTitan",
+      "language": "English",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "summary": "American Electric Power Company (AEP) Stock Price, News & Analysis StockTitan",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yYnZqQTZvNG14Rlg3TDRhRFM1NHBWTTl4MVBDMFBUSDd3ZWVBSldrMUp3blJ2T1JiQ21hTHFDc2I2RDhMZEpsbGIwbHNkamNHMHc?oc=5\" target=\"_blank\">American Electric Power Company (AEP) Stock Price, News & Analysis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">StockTitan</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-14T05:59:54+00:00"
+    },
     {
       "id": "cdb9f130ab0d7275",
       "title": "AEP talks to Ross County residents about lines to Pike data center - Chillicothe Gazette",
