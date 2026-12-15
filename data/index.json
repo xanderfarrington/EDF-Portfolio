@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T01:16:06+00:00",
+  "last_updated": "2026-12-15T21:04:23+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -26,8 +26,8 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 831,
-      "new_mentions_this_run": 23,
+      "count": 832,
+      "new_mentions_this_run": 24,
       "latest_mention": {
         "id": "2f72d7896471dbab",
         "title": "Landowner barricades property with 53-foot trailers, hosts BBQ in Alabama Power land fight - Yahoo",
@@ -47,21 +47,21 @@
       "name": "Chrysalis",
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
-      "count": 35,
-      "new_mentions_this_run": 0,
+      "count": 37,
+      "new_mentions_this_run": 2,
       "latest_mention": {
-        "id": "e827381350527f38",
-        "title": "SHINE Technologies gets $263 million conditional loan - Beloit Daily News",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSEJZRjFDZ1JhUm5sT21CcUdsYVpSWW9TNU1qaGJMUTBFWDAzSVpkRUFGQzFpM3VCRHZXS0NlVm9YdWFBbERGejRDZkVDZTgxalRzTEFoME1XZEcza2RvS25saG5KdHRXY1NGNnJ6Y0FMYlZFYkota29fYWd3a2EtZThDRWRRWFkyQjNPb1lCUTBETkNkcG9zRXJyVnR2NXJWQzFLRV9qdjZnMFNlSEZOT01UdnpSanNORll3aHh4NThVUGFoUkloMHhQZjZjdHh4YmtPLUkyZlFQVkJKQ1ZJQVZwbWNPazcw?oc=5",
+        "id": "4f5065b3247f2f65",
+        "title": "SHINE Lands $300M+ for Fusion Tech That Fights Cancer and Fuels the Grid - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XWlRQYUp4STFabFYzWjUwMUVaVWFEZ2t2RlhYR09nSTBrVDNLRDg0dkpockJtYV9XdjVVTjZfbENTMmttbWtZaEllRE1jTlk1NW9pallMSXI2VGh1Tm1RaXlaQU4wdzlnQjZtajR5ZVFheFVVYVE?oc=5",
         "domain": "news.google.com",
-        "source": "Beloit Daily News",
+        "source": "BigGo Finance",
         "language": "English",
-        "published_at": "2026-10-20T19:45:00+00:00",
-        "summary": "SHINE Technologies gets $263 million conditional loan Beloit Daily News",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSEJZRjFDZ1JhUm5sT21CcUdsYVpSWW9TNU1qaGJMUTBFWDAzSVpkRUFGQzFpM3VCRHZXS0NlVm9YdWFBbERGejRDZkVDZTgxalRzTEFoME1XZEcza2RvS25saG5KdHRXY1NGNnJ6Y0FMYlZFYkota29fYWd3a2EtZThDRWRRWFkyQjNPb1lCUTBETkNkcG9zRXJyVnR2NXJWQzFLRV9qdjZnMFNlSEZOT01UdnpSanNORll3aHh4NThVUGFoUkloMHhQZjZjdHh4YmtPLUkyZlFQVkJKQ1ZJQVZwbWNPazcw?oc=5\" target=\"_blank\">SHINE Technologies gets $263 million conditional loan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Beloit Daily News</font>",
+        "published_at": "2026-12-15T13:25:00+00:00",
+        "summary": "SHINE Lands $300M+ for Fusion Tech That Fights Cancer and Fuels the Grid BigGo Finance",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1XWlRQYUp4STFabFYzWjUwMUVaVWFEZ2t2RlhYR09nSTBrVDNLRDg0dkpockJtYV9XdjVVTjZfbENTMmttbWtZaEllRE1jTlk1NW9pallMSXI2VGh1Tm1RaXlaQU4wdzlnQjZtajR5ZVFheFVVYVE?oc=5\" target=\"_blank\">SHINE Lands $300M+ for Fusion Tech That Fights Cancer and Fuels the Grid</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-10-21T09:02:27+00:00"
+        "collected_at": "2026-12-15T21:04:01+00:00"
       }
     },
     {
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1124,
-      "new_mentions_this_run": 19,
+      "count": 1126,
+      "new_mentions_this_run": 24,
       "latest_mention": {
-        "id": "e54bb557d5bdfa6c",
-        "title": "Georgia Power names John Asbell Southwest Region Executive - Douglas Now",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON1JwV2tXZXlwOUtMNDk2OHU2UmRrcXBTR0c3Vzl2UXNMdm10dVFqR0RJbU9aR1kzWm5LWGxUSlhLa3p5Vk9kY0Z3TEJHYzVuQTlTaFlheU03TDMtMEpiOWs3c201ZHdNWGpiTlVVQnlRZTBlWGR6ejhIdjQ5LUllOFJwUE1NbnNWdUE?oc=5",
+        "id": "6012401584e98b42",
+        "title": "A Georgia Couple Put Their Land Under a Conservation Easement. Georgia Power Now Seeks 19 Acres for a Substation, and the Land Trust and County Commissioners Back the Couple - AOL.com",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tNEZ2elhENkdVZTE0MmxGRlJ1a3dNLXJsVzNveWl5MjEteFlqYU1YcXR0cGphT1ZFOHl4NmxQMmRMWmZ6UVhGN3FNLS01RkV3bjBIMmotbXc4WHJJUlNpVlI3emJoT1ZvOFY4MXJXZWh1TGtZajhNeWRmLUc2dw?oc=5",
         "domain": "news.google.com",
-        "source": "Douglas Now",
+        "source": "AOL.com",
         "language": "English",
-        "published_at": "2026-12-14T18:54:52+00:00",
-        "summary": "Georgia Power names John Asbell Southwest Region Executive Douglas Now",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxON1JwV2tXZXlwOUtMNDk2OHU2UmRrcXBTR0c3Vzl2UXNMdm10dVFqR0RJbU9aR1kzWm5LWGxUSlhLa3p5Vk9kY0Z3TEJHYzVuQTlTaFlheU03TDMtMEpiOWs3c201ZHdNWGpiTlVVQnlRZTBlWGR6ejhIdjQ5LUllOFJwUE1NbnNWdUE?oc=5\" target=\"_blank\">Georgia Power names John Asbell Southwest Region Executive</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Douglas Now</font>",
+        "published_at": "2026-12-15T15:30:00+00:00",
+        "summary": "A Georgia Couple Put Their Land Under a Conservation Easement. Georgia Power Now Seeks 19 Acres for a Substation, and the Land Trust and County Commissioners Back the Couple AOL.com",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5tNEZ2elhENkdVZTE0MmxGRlJ1a3dNLXJsVzNveWl5MjEteFlqYU1YcXR0cGphT1ZFOHl4NmxQMmRMWmZ6UVhGN3FNLS01RkV3bjBIMmotbXc4WHJJUlNpVlI3emJoT1ZvOFY4MXJXZWh1TGtZajhNeWRmLUc2dw?oc=5\" target=\"_blank\">A Georgia Couple Put Their Land Under a Conservation Easement. Georgia Power Now Seeks 19 Acres for a Substation, and the Land Trust and County Commissioners Back the Couple</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AOL.com</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-15T01:15:55+00:00"
+        "collected_at": "2026-12-15T21:04:12+00:00"
       }
     },
     {
