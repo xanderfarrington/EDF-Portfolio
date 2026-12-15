@@ -2,9 +2,9 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-12-14T05:59:59+00:00",
+  "last_updated": "2026-12-15T01:15:38+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 830,
+  "count": 831,
   "mentions": [
     {
       "id": "2f72d7896471dbab",
@@ -19,6 +19,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-14T05:59:59+00:00"
+    },
+    {
+      "id": "72710644c0d1af39",
+      "title": "Landowner barricades property with 53-foot trailers, hosts BBQ in Alabama Power land fight - The Cool Down",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVVJYRllqcG1ZOFRnTW5Bajk0M3UxMnY5OGJuaEJMX1o5cVJrQmdvbFJXb0puZHA5ekZwZHpGLTJjaU9DanF1aEZKNHlWelpQUHh4N0k4Z3RIWXdaZDE5QUJtWUZSdGlWdHdueDlOMU8wWU1hZEU3NTNleFM4dlM3MlB4N2FYVXd4bnM0czFaSGZHZkZV?oc=5",
+      "domain": "news.google.com",
+      "source": "The Cool Down",
+      "language": "English",
+      "published_at": "2026-12-14T03:03:00+00:00",
+      "summary": "Landowner barricades property with 53-foot trailers, hosts BBQ in Alabama Power land fight The Cool Down",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPVVJYRllqcG1ZOFRnTW5Bajk0M3UxMnY5OGJuaEJMX1o5cVJrQmdvbFJXb0puZHA5ekZwZHpGLTJjaU9DanF1aEZKNHlWelpQUHh4N0k4Z3RIWXdaZDE5QUJtWUZSdGlWdHdueDlOMU8wWU1hZEU3NTNleFM4dlM3MlB4N2FYVXd4bnM0czFaSGZHZkZV?oc=5\" target=\"_blank\">Landowner barricades property with 53-foot trailers, hosts BBQ in Alabama Power land fight</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Cool Down</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-15T01:15:38+00:00"
     },
     {
       "id": "ae5e0a087c6cdd23",

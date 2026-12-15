@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-14T06:00:26+00:00",
+  "last_updated": "2026-12-15T01:16:06+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 153,
-      "new_mentions_this_run": 4,
+      "new_mentions_this_run": 3,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -26,7 +26,7 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 830,
+      "count": 831,
       "new_mentions_this_run": 23,
       "latest_mention": {
         "id": "2f72d7896471dbab",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1120,
-      "new_mentions_this_run": 0,
+      "count": 1124,
+      "new_mentions_this_run": 19,
       "latest_mention": {
-        "id": "a4137d35d756765a",
-        "title": "Water rates, Georgia Power easement on Alto agenda - Now Georgia",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TVlM4ZVNFczRNX2ZtNjJpYWZFZ05RaVpHZDZIemlnZlNFQ3J0VW80VjVlN0hCaVVpR2pMZ1lHdHVJQUgtNVBHeGtFTW1BSmozMEhmaWl1NlE0ZHZOZHJUUm5TMjFtQ0ZMU2pQSkNNTWRMQ1BvcWlNLXJpVGprZw?oc=5",
+        "id": "e54bb557d5bdfa6c",
+        "title": "Georgia Power names John Asbell Southwest Region Executive - Douglas Now",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON1JwV2tXZXlwOUtMNDk2OHU2UmRrcXBTR0c3Vzl2UXNMdm10dVFqR0RJbU9aR1kzWm5LWGxUSlhLa3p5Vk9kY0Z3TEJHYzVuQTlTaFlheU03TDMtMEpiOWs3c201ZHdNWGpiTlVVQnlRZTBlWGR6ejhIdjQ5LUllOFJwUE1NbnNWdUE?oc=5",
         "domain": "news.google.com",
-        "source": "Now Georgia",
+        "source": "Douglas Now",
         "language": "English",
-        "published_at": "2026-12-13T15:00:20+00:00",
-        "summary": "Water rates, Georgia Power easement on Alto agenda Now Georgia",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5TVlM4ZVNFczRNX2ZtNjJpYWZFZ05RaVpHZDZIemlnZlNFQ3J0VW80VjVlN0hCaVVpR2pMZ1lHdHVJQUgtNVBHeGtFTW1BSmozMEhmaWl1NlE0ZHZOZHJUUm5TMjFtQ0ZMU2pQSkNNTWRMQ1BvcWlNLXJpVGprZw?oc=5\" target=\"_blank\">Water rates, Georgia Power easement on Alto agenda</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Now Georgia</font>",
+        "published_at": "2026-12-14T18:54:52+00:00",
+        "summary": "Georgia Power names John Asbell Southwest Region Executive Douglas Now",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxON1JwV2tXZXlwOUtMNDk2OHU2UmRrcXBTR0c3Vzl2UXNMdm10dVFqR0RJbU9aR1kzWm5LWGxUSlhLa3p5Vk9kY0Z3TEJHYzVuQTlTaFlheU03TDMtMEpiOWs3c201ZHdNWGpiTlVVQnlRZTBlWGR6ejhIdjQ5LUllOFJwUE1NbnNWdUE?oc=5\" target=\"_blank\">Georgia Power names John Asbell Southwest Region Executive</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Douglas Now</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-13T15:21:30+00:00"
+        "collected_at": "2026-12-15T01:15:55+00:00"
       }
     },
     {
