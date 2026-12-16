@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-15T21:04:23+00:00",
+  "last_updated": "2026-12-16T09:41:10+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 153,
-      "new_mentions_this_run": 3,
+      "new_mentions_this_run": 5,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1126,
-      "new_mentions_this_run": 24,
+      "count": 1132,
+      "new_mentions_this_run": 22,
       "latest_mention": {
-        "id": "6012401584e98b42",
-        "title": "A Georgia Couple Put Their Land Under a Conservation Easement. Georgia Power Now Seeks 19 Acres for a Substation, and the Land Trust and County Commissioners Back the Couple - AOL.com",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tNEZ2elhENkdVZTE0MmxGRlJ1a3dNLXJsVzNveWl5MjEteFlqYU1YcXR0cGphT1ZFOHl4NmxQMmRMWmZ6UVhGN3FNLS01RkV3bjBIMmotbXc4WHJJUlNpVlI3emJoT1ZvOFY4MXJXZWh1TGtZajhNeWRmLUc2dw?oc=5",
+        "id": "bd4b8aca4de03627",
+        "title": "Georgia PSC Approves Real-time Pricing Settlement with Georgia Power - RTO Insider",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYXNwR2xIMGVTWm05MUtpeWZ3NXY0aWVRY0NEUFFTU05MLTBVWXAzVDBlTkJpQ3FVUTE4VWJIWEVkTmFLN2ZnUFQ0bENzdUM0YUQ3WEZhdTkyTkd5UkRSX1dMbDJaQVI2UWJqdE8zUEVJT0Z0NUl3ZUNNVzVtOG9nWU9DWXl4R25z?oc=5",
         "domain": "news.google.com",
-        "source": "AOL.com",
+        "source": "RTO Insider",
         "language": "English",
-        "published_at": "2026-12-15T15:30:00+00:00",
-        "summary": "A Georgia Couple Put Their Land Under a Conservation Easement. Georgia Power Now Seeks 19 Acres for a Substation, and the Land Trust and County Commissioners Back the Couple AOL.com",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5tNEZ2elhENkdVZTE0MmxGRlJ1a3dNLXJsVzNveWl5MjEteFlqYU1YcXR0cGphT1ZFOHl4NmxQMmRMWmZ6UVhGN3FNLS01RkV3bjBIMmotbXc4WHJJUlNpVlI3emJoT1ZvOFY4MXJXZWh1TGtZajhNeWRmLUc2dw?oc=5\" target=\"_blank\">A Georgia Couple Put Their Land Under a Conservation Easement. Georgia Power Now Seeks 19 Acres for a Substation, and the Land Trust and County Commissioners Back the Couple</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AOL.com</font>",
+        "published_at": "2026-12-16T03:20:47+00:00",
+        "summary": "Georgia PSC Approves Real-time Pricing Settlement with Georgia Power RTO Insider",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYXNwR2xIMGVTWm05MUtpeWZ3NXY0aWVRY0NEUFFTU05MLTBVWXAzVDBlTkJpQ3FVUTE4VWJIWEVkTmFLN2ZnUFQ0bENzdUM0YUQ3WEZhdTkyTkd5UkRSX1dMbDJaQVI2UWJqdE8zUEVJT0Z0NUl3ZUNNVzVtOG9nWU9DWXl4R25z?oc=5\" target=\"_blank\">Georgia PSC Approves Real-time Pricing Settlement with Georgia Power</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RTO Insider</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-15T21:04:12+00:00"
+        "collected_at": "2026-12-16T09:41:00+00:00"
       }
     },
     {
