@@ -2,10 +2,24 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-12-16T09:40:43+00:00",
+  "last_updated": "2026-12-16T19:44:41+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 832,
+  "count": 834,
   "mentions": [
+    {
+      "id": "b7c2d33a7acfc67e",
+      "title": "Christine Carr: Who is the real sovereign in Fenn Church v. Alabama Power? - 1819 News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWE8xd1JyRnd1T1FWSkRyTGFsRG5rcXNqX2J4VkRUNWFQck8xSndGVGxpZDJYUjhtU0ZfQ1RsVGc4WWpUZG1RTU9zMEppX1VQS1RxM0RfbVAxVTNEWk5faVVKSG9nOFhnYXJoRWdJOGlOOVBtWkUyWkN0MEF5U2NyNkFPOXYyZU1YalBzR29mSjNzWFBUUV9MeGs1YWNaWTBQNHVrZA?oc=5",
+      "domain": "news.google.com",
+      "source": "1819 News",
+      "language": "English",
+      "published_at": "2026-12-16T11:06:35+00:00",
+      "summary": "Christine Carr: Who is the real sovereign in Fenn Church v. Alabama Power? 1819 News",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOWE8xd1JyRnd1T1FWSkRyTGFsRG5rcXNqX2J4VkRUNWFQck8xSndGVGxpZDJYUjhtU0ZfQ1RsVGc4WWpUZG1RTU9zMEppX1VQS1RxM0RfbVAxVTNEWk5faVVKSG9nOFhnYXJoRWdJOGlOOVBtWkUyWkN0MEF5U2NyNkFPOXYyZU1YalBzR29mSjNzWFBUUV9MeGs1YWNaWTBQNHVrZA?oc=5\" target=\"_blank\">Christine Carr: Who is the real sovereign in Fenn Church v. Alabama Power?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">1819 News</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-16T19:44:41+00:00"
+    },
     {
       "id": "2f72d7896471dbab",
       "title": "Landowner barricades property with 53-foot trailers, hosts BBQ in Alabama Power land fight - Yahoo",
@@ -33,6 +47,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-15T01:15:38+00:00"
+    },
+    {
+      "id": "eef1bd11075e2b25",
+      "title": "Alabama households could save $50 annually as state’s largest electricity provider prepares to reduce rates - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUk1DQWNDVGl3djRnZ05vM1ZxTFVaN0JnZERUVU5jeXRBcl9FSTRYQ2FOUHJQLTZJaWN0bzhqNUlKLTFSRG9KZm1BMGxPajZ2Z3pnZGNiQXlsQ3VHaDlPc0dPZWNPU0dqaGp5eldvLXI4SWl1Y3oxbEZxbk9QVHl0Q3ZnOUlsc2ZTVFlJd2hfSQ?oc=5",
+      "domain": "news.google.com",
+      "source": "Yahoo",
+      "language": "English",
+      "published_at": "2026-12-13T01:10:00+00:00",
+      "summary": "Alabama households could save $50 annually as state’s largest electricity provider prepares to reduce rates Yahoo",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNUk1DQWNDVGl3djRnZ05vM1ZxTFVaN0JnZERUVU5jeXRBcl9FSTRYQ2FOUHJQLTZJaWN0bzhqNUlKLTFSRG9KZm1BMGxPajZ2Z3pnZGNiQXlsQ3VHaDlPc0dPZWNPU0dqaGp5eldvLXI4SWl1Y3oxbEZxbk9QVHl0Q3ZnOUlsc2ZTVFlJd2hfSQ?oc=5\" target=\"_blank\">Alabama households could save $50 annually as state’s largest electricity provider prepares to reduce rates</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-16T19:44:41+00:00"
     },
     {
       "id": "ae5e0a087c6cdd23",

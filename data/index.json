@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T09:41:10+00:00",
+  "last_updated": "2026-12-16T19:45:08+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -26,42 +26,42 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 832,
-      "new_mentions_this_run": 24,
+      "count": 834,
+      "new_mentions_this_run": 23,
       "latest_mention": {
-        "id": "2f72d7896471dbab",
-        "title": "Landowner barricades property with 53-foot trailers, hosts BBQ in Alabama Power land fight - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU3IxOUY5bk1BWmJmZW5NX2VMQjlhLWtxT3RVbkpGc29GSnBJY3RKS2NEVTJlOVFieVFiY0lJY0pJQVpsSk1jOHYya3BWeFcyTHl2cmVHTjNnZE5PQTFzTTZSVkNtaGJ2eHJXck9LNnZpSDBHd09PMHozVktBUzZ5aENld1plUk1OZl9yY2ZDUWpJVmhTbGc?oc=5",
+        "id": "b7c2d33a7acfc67e",
+        "title": "Christine Carr: Who is the real sovereign in Fenn Church v. Alabama Power? - 1819 News",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWE8xd1JyRnd1T1FWSkRyTGFsRG5rcXNqX2J4VkRUNWFQck8xSndGVGxpZDJYUjhtU0ZfQ1RsVGc4WWpUZG1RTU9zMEppX1VQS1RxM0RfbVAxVTNEWk5faVVKSG9nOFhnYXJoRWdJOGlOOVBtWkUyWkN0MEF5U2NyNkFPOXYyZU1YalBzR29mSjNzWFBUUV9MeGs1YWNaWTBQNHVrZA?oc=5",
         "domain": "news.google.com",
-        "source": "Yahoo",
+        "source": "1819 News",
         "language": "English",
-        "published_at": "2026-12-14T03:03:00+00:00",
-        "summary": "Landowner barricades property with 53-foot trailers, hosts BBQ in Alabama Power land fight Yahoo",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNU3IxOUY5bk1BWmJmZW5NX2VMQjlhLWtxT3RVbkpGc29GSnBJY3RKS2NEVTJlOVFieVFiY0lJY0pJQVpsSk1jOHYya3BWeFcyTHl2cmVHTjNnZE5PQTFzTTZSVkNtaGJ2eHJXck9LNnZpSDBHd09PMHozVktBUzZ5aENld1plUk1OZl9yY2ZDUWpJVmhTbGc?oc=5\" target=\"_blank\">Landowner barricades property with 53-foot trailers, hosts BBQ in Alabama Power land fight</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
+        "published_at": "2026-12-16T11:06:35+00:00",
+        "summary": "Christine Carr: Who is the real sovereign in Fenn Church v. Alabama Power? 1819 News",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOWE8xd1JyRnd1T1FWSkRyTGFsRG5rcXNqX2J4VkRUNWFQck8xSndGVGxpZDJYUjhtU0ZfQ1RsVGc4WWpUZG1RTU9zMEppX1VQS1RxM0RfbVAxVTNEWk5faVVKSG9nOFhnYXJoRWdJOGlOOVBtWkUyWkN0MEF5U2NyNkFPOXYyZU1YalBzR29mSjNzWFBUUV9MeGs1YWNaWTBQNHVrZA?oc=5\" target=\"_blank\">Christine Carr: Who is the real sovereign in Fenn Church v. Alabama Power?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">1819 News</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-14T05:59:59+00:00"
+        "collected_at": "2026-12-16T19:44:41+00:00"
       }
     },
     {
       "name": "Chrysalis",
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
-      "count": 37,
+      "count": 38,
       "new_mentions_this_run": 2,
       "latest_mention": {
-        "id": "4f5065b3247f2f65",
-        "title": "SHINE Lands $300M+ for Fusion Tech That Fights Cancer and Fuels the Grid - BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XWlRQYUp4STFabFYzWjUwMUVaVWFEZ2t2RlhYR09nSTBrVDNLRDg0dkpockJtYV9XdjVVTjZfbENTMmttbWtZaEllRE1jTlk1NW9pallMSXI2VGh1Tm1RaXlaQU4wdzlnQjZtajR5ZVFheFVVYVE?oc=5",
+        "id": "aae7139222633932",
+        "title": "Founder of Janesville fusion company says attitudes toward nuclear projects are shifting - Channel 3000",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQkJhS01iTkVyRHlOMGhwSlAxQS1scUV0V08ycG9EMV9YYzd1SmNkdGdUVXY5Q2ZaZC1MaGJCQWtwYmFoMm5yT2hNVmpBc1R2SmhOSkNzelF1TkpzajlxbzBTbUlyQkMzSzlMZGpZZ3RxdGVOLU5HN3ltSmlISW5wcnZKM2RVWU5LZURPN1ZULUlENzczaHhkOHVocDJTa09RUWpYTzBoWlhVaGhNWXN5RU1TMnhOMjFRaHFWaDJhVGVIYTAwRFl3V0FBbENkS19xRW9tdHA5OGUtSGRqWVpvT2RzWi1ITDdNUEZvbzQ5eE1PMWNqT3RuZm5seG5qZXZS?oc=5",
         "domain": "news.google.com",
-        "source": "BigGo Finance",
+        "source": "Channel 3000",
         "language": "English",
-        "published_at": "2026-12-15T13:25:00+00:00",
-        "summary": "SHINE Lands $300M+ for Fusion Tech That Fights Cancer and Fuels the Grid BigGo Finance",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1XWlRQYUp4STFabFYzWjUwMUVaVWFEZ2t2RlhYR09nSTBrVDNLRDg0dkpockJtYV9XdjVVTjZfbENTMmttbWtZaEllRE1jTlk1NW9pallMSXI2VGh1Tm1RaXlaQU4wdzlnQjZtajR5ZVFheFVVYVE?oc=5\" target=\"_blank\">SHINE Lands $300M+ for Fusion Tech That Fights Cancer and Fuels the Grid</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo Finance</font>",
+        "published_at": "2026-12-16T15:09:00+00:00",
+        "summary": "Founder of Janesville fusion company says attitudes toward nuclear projects are shifting Channel 3000",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxPQkJhS01iTkVyRHlOMGhwSlAxQS1scUV0V08ycG9EMV9YYzd1SmNkdGdUVXY5Q2ZaZC1MaGJCQWtwYmFoMm5yT2hNVmpBc1R2SmhOSkNzelF1TkpzajlxbzBTbUlyQkMzSzlMZGpZZ3RxdGVOLU5HN3ltSmlISW5wcnZKM2RVWU5LZURPN1ZULUlENzczaHhkOHVocDJTa09RUWpYTzBoWlhVaGhNWXN5RU1TMnhOMjFRaHFWaDJhVGVIYTAwRFl3V0FBbENkS19xRW9tdHA5OGUtSGRqWVpvT2RzWi1ITDdNUEZvbzQ5eE1PMWNqT3RuZm5seG5qZXZS?oc=5\" target=\"_blank\">Founder of Janesville fusion company says attitudes toward nuclear projects are shifting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Channel 3000</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-15T21:04:01+00:00"
+        "collected_at": "2026-12-16T19:44:46+00:00"
       }
     },
     {
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1132,
-      "new_mentions_this_run": 22,
+      "count": 1137,
+      "new_mentions_this_run": 24,
       "latest_mention": {
-        "id": "bd4b8aca4de03627",
-        "title": "Georgia PSC Approves Real-time Pricing Settlement with Georgia Power - RTO Insider",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYXNwR2xIMGVTWm05MUtpeWZ3NXY0aWVRY0NEUFFTU05MLTBVWXAzVDBlTkJpQ3FVUTE4VWJIWEVkTmFLN2ZnUFQ0bENzdUM0YUQ3WEZhdTkyTkd5UkRSX1dMbDJaQVI2UWJqdE8zUEVJT0Z0NUl3ZUNNVzVtOG9nWU9DWXl4R25z?oc=5",
+        "id": "e5cc89dda5bc6e80",
+        "title": "Georgia PSC orders large load customers to cover additional fuel costs - Utility Dive",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRWpxQkxBS0ZuaWdPbDhTdDF6YXNGZHF6YWJpU3FXSU53Y051dklES3dBazhlazRUekUwdjB6RkFTVGd2ZjNlaWdPYUwySkxQNHdNWDhULWJka3RvZzB1Y0ZzS19KMy1HVVJ4WnlISmR2WkM2Sl9oZk16TkJVbTBodXBrallpUmR6Vl85b2VYaWxUQnpxZ2ZLWEszMVRwSmlxMFBDb2hOc2dobGZ2N0F0Zw?oc=5",
         "domain": "news.google.com",
-        "source": "RTO Insider",
+        "source": "Utility Dive",
         "language": "English",
-        "published_at": "2026-12-16T03:20:47+00:00",
-        "summary": "Georgia PSC Approves Real-time Pricing Settlement with Georgia Power RTO Insider",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYXNwR2xIMGVTWm05MUtpeWZ3NXY0aWVRY0NEUFFTU05MLTBVWXAzVDBlTkJpQ3FVUTE4VWJIWEVkTmFLN2ZnUFQ0bENzdUM0YUQ3WEZhdTkyTkd5UkRSX1dMbDJaQVI2UWJqdE8zUEVJT0Z0NUl3ZUNNVzVtOG9nWU9DWXl4R25z?oc=5\" target=\"_blank\">Georgia PSC Approves Real-time Pricing Settlement with Georgia Power</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RTO Insider</font>",
+        "published_at": "2026-12-16T17:34:01+00:00",
+        "summary": "Georgia PSC orders large load customers to cover additional fuel costs Utility Dive",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPRWpxQkxBS0ZuaWdPbDhTdDF6YXNGZHF6YWJpU3FXSU53Y051dklES3dBazhlazRUekUwdjB6RkFTVGd2ZjNlaWdPYUwySkxQNHdNWDhULWJka3RvZzB1Y0ZzS19KMy1HVVJ4WnlISmR2WkM2Sl9oZk16TkJVbTBodXBrallpUmR6Vl85b2VYaWxUQnpxZ2ZLWEszMVRwSmlxMFBDb2hOc2dobGZ2N0F0Zw?oc=5\" target=\"_blank\">Georgia PSC orders large load customers to cover additional fuel costs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Utility Dive</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-16T09:41:00+00:00"
+        "collected_at": "2026-12-16T19:44:57+00:00"
       }
     },
     {
