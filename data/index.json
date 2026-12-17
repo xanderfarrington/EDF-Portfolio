@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T19:45:08+00:00",
+  "last_updated": "2026-12-17T01:14:57+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -27,7 +27,7 @@
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
       "count": 834,
-      "new_mentions_this_run": 23,
+      "new_mentions_this_run": 25,
       "latest_mention": {
         "id": "b7c2d33a7acfc67e",
         "title": "Christine Carr: Who is the real sovereign in Fenn Church v. Alabama Power? - 1819 News",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1137,
-      "new_mentions_this_run": 24,
+      "count": 1139,
+      "new_mentions_this_run": 23,
       "latest_mention": {
-        "id": "e5cc89dda5bc6e80",
-        "title": "Georgia PSC orders large load customers to cover additional fuel costs - Utility Dive",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRWpxQkxBS0ZuaWdPbDhTdDF6YXNGZHF6YWJpU3FXSU53Y051dklES3dBazhlazRUekUwdjB6RkFTVGd2ZjNlaWdPYUwySkxQNHdNWDhULWJka3RvZzB1Y0ZzS19KMy1HVVJ4WnlISmR2WkM2Sl9oZk16TkJVbTBodXBrallpUmR6Vl85b2VYaWxUQnpxZ2ZLWEszMVRwSmlxMFBDb2hOc2dobGZ2N0F0Zw?oc=5",
+        "id": "a57758117f507e76",
+        "title": "Georgia Power deal shifts more energy costs onto data centers - Georgia Recorder",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ2kzQmZBeVlpT3NMX1RnMVdNd2puSm80bHQ0M3ZVaVVEc0ZxaUEyemkyS0xCazB0bFpNWUd0YmV6Y00wWjZpR1NYY3NXOVV4QVY3bVpQV3BGMFIxMWVNSDhFaThUREx5eFZkWmtKODBfN1dmUnctajF5al9Dc0F1YTFWSWdOa3pXU3FSdFBQQ3BEZUtQV0wxY3QtV0ExZ3gwQy04?oc=5",
         "domain": "news.google.com",
-        "source": "Utility Dive",
+        "source": "Georgia Recorder",
         "language": "English",
-        "published_at": "2026-12-16T17:34:01+00:00",
-        "summary": "Georgia PSC orders large load customers to cover additional fuel costs Utility Dive",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPRWpxQkxBS0ZuaWdPbDhTdDF6YXNGZHF6YWJpU3FXSU53Y051dklES3dBazhlazRUekUwdjB6RkFTVGd2ZjNlaWdPYUwySkxQNHdNWDhULWJka3RvZzB1Y0ZzS19KMy1HVVJ4WnlISmR2WkM2Sl9oZk16TkJVbTBodXBrallpUmR6Vl85b2VYaWxUQnpxZ2ZLWEszMVRwSmlxMFBDb2hOc2dobGZ2N0F0Zw?oc=5\" target=\"_blank\">Georgia PSC orders large load customers to cover additional fuel costs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Utility Dive</font>",
+        "published_at": "2026-12-17T00:07:48+00:00",
+        "summary": "Georgia Power deal shifts more energy costs onto data centers Georgia Recorder",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ2kzQmZBeVlpT3NMX1RnMVdNd2puSm80bHQ0M3ZVaVVEc0ZxaUEyemkyS0xCazB0bFpNWUd0YmV6Y00wWjZpR1NYY3NXOVV4QVY3bVpQV3BGMFIxMWVNSDhFaThUREx5eFZkWmtKODBfN1dmUnctajF5al9Dc0F1YTFWSWdOa3pXU3FSdFBQQ3BEZUtQV0wxY3QtV0ExZ3gwQy04?oc=5\" target=\"_blank\">Georgia Power deal shifts more energy costs onto data centers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Georgia Recorder</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-16T19:44:57+00:00"
+        "collected_at": "2026-12-17T01:14:47+00:00"
       }
     },
     {

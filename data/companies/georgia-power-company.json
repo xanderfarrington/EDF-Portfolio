@@ -2,10 +2,24 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-16T19:44:57+00:00",
+  "last_updated": "2026-12-17T01:14:47+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1137,
+  "count": 1139,
   "mentions": [
+    {
+      "id": "a57758117f507e76",
+      "title": "Georgia Power deal shifts more energy costs onto data centers - Georgia Recorder",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ2kzQmZBeVlpT3NMX1RnMVdNd2puSm80bHQ0M3ZVaVVEc0ZxaUEyemkyS0xCazB0bFpNWUd0YmV6Y00wWjZpR1NYY3NXOVV4QVY3bVpQV3BGMFIxMWVNSDhFaThUREx5eFZkWmtKODBfN1dmUnctajF5al9Dc0F1YTFWSWdOa3pXU3FSdFBQQ3BEZUtQV0wxY3QtV0ExZ3gwQy04?oc=5",
+      "domain": "news.google.com",
+      "source": "Georgia Recorder",
+      "language": "English",
+      "published_at": "2026-12-17T00:07:48+00:00",
+      "summary": "Georgia Power deal shifts more energy costs onto data centers Georgia Recorder",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ2kzQmZBeVlpT3NMX1RnMVdNd2puSm80bHQ0M3ZVaVVEc0ZxaUEyemkyS0xCazB0bFpNWUd0YmV6Y00wWjZpR1NYY3NXOVV4QVY3bVpQV3BGMFIxMWVNSDhFaThUREx5eFZkWmtKODBfN1dmUnctajF5al9Dc0F1YTFWSWdOa3pXU3FSdFBQQ3BEZUtQV0wxY3QtV0ExZ3gwQy04?oc=5\" target=\"_blank\">Georgia Power deal shifts more energy costs onto data centers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Georgia Recorder</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-17T01:14:47+00:00"
+    },
     {
       "id": "e5cc89dda5bc6e80",
       "title": "Georgia PSC orders large load customers to cover additional fuel costs - Utility Dive",
@@ -159,6 +173,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-16T09:41:00+00:00"
+    },
+    {
+      "id": "85d70ea21a186675",
+      "title": "Georgia Power gives back to Brunswick Angel Tree students - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON01Lclo2Qjl4YTRLbG1zVVowX09tVFBCaF9zeXE2OHd2eTFOUk5CbkNpWlpZWlEwZTVLV2JvbG5EaDB4cGxKLTZ6S3dZQWVZWWkzUWJlQmpDcUJYYVhNdlp5bWJuZU9FbU5QcHFPNmo0NndMQ3JmS0t0d2xWcGxJaWhzdURhQzZyODRjaW1R?oc=5",
+      "domain": "news.google.com",
+      "source": "Yahoo",
+      "language": "English",
+      "published_at": "2026-12-15T22:47:22+00:00",
+      "summary": "Georgia Power gives back to Brunswick Angel Tree students Yahoo",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxON01Lclo2Qjl4YTRLbG1zVVowX09tVFBCaF9zeXE2OHd2eTFOUk5CbkNpWlpZWlEwZTVLV2JvbG5EaDB4cGxKLTZ6S3dZQWVZWWkzUWJlQmpDcUJYYVhNdlp5bWJuZU9FbU5QcHFPNmo0NndMQ3JmS0t0d2xWcGxJaWhzdURhQzZyODRjaW1R?oc=5\" target=\"_blank\">Georgia Power gives back to Brunswick Angel Tree students</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-17T01:14:47+00:00"
     },
     {
       "id": "6012401584e98b42",
