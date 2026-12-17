@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-17T14:56:26+00:00",
+  "last_updated": "2026-12-17T20:14:05+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 153,
-      "new_mentions_this_run": 0,
+      "new_mentions_this_run": 4,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -27,7 +27,7 @@
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
       "count": 834,
-      "new_mentions_this_run": 0,
+      "new_mentions_this_run": 24,
       "latest_mention": {
         "id": "b7c2d33a7acfc67e",
         "title": "Christine Carr: Who is the real sovereign in Fenn Church v. Alabama Power? - 1819 News",
@@ -47,21 +47,21 @@
       "name": "Chrysalis",
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
-      "count": 38,
-      "new_mentions_this_run": 0,
+      "count": 40,
+      "new_mentions_this_run": 4,
       "latest_mention": {
-        "id": "aae7139222633932",
-        "title": "Founder of Janesville fusion company says attitudes toward nuclear projects are shifting - Channel 3000",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQkJhS01iTkVyRHlOMGhwSlAxQS1scUV0V08ycG9EMV9YYzd1SmNkdGdUVXY5Q2ZaZC1MaGJCQWtwYmFoMm5yT2hNVmpBc1R2SmhOSkNzelF1TkpzajlxbzBTbUlyQkMzSzlMZGpZZ3RxdGVOLU5HN3ltSmlISW5wcnZKM2RVWU5LZURPN1ZULUlENzczaHhkOHVocDJTa09RUWpYTzBoWlhVaGhNWXN5RU1TMnhOMjFRaHFWaDJhVGVIYTAwRFl3V0FBbENkS19xRW9tdHA5OGUtSGRqWVpvT2RzWi1ITDdNUEZvbzQ5eE1PMWNqT3RuZm5seG5qZXZS?oc=5",
+        "id": "06b193673fb4ecdb",
+        "title": "SHINE Raises Over $300 Million for Fusion Isotope Plant - ESG News",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0MkZENFJGdlpGMnhiaGU4XzZvQ1ZHR244TG9yXzhUWjI3b2IxWlJnMWUzWHhRbmpNYm45dUt2Zzg3OXpoSjl2N2JMS0dONi0tR0pwVVl6YnVDR1Z3eG1PR2lqWQ?oc=5",
         "domain": "news.google.com",
-        "source": "Channel 3000",
+        "source": "ESG News",
         "language": "English",
-        "published_at": "2026-12-16T15:09:00+00:00",
-        "summary": "Founder of Janesville fusion company says attitudes toward nuclear projects are shifting Channel 3000",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxPQkJhS01iTkVyRHlOMGhwSlAxQS1scUV0V08ycG9EMV9YYzd1SmNkdGdUVXY5Q2ZaZC1MaGJCQWtwYmFoMm5yT2hNVmpBc1R2SmhOSkNzelF1TkpzajlxbzBTbUlyQkMzSzlMZGpZZ3RxdGVOLU5HN3ltSmlISW5wcnZKM2RVWU5LZURPN1ZULUlENzczaHhkOHVocDJTa09RUWpYTzBoWlhVaGhNWXN5RU1TMnhOMjFRaHFWaDJhVGVIYTAwRFl3V0FBbENkS19xRW9tdHA5OGUtSGRqWVpvT2RzWi1ITDdNUEZvbzQ5eE1PMWNqT3RuZm5seG5qZXZS?oc=5\" target=\"_blank\">Founder of Janesville fusion company says attitudes toward nuclear projects are shifting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Channel 3000</font>",
+        "published_at": "2026-12-17T17:19:43+00:00",
+        "summary": "SHINE Raises Over $300 Million for Fusion Isotope Plant ESG News",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0MkZENFJGdlpGMnhiaGU4XzZvQ1ZHR244TG9yXzhUWjI3b2IxWlJnMWUzWHhRbmpNYm45dUt2Zzg3OXpoSjl2N2JMS0dONi0tR0pwVVl6YnVDR1Z3eG1PR2lqWQ?oc=5\" target=\"_blank\">SHINE Raises Over $300 Million for Fusion Isotope Plant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ESG News</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-16T19:44:46+00:00"
+        "collected_at": "2026-12-17T20:13:44+00:00"
       }
     },
     {
@@ -69,7 +69,7 @@
       "slug": "crane-restart",
       "file": "data/companies/crane-restart.json",
       "count": 121,
-      "new_mentions_this_run": 0,
+      "new_mentions_this_run": 3,
       "latest_mention": {
         "id": "ec82a277a38a19e4",
         "title": "Sky View 21 | Testing starts at Crane Clean Energy Center - WHP Harrisburg",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1140,
-      "new_mentions_this_run": 0,
+      "count": 1143,
+      "new_mentions_this_run": 24,
       "latest_mention": {
-        "id": "a57758117f507e76",
-        "title": "Georgia Power deal shifts more energy costs onto data centers - Georgia Recorder",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ2kzQmZBeVlpT3NMX1RnMVdNd2puSm80bHQ0M3ZVaVVEc0ZxaUEyemkyS0xCazB0bFpNWUd0YmV6Y00wWjZpR1NYY3NXOVV4QVY3bVpQV3BGMFIxMWVNSDhFaThUREx5eFZkWmtKODBfN1dmUnctajF5al9Dc0F1YTFWSWdOa3pXU3FSdFBQQ3BEZUtQV0wxY3QtV0ExZ3gwQy04?oc=5",
+        "id": "0a20b431267c3521",
+        "title": "Georgia Power Worker Calls 911 After Man Allegedly Threatens Him While Responding to Electrical Problem - Coosa Valley News",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaFVIRG5RcTdJQTJfZV8xTGhhMjAwU19HeHQtN3hBc08tc19jVzFUZXVXc19zeGppNk16NHFEZl8xakMxWDQ2Nld5VXlqNGZCSjBfNUJlSTJlQl9XUDRTeFQzX0psMFY0MDNDdEJPak5mcU1uOWI1c1BiNk1lWS1fWUhJMzhIX1g4ZVF0RzVzeWU1MkJyYlVZTzFiMVVoQlZ6WFZmNGxSdlVpbkxCY1dtV1Y4Snl3MjhiSmlHNjVyRGd2dHJMMjJ5b01RajV1NzI3cWdwaUk1VQ?oc=5",
         "domain": "news.google.com",
-        "source": "Georgia Recorder",
+        "source": "Coosa Valley News",
         "language": "English",
-        "published_at": "2026-12-17T00:07:48+00:00",
-        "summary": "Georgia Power deal shifts more energy costs onto data centers Georgia Recorder",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ2kzQmZBeVlpT3NMX1RnMVdNd2puSm80bHQ0M3ZVaVVEc0ZxaUEyemkyS0xCazB0bFpNWUd0YmV6Y00wWjZpR1NYY3NXOVV4QVY3bVpQV3BGMFIxMWVNSDhFaThUREx5eFZkWmtKODBfN1dmUnctajF5al9Dc0F1YTFWSWdOa3pXU3FSdFBQQ3BEZUtQV0wxY3QtV0ExZ3gwQy04?oc=5\" target=\"_blank\">Georgia Power deal shifts more energy costs onto data centers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Georgia Recorder</font>",
+        "published_at": "2026-12-17T18:56:15+00:00",
+        "summary": "Georgia Power Worker Calls 911 After Man Allegedly Threatens Him While Responding to Electrical Problem Coosa Valley News",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaFVIRG5RcTdJQTJfZV8xTGhhMjAwU19HeHQtN3hBc08tc19jVzFUZXVXc19zeGppNk16NHFEZl8xakMxWDQ2Nld5VXlqNGZCSjBfNUJlSTJlQl9XUDRTeFQzX0psMFY0MDNDdEJPak5mcU1uOWI1c1BiNk1lWS1fWUhJMzhIX1g4ZVF0RzVzeWU1MkJyYlVZTzFiMVVoQlZ6WFZmNGxSdlVpbkxCY1dtV1Y4Snl3MjhiSmlHNjVyRGd2dHJMMjJ5b01RajV1NzI3cWdwaUk1VQ?oc=5\" target=\"_blank\">Georgia Power Worker Calls 911 After Man Allegedly Threatens Him While Responding to Electrical Problem</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Coosa Valley News</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-17T01:14:47+00:00"
+        "collected_at": "2026-12-17T20:13:55+00:00"
       }
     },
     {
@@ -111,7 +111,7 @@
       "slug": "energy-dominance-financing",
       "file": "data/companies/energy-dominance-financing.json",
       "count": 77,
-      "new_mentions_this_run": 0,
+      "new_mentions_this_run": 2,
       "latest_mention": {
         "id": "6fafa278a3b282d6",
         "title": "Bridging Regional Grids: DOE's Energy Dominance Financing Commits $2.8B for 106-Mile Wyoming Intertie Transmission Project - TD World",
