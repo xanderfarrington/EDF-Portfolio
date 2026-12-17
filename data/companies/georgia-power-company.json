@@ -2,9 +2,9 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-17T01:14:47+00:00",
+  "last_updated": "2026-12-17T07:58:20+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1139,
+  "count": 1140,
   "mentions": [
     {
       "id": "a57758117f507e76",
@@ -243,6 +243,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-15T01:15:55+00:00"
+    },
+    {
+      "id": "51321f460111e1a0",
+      "title": "Georgia Power gets $5.5M to strengthen Jasper County grid - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMzh2ZEZkOFFrVDlHOE1rZnNzd1pnRVY2WTgwMkJBLS1wNnlQZ1lMU2l0RUZTS3dfMTJpRGxzMXVZd3BISmNDQjhjVEI5aEFRVmJsTGtuM19nbGRTS2QyREJiTEpoZGpGZkVCNUtfSHlNdElQUTRWTDNXeUdoeGZMWFhSYw?oc=5",
+      "domain": "news.google.com",
+      "source": "Yahoo",
+      "language": "English",
+      "published_at": "2026-12-14T10:00:37+00:00",
+      "summary": "Georgia Power gets $5.5M to strengthen Jasper County grid Yahoo",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQMzh2ZEZkOFFrVDlHOE1rZnNzd1pnRVY2WTgwMkJBLS1wNnlQZ1lMU2l0RUZTS3dfMTJpRGxzMXVZd3BISmNDQjhjVEI5aEFRVmJsTGtuM19nbGRTS2QyREJiTEpoZGpGZkVCNUtfSHlNdElQUTRWTDNXeUdoeGZMWFhSYw?oc=5\" target=\"_blank\">Georgia Power gets $5.5M to strengthen Jasper County grid</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-17T07:58:20+00:00"
     },
     {
       "id": "175ff6a0d992802c",

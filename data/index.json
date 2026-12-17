@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-17T01:14:57+00:00",
+  "last_updated": "2026-12-17T07:58:30+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 153,
-      "new_mentions_this_run": 5,
+      "new_mentions_this_run": 4,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -27,7 +27,7 @@
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
       "count": 834,
-      "new_mentions_this_run": 25,
+      "new_mentions_this_run": 23,
       "latest_mention": {
         "id": "b7c2d33a7acfc67e",
         "title": "Christine Carr: Who is the real sovereign in Fenn Church v. Alabama Power? - 1819 News",
@@ -89,8 +89,8 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1139,
-      "new_mentions_this_run": 23,
+      "count": 1140,
+      "new_mentions_this_run": 22,
       "latest_mention": {
         "id": "a57758117f507e76",
         "title": "Georgia Power deal shifts more energy costs onto data centers - Georgia Recorder",
