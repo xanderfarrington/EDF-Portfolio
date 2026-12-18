@@ -2,9 +2,9 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-18T01:09:09+00:00",
+  "last_updated": "2026-12-18T07:38:31+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1147,
+  "count": 1150,
   "mentions": [
     {
       "id": "b85c6a5b5202dff8",
@@ -21,6 +21,20 @@
       "collected_at": "2026-12-18T01:09:09+00:00"
     },
     {
+      "id": "831cad4475f238f5",
+      "title": "Georgia Power and PSC Pact Clarifies Revenue Allocations - The Daily Signal",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSVlGamJGNi1uWW5wdzdyc2FtQXB1TDlEdk5vNDJvTzY4V0xDRXhCeHNOSURwQTI2VlVRNlZwSHMzUFk4OXU0cnVUaEYzcHVhYmFBbWpKZmdNN1RFbVU2Xzc4U0VyUVJMSFdYaVBzNlFadERwVlBjb3hiVVFJMnJSc2VmZ2N2dw?oc=5",
+      "domain": "news.google.com",
+      "source": "The Daily Signal",
+      "language": "English",
+      "published_at": "2026-12-17T23:03:04+00:00",
+      "summary": "Georgia Power and PSC Pact Clarifies Revenue Allocations The Daily Signal",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQSVlGamJGNi1uWW5wdzdyc2FtQXB1TDlEdk5vNDJvTzY4V0xDRXhCeHNOSURwQTI2VlVRNlZwSHMzUFk4OXU0cnVUaEYzcHVhYmFBbWpKZmdNN1RFbVU2Xzc4U0VyUVJMSFdYaVBzNlFadERwVlBjb3hiVVFJMnJSc2VmZ2N2dw?oc=5\" target=\"_blank\">Georgia Power and PSC Pact Clarifies Revenue Allocations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Daily Signal</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-18T07:38:31+00:00"
+    },
+    {
       "id": "1fe01a61e772bdab",
       "title": "Type of Christmas lights affects power bill, Georgia Power spokesperson says - WTVM.com",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMXhJak5LTVk5WHU3aUtGNlN6Z0dDTVVnSm56cUZ3NG04ZlVicmRyY0dYRy1tUmZqeHRfNmVqRFFmSll4dzZyanF6WFVFWnAwRVNWWHZ0SDB2TThFWUZJWVJOdGdxQXF0TGc1RjQxTjAzdWVIVkdXYmluMklfdW9ITXRJRXJSaWVzUDF6d3B5aThWejZsdDktTk5RZml0cERhZ2dRa3FERzQ?oc=5",
@@ -33,6 +47,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-18T01:09:09+00:00"
+    },
+    {
+      "id": "18e6faffb7da6703",
+      "title": "Type of Christmas lights affects power bill, Georgia Power spokesperson says - WTVM.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMXhJak5LTVk5WHU3aUtGNlN6Z0dDTVVnSm56cUZ3NG04ZlVicmRyY0dYRy1tUmZqeHRfNmVqRFFmSll4dzZyanF6WFVFWnAwRVNWWHZ0SDB2TThFWUZJWVJOdGdxQXF0TGc1RjQxTjAzdWVIVkdXYmluMklfdW9ITXRJRXJSaWVzUDF6d3B5aThWejZsdDktTk5RZml0cERhZ2dRa3FERzTSAbwBQVVfeXFMTTJ6Y2Npa2NRU0swQnlsd3Uzb3k4dG5YaVdDSVNIcjh2UHJ5TjJzYVJBeFJhcGhiOG9WN2pqRXNuQWJzY1FTaENLOG1wdWNXaFNwQTJQOWZVNXdWdEluWXpzb1YycGZKY2M0SmY0WHZ2WC13ZXdmb0pmQnVTNFcwYVM4VlIySGpCeFBnVFhkT0RWNWIwR2pOMFJIX2JXU1RoUzZHOUFQTE82eVdNcHZhYS00MW83b0IxY3Q3bFE?oc=5",
+      "domain": "news.google.com",
+      "source": "WTVM.com",
+      "language": "English",
+      "published_at": "2026-12-17T22:20:00+00:00",
+      "summary": "Type of Christmas lights affects power bill, Georgia Power spokesperson says WTVM.com",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMXhJak5LTVk5WHU3aUtGNlN6Z0dDTVVnSm56cUZ3NG04ZlVicmRyY0dYRy1tUmZqeHRfNmVqRFFmSll4dzZyanF6WFVFWnAwRVNWWHZ0SDB2TThFWUZJWVJOdGdxQXF0TGc1RjQxTjAzdWVIVkdXYmluMklfdW9ITXRJRXJSaWVzUDF6d3B5aThWejZsdDktTk5RZml0cERhZ2dRa3FERzTSAbwBQVVfeXFMTTJ6Y2Npa2NRU0swQnlsd3Uzb3k4dG5YaVdDSVNIcjh2UHJ5TjJzYVJBeFJhcGhiOG9WN2pqRXNuQWJzY1FTaENLOG1wdWNXaFNwQTJQOWZVNXdWdEluWXpzb1YycGZKY2M0SmY0WHZ2WC13ZXdmb0pmQnVTNFcwYVM4VlIySGpCeFBnVFhkT0RWNWIwR2pOMFJIX2JXU1RoUzZHOUFQTE82eVdNcHZhYS00MW83b0IxY3Q3bFE?oc=5\" target=\"_blank\">Type of Christmas lights affects power bill, Georgia Power spokesperson says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WTVM.com</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-18T07:38:31+00:00"
     },
     {
       "id": "fa5653d82196a574",
@@ -103,6 +131,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-18T01:09:09+00:00"
+    },
+    {
+      "id": "a519fec9b6402a73",
+      "title": "Type of Christmas lights affects power bill, Georgia Power spokesperson says - WTVM.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWHhDYkw1a09MdzRzSDF4YXQ5TTBmeFhPWGdzZk0yUTdnUUtPZm1NcXhiSUdIQm4wRUdtX3M2SEVhNG9pRWUxa3NVSkktRDAtSjhoSXhkTnJqcTBkOUJkVmhHQXc5QnpYWlBKZ1RKamxwQzR5UG1xTnRpUVJKMXA0TkNkOTVBZWhBQUJXWjVBbU5uV2h3ZTIyTlViMko5ZGpuUEhJdTNoVzgxZmdsWjJnMg?oc=5",
+      "domain": "news.google.com",
+      "source": "WTVM.com",
+      "language": "English",
+      "published_at": "2026-12-17T08:25:50+00:00",
+      "summary": "Type of Christmas lights affects power bill, Georgia Power spokesperson says WTVM.com",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQWHhDYkw1a09MdzRzSDF4YXQ5TTBmeFhPWGdzZk0yUTdnUUtPZm1NcXhiSUdIQm4wRUdtX3M2SEVhNG9pRWUxa3NVSkktRDAtSjhoSXhkTnJqcTBkOUJkVmhHQXc5QnpYWlBKZ1RKamxwQzR5UG1xTnRpUVJKMXA0TkNkOTVBZWhBQUJXWjVBbU5uV2h3ZTIyTlViMko5ZGpuUEhJdTNoVzgxZmdsWjJnMg?oc=5\" target=\"_blank\">Type of Christmas lights affects power bill, Georgia Power spokesperson says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WTVM.com</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-18T07:38:31+00:00"
     },
     {
       "id": "a57758117f507e76",

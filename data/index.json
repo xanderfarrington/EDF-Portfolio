@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T01:09:20+00:00",
+  "last_updated": "2026-12-18T07:38:41+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -89,7 +89,7 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1147,
+      "count": 1150,
       "new_mentions_this_run": 25,
       "latest_mention": {
         "id": "b85c6a5b5202dff8",
