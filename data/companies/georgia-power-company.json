@@ -2,10 +2,24 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-18T14:36:55+00:00",
+  "last_updated": "2026-12-18T20:16:06+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1152,
+  "count": 1153,
   "mentions": [
+    {
+      "id": "c62994a1bb39811f",
+      "title": "Audrey King on 40 Years of Impact at The Georgia Power Foundation - Metro Atlanta CEO",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS3ZycTNJLVg1VUlNSHFKUTZGTlI1X3FraHlMZmhzUHJYV0pRMXAwbDdYNncwYzJyYXB0elFnV1pMRWpWTTQzOW1fTDgwVTFqa3dhZWM1endGWG9YSW5iczMySF96Q1dSaEFoQWU2c3JKMGVNN2VKejJlZHRkUXhZZnNTY3BaMk5WOW9uVlJpRDlQTHhNTklKOXFURQ?oc=5",
+      "domain": "news.google.com",
+      "source": "Metro Atlanta CEO",
+      "language": "English",
+      "published_at": "2026-12-18T13:59:52+00:00",
+      "summary": "Audrey King on 40 Years of Impact at The Georgia Power Foundation Metro Atlanta CEO",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOS3ZycTNJLVg1VUlNSHFKUTZGTlI1X3FraHlMZmhzUHJYV0pRMXAwbDdYNncwYzJyYXB0elFnV1pMRWpWTTQzOW1fTDgwVTFqa3dhZWM1endGWG9YSW5iczMySF96Q1dSaEFoQWU2c3JKMGVNN2VKejJlZHRkUXhZZnNTY3BaMk5WOW9uVlJpRDlQTHhNTklKOXFURQ?oc=5\" target=\"_blank\">Audrey King on 40 Years of Impact at The Georgia Power Foundation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Metro Atlanta CEO</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-18T20:16:06+00:00"
+    },
     {
       "id": "dfb2a09c9ba0d0dc",
       "title": "Audrey King on 40 Years of Impact at The Georgia Power Foundation - Middle Georgia CEO",
