@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-17T20:14:05+00:00",
+  "last_updated": "2026-12-18T01:09:20+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 153,
-      "new_mentions_this_run": 4,
+      "new_mentions_this_run": 3,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -48,7 +48,7 @@
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
       "count": 40,
-      "new_mentions_this_run": 4,
+      "new_mentions_this_run": 3,
       "latest_mention": {
         "id": "06b193673fb4ecdb",
         "title": "SHINE Raises Over $300 Million for Fusion Isotope Plant - ESG News",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1143,
-      "new_mentions_this_run": 24,
+      "count": 1147,
+      "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "0a20b431267c3521",
-        "title": "Georgia Power Worker Calls 911 After Man Allegedly Threatens Him While Responding to Electrical Problem - Coosa Valley News",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaFVIRG5RcTdJQTJfZV8xTGhhMjAwU19HeHQtN3hBc08tc19jVzFUZXVXc19zeGppNk16NHFEZl8xakMxWDQ2Nld5VXlqNGZCSjBfNUJlSTJlQl9XUDRTeFQzX0psMFY0MDNDdEJPak5mcU1uOWI1c1BiNk1lWS1fWUhJMzhIX1g4ZVF0RzVzeWU1MkJyYlVZTzFiMVVoQlZ6WFZmNGxSdlVpbkxCY1dtV1Y4Snl3MjhiSmlHNjVyRGd2dHJMMjJ5b01RajV1NzI3cWdwaUk1VQ?oc=5",
+        "id": "b85c6a5b5202dff8",
+        "title": "Georgia Power and Public Service Commission Agreement Adds Clarity to Revenue Allocations - The Daily Signal",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSVlGamJGNi1uWW5wdzdyc2FtQXB1TDlEdk5vNDJvTzY4V0xDRXhCeHNOSURwQTI2VlVRNlZwSHMzUFk4OXU0cnVUaEYzcHVhYmFBbWpKZmdNN1RFbVU2Xzc4U0VyUVJMSFdYaVBzNlFadERwVlBjb3hiVVFJMnJSc2VmZ2N2dw?oc=5",
         "domain": "news.google.com",
-        "source": "Coosa Valley News",
+        "source": "The Daily Signal",
         "language": "English",
-        "published_at": "2026-12-17T18:56:15+00:00",
-        "summary": "Georgia Power Worker Calls 911 After Man Allegedly Threatens Him While Responding to Electrical Problem Coosa Valley News",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaFVIRG5RcTdJQTJfZV8xTGhhMjAwU19HeHQtN3hBc08tc19jVzFUZXVXc19zeGppNk16NHFEZl8xakMxWDQ2Nld5VXlqNGZCSjBfNUJlSTJlQl9XUDRTeFQzX0psMFY0MDNDdEJPak5mcU1uOWI1c1BiNk1lWS1fWUhJMzhIX1g4ZVF0RzVzeWU1MkJyYlVZTzFiMVVoQlZ6WFZmNGxSdlVpbkxCY1dtV1Y4Snl3MjhiSmlHNjVyRGd2dHJMMjJ5b01RajV1NzI3cWdwaUk1VQ?oc=5\" target=\"_blank\">Georgia Power Worker Calls 911 After Man Allegedly Threatens Him While Responding to Electrical Problem</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Coosa Valley News</font>",
+        "published_at": "2026-12-17T23:03:04+00:00",
+        "summary": "Georgia Power and Public Service Commission Agreement Adds Clarity to Revenue Allocations The Daily Signal",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQSVlGamJGNi1uWW5wdzdyc2FtQXB1TDlEdk5vNDJvTzY4V0xDRXhCeHNOSURwQTI2VlVRNlZwSHMzUFk4OXU0cnVUaEYzcHVhYmFBbWpKZmdNN1RFbVU2Xzc4U0VyUVJMSFdYaVBzNlFadERwVlBjb3hiVVFJMnJSc2VmZ2N2dw?oc=5\" target=\"_blank\">Georgia Power and Public Service Commission Agreement Adds Clarity to Revenue Allocations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Daily Signal</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-17T20:13:55+00:00"
+        "collected_at": "2026-12-18T01:09:09+00:00"
       }
     },
     {
@@ -111,7 +111,7 @@
       "slug": "energy-dominance-financing",
       "file": "data/companies/energy-dominance-financing.json",
       "count": 77,
-      "new_mentions_this_run": 2,
+      "new_mentions_this_run": 1,
       "latest_mention": {
         "id": "6fafa278a3b282d6",
         "title": "Bridging Regional Grids: DOE's Energy Dominance Financing Commits $2.8B for 106-Mile Wyoming Intertie Transmission Project - TD World",
