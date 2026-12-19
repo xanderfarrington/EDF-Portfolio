@@ -2,9 +2,9 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-12-19T07:18:33+00:00",
+  "last_updated": "2026-12-19T13:45:47+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 834,
+  "count": 835,
   "mentions": [
     {
       "id": "b7c2d33a7acfc67e",
@@ -201,6 +201,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-08T12:42:18+00:00"
+    },
+    {
+      "id": "674506ca74960970",
+      "title": "Alabama Power rate hearing - WBRC 6 News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aZ3RJVW9BWUtydUNuT05SMUgyc1RkXzhHT21ZNVN3NHdtNEFGRTFIeXo2LTRqRThjWDZEOTAwOU5rN19jaW1ZYldqNEZscVpOeXktdFlxcE12QjhKbWF4VHdJRG9RS2F3Q3V5QXlHWXYwVUE?oc=5",
+      "domain": "news.google.com",
+      "source": "WBRC 6 News",
+      "language": "English",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "summary": "Alabama Power rate hearing WBRC 6 News",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5aZ3RJVW9BWUtydUNuT05SMUgyc1RkXzhHT21ZNVN3NHdtNEFGRTFIeXo2LTRqRThjWDZEOTAwOU5rN19jaW1ZYldqNEZscVpOeXktdFlxcE12QjhKbWF4VHdJRG9RS2F3Q3V5QXlHWXYwVUE?oc=5\" target=\"_blank\">Alabama Power rate hearing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WBRC 6 News</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-19T13:45:47+00:00"
     },
     {
       "id": "2920d8996e1daa2c",
