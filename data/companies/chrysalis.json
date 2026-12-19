@@ -2,9 +2,9 @@
   "company": "Chrysalis",
   "slug": "chrysalis",
   "query": "\"Chrysalis\" energy",
-  "last_updated": "2026-12-19T00:59:05+00:00",
+  "last_updated": "2026-12-19T07:18:39+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 41,
+  "count": 42,
   "mentions": [
     {
       "id": "06b193673fb4ecdb",
@@ -75,6 +75,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-15T21:04:01+00:00"
+    },
+    {
+      "id": "3b21579e258c5371",
+      "title": "SHINE Raises More Than $300 Million From Leading Institutional Investors to Accelerate Commercial Fusion Technology - Webull",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xaGd6cEVuUW5OR1hNeGNCTVpsbGtDZkFBajRVcEJvbjdhcmRqYy1udXRRMG9VWjdyV2M4ZEplRThnZjE3UDNmNEU4ZzFyVFg3RU9aQWtRbW4?oc=5",
+      "domain": "news.google.com",
+      "source": "Webull",
+      "language": "English",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "summary": "SHINE Raises More Than $300 Million From Leading Institutional Investors to Accelerate Commercial Fusion Technology Webull",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xaGd6cEVuUW5OR1hNeGNCTVpsbGtDZkFBajRVcEJvbjdhcmRqYy1udXRRMG9VWjdyV2M4ZEplRThnZjE3UDNmNEU4ZzFyVFg3RU9aQWtRbW4?oc=5\" target=\"_blank\">SHINE Raises More Than $300 Million From Leading Institutional Investors to Accelerate Commercial Fusion Technology</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Webull</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-19T07:18:39+00:00"
     },
     {
       "id": "4ec190af979325c9",

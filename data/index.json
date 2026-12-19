@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-19T00:59:26+00:00",
+  "last_updated": "2026-12-19T07:19:00+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 154,
-      "new_mentions_this_run": 3,
+      "new_mentions_this_run": 4,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -27,7 +27,7 @@
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
       "count": 834,
-      "new_mentions_this_run": 25,
+      "new_mentions_this_run": 24,
       "latest_mention": {
         "id": "b7c2d33a7acfc67e",
         "title": "Christine Carr: Who is the real sovereign in Fenn Church v. Alabama Power? - 1819 News",
@@ -47,7 +47,7 @@
       "name": "Chrysalis",
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
-      "count": 41,
+      "count": 42,
       "new_mentions_this_run": 4,
       "latest_mention": {
         "id": "06b193673fb4ecdb",
@@ -89,7 +89,7 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1154,
+      "count": 1155,
       "new_mentions_this_run": 25,
       "latest_mention": {
         "id": "3dbb76739abf67e3",

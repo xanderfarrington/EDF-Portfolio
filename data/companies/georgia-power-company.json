@@ -2,9 +2,9 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-19T00:59:16+00:00",
+  "last_updated": "2026-12-19T07:18:50+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1154,
+  "count": 1155,
   "mentions": [
     {
       "id": "3dbb76739abf67e3",
@@ -19,6 +19,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-19T00:59:16+00:00"
+    },
+    {
+      "id": "e278e27b57926120",
+      "title": "Georgia Power customers could see lower bills as data centers take on more fuel costs - WGAU Radio | Athens, GA",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWGJNZUl5SW5BaXlXc1pjYmlGcUhZZFNLRGtkSHp6blFRTXB3SWU3WVByZFVUTFZBWlR6N25ackJLY250ZWFNSGZGNldDZG90aVB2Z0lhRGl5S2lQN0tBdk9iVzUyXzNiUDN5c29UZVV4eDh2UUJCS1dJM0JZc1QyaDVReVBUS0xNRHJVcEVOQjIyM1pGOURudzcyVnR0UWgwdnFaZURPWU9FclFCOVlXS0FWeHNUS0M0S0FLUmtMQXFQa3hobHBpYjl0cnNKemdjSWpiZkFWQmxkeWYt0gHwAUFVX3lxTE9ORlBWUkF2VGRvZHI5ZEEzMDFROUZqYnlXN1RZSjZYMXNGSHlMSVYxNG12MzJkODlxdDFUXzBZTTAxcVBoQzdRUVJmaTRSX2NNX3VIdlVua1dzd1dISXE1OWFmaWE1aU1pampPVjNwQkJEcElhV1lTeTFVbWdDSEdpWFEtYmRQMkpRcGhNY2hqcVZJd29IdXUwd1IyV05WbGo4MU9RdkdyUFBVRC1vdnc2UzlHLWtrVzRESU5yZDRmc1l4bUZRekRBU2VJeEYtdHpiYWUwR3ZreFdzOU1VM0JoZ3lGU1lUV0VsaHYwN1BsYQ?oc=5",
+      "domain": "news.google.com",
+      "source": "WGAU Radio | Athens, GA",
+      "language": "English",
+      "published_at": "2026-12-18T21:02:44+00:00",
+      "summary": "Georgia Power customers could see lower bills as data centers take on more fuel costs WGAU Radio | Athens, GA",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWGJNZUl5SW5BaXlXc1pjYmlGcUhZZFNLRGtkSHp6blFRTXB3SWU3WVByZFVUTFZBWlR6N25ackJLY250ZWFNSGZGNldDZG90aVB2Z0lhRGl5S2lQN0tBdk9iVzUyXzNiUDN5c29UZVV4eDh2UUJCS1dJM0JZc1QyaDVReVBUS0xNRHJVcEVOQjIyM1pGOURudzcyVnR0UWgwdnFaZURPWU9FclFCOVlXS0FWeHNUS0M0S0FLUmtMQXFQa3hobHBpYjl0cnNKemdjSWpiZkFWQmxkeWYt0gHwAUFVX3lxTE9ORlBWUkF2VGRvZHI5ZEEzMDFROUZqYnlXN1RZSjZYMXNGSHlMSVYxNG12MzJkODlxdDFUXzBZTTAxcVBoQzdRUVJmaTRSX2NNX3VIdlVua1dzd1dISXE1OWFmaWE1aU1pampPVjNwQkJEcElhV1lTeTFVbWdDSEdpWFEtYmRQMkpRcGhNY2hqcVZJd29IdXUwd1IyV05WbGo4MU9RdkdyUFBVRC1vdnc2UzlHLWtrVzRESU5yZDRmc1l4bUZRekRBU2VJeEYtdHpiYWUwR3ZreFdzOU1VM0JoZ3lGU1lUV0VsaHYwN1BsYQ?oc=5\" target=\"_blank\">Georgia Power customers could see lower bills as data centers take on more fuel costs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WGAU Radio | Athens, GA</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-19T07:18:50+00:00"
     },
     {
       "id": "c62994a1bb39811f",
