@@ -2,9 +2,9 @@
   "company": "AEP Transmission",
   "slug": "aep-transmission",
   "query": "\"AEP Transmission\"",
-  "last_updated": "2026-12-19T17:59:58+00:00",
+  "last_updated": "2026-12-19T21:05:42+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 154,
+  "count": 155,
   "mentions": [
     {
       "id": "8e6eacf3c148d26e",
@@ -75,6 +75,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-05T00:29:10+00:00"
+    },
+    {
+      "id": "6d6e5b1a7f122843",
+      "title": "I&M plans town hall to answer safety, health questions on large-scale transmission project - WPTA | 21Alive | Fort Wayne, IN",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPXzN5ZUtWa3VXa2RGZ3dnVVRMQ2ZDek5zbFQ3MWVoZVRyNzhsZEhKMWlSZWxDRXM5ampkS1FZdVY0YjdTRlZ6QUZ3a2F1c3J2UVk5TjdnWjlvM2lkZDNsQ1hacloxcGp2WWU3WHBsSjZpVGtKeE93WGQ1TDFTU2pOLTFDODJWVDR1Rlh3VHp1VHRJMnB2U3I3UWN4cUwyNEVia21qbm9mdUZfX0czMjU3eWRGQmYtTmoxT2ZIWTdxVQ?oc=5",
+      "domain": "news.google.com",
+      "source": "WPTA | 21Alive | Fort Wayne, IN",
+      "language": "English",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "summary": "I&M plans town hall to answer safety, health questions on large-scale transmission project WPTA | 21Alive | Fort Wayne, IN",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPXzN5ZUtWa3VXa2RGZ3dnVVRMQ2ZDek5zbFQ3MWVoZVRyNzhsZEhKMWlSZWxDRXM5ampkS1FZdVY0YjdTRlZ6QUZ3a2F1c3J2UVk5TjdnWjlvM2lkZDNsQ1hacloxcGp2WWU3WHBsSjZpVGtKeE93WGQ1TDFTU2pOLTFDODJWVDR1Rlh3VHp1VHRJMnB2U3I3UWN4cUwyNEVia21qbm9mdUZfX0czMjU3eWRGQmYtTmoxT2ZIWTdxVQ?oc=5\" target=\"_blank\">I&amp;M plans town hall to answer safety, health questions on large-scale transmission project</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WPTA | 21Alive | Fort Wayne, IN</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-19T21:05:42+00:00"
     },
     {
       "id": "e04332a97328ab8f",
