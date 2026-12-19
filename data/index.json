@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-18T20:16:16+00:00",
+  "last_updated": "2026-12-19T00:59:26+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
-      "count": 153,
-      "new_mentions_this_run": 2,
+      "count": 154,
+      "new_mentions_this_run": 3,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -27,7 +27,7 @@
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
       "count": 834,
-      "new_mentions_this_run": 24,
+      "new_mentions_this_run": 25,
       "latest_mention": {
         "id": "b7c2d33a7acfc67e",
         "title": "Christine Carr: Who is the real sovereign in Fenn Church v. Alabama Power? - 1819 News",
@@ -47,8 +47,8 @@
       "name": "Chrysalis",
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
-      "count": 40,
-      "new_mentions_this_run": 3,
+      "count": 41,
+      "new_mentions_this_run": 4,
       "latest_mention": {
         "id": "06b193673fb4ecdb",
         "title": "SHINE Raises Over $300 Million for Fusion Isotope Plant - ESG News",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1153,
+      "count": 1154,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "c62994a1bb39811f",
-        "title": "Audrey King on 40 Years of Impact at The Georgia Power Foundation - Metro Atlanta CEO",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS3ZycTNJLVg1VUlNSHFKUTZGTlI1X3FraHlMZmhzUHJYV0pRMXAwbDdYNncwYzJyYXB0elFnV1pMRWpWTTQzOW1fTDgwVTFqa3dhZWM1endGWG9YSW5iczMySF96Q1dSaEFoQWU2c3JKMGVNN2VKejJlZHRkUXhZZnNTY3BaMk5WOW9uVlJpRDlQTHhNTklKOXFURQ?oc=5",
+        "id": "3dbb76739abf67e3",
+        "title": "Georgia Power customers could see lower bills as data centers take on more fuel costs - 95.5 WSB",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOGNDekNrUi03VVgzNWJhUVFFNkFrbmozQmYzdWVhcWFCNnpKVmJUNnNhRGFwM19fMy1JLWFkVHlPUlZXVVZuaTBoQk5aanpoN0dsbzJKTnZXNERTYjdOeWNuWTk1WHVfeEwtejE5QVBNckxrbmR0aF9EQTB4ZmVZUXREMExpVzNnaVlaZTJILVJaSmhKV1lOUHFrS1gtX0kyRnFrdS11eDVHQlE5dnVZUDBFa2ZSNVVhd1QwTVV4dExQbDdkQ1JTWHZGd0tiZUdoM21NajRzR3BBdDjSAe8BQVVfeXFMT1JTaUJvZXVKVEpJTk15WDVJLU5qcFZVMmxuNDByU2xJeEhBVzJtMFJydWFCRzRKVzU1Mk9OVDkxVWZLSHI3QTE0M0tiZ0tUbTIyOWtDbWhkaUhrd2d2S1ZQM3A4dUp3ZjhXaUJScmpaZ0E2VXZwWHFIVF9fUUc2bzlxNGh2TGxaM3N6NUkwVlhMSnBNbzA2bUhoS0xBQVZqc0NHcTEydWdNVnZUY0Z2Q2ViOS1JNVZIM3UtRWdtanhqRGl5SlFWdG00TTRCMWpMMWJjSU5uLUZuUDhJcDByVU04cXlwZEl5TTZ4SlZsSHc?oc=5",
         "domain": "news.google.com",
-        "source": "Metro Atlanta CEO",
+        "source": "95.5 WSB",
         "language": "English",
-        "published_at": "2026-12-18T13:59:52+00:00",
-        "summary": "Audrey King on 40 Years of Impact at The Georgia Power Foundation Metro Atlanta CEO",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOS3ZycTNJLVg1VUlNSHFKUTZGTlI1X3FraHlMZmhzUHJYV0pRMXAwbDdYNncwYzJyYXB0elFnV1pMRWpWTTQzOW1fTDgwVTFqa3dhZWM1endGWG9YSW5iczMySF96Q1dSaEFoQWU2c3JKMGVNN2VKejJlZHRkUXhZZnNTY3BaMk5WOW9uVlJpRDlQTHhNTklKOXFURQ?oc=5\" target=\"_blank\">Audrey King on 40 Years of Impact at The Georgia Power Foundation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Metro Atlanta CEO</font>",
+        "published_at": "2026-12-18T21:02:44+00:00",
+        "summary": "Georgia Power customers could see lower bills as data centers take on more fuel costs 95.5 WSB",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOGNDekNrUi03VVgzNWJhUVFFNkFrbmozQmYzdWVhcWFCNnpKVmJUNnNhRGFwM19fMy1JLWFkVHlPUlZXVVZuaTBoQk5aanpoN0dsbzJKTnZXNERTYjdOeWNuWTk1WHVfeEwtejE5QVBNckxrbmR0aF9EQTB4ZmVZUXREMExpVzNnaVlaZTJILVJaSmhKV1lOUHFrS1gtX0kyRnFrdS11eDVHQlE5dnVZUDBFa2ZSNVVhd1QwTVV4dExQbDdkQ1JTWHZGd0tiZUdoM21NajRzR3BBdDjSAe8BQVVfeXFMT1JTaUJvZXVKVEpJTk15WDVJLU5qcFZVMmxuNDByU2xJeEhBVzJtMFJydWFCRzRKVzU1Mk9OVDkxVWZLSHI3QTE0M0tiZ0tUbTIyOWtDbWhkaUhrd2d2S1ZQM3A4dUp3ZjhXaUJScmpaZ0E2VXZwWHFIVF9fUUc2bzlxNGh2TGxaM3N6NUkwVlhMSnBNbzA2bUhoS0xBQVZqc0NHcTEydWdNVnZUY0Z2Q2ViOS1JNVZIM3UtRWdtanhqRGl5SlFWdG00TTRCMWpMMWJjSU5uLUZuUDhJcDByVU04cXlwZEl5TTZ4SlZsSHc?oc=5\" target=\"_blank\">Georgia Power customers could see lower bills as data centers take on more fuel costs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">95.5 WSB</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-18T20:16:06+00:00"
+        "collected_at": "2026-12-19T00:59:16+00:00"
       }
     },
     {

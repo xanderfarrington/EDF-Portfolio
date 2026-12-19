@@ -2,9 +2,9 @@
   "company": "AEP Transmission",
   "slug": "aep-transmission",
   "query": "\"AEP Transmission\"",
-  "last_updated": "2026-12-18T20:15:43+00:00",
+  "last_updated": "2026-12-19T00:58:54+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 153,
+  "count": 154,
   "mentions": [
     {
       "id": "8e6eacf3c148d26e",
@@ -47,6 +47,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-11T00:57:48+00:00"
+    },
+    {
+      "id": "2a7ac9b3f729f18e",
+      "title": "AEP Plans 56-Mile High-Voltage Line From Piketon Toward Pickaway County - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTHB1eHVESlFzVmxkcW90dXZyVXBkR0lkWnRPaTEtSkRZS1Bock1POU4zZzh3QUpnVzlmV21nRGhaWWdISnBTVFp4SmZmbFZEVTl0cV9Ta0FUZzl0dUpiWlFTMjJwNjBKZ1pYZFpYMkJWZ2VYWjBUaWRlS1dOOW5vbDVWOUJBTmI0ZGFrb2k0VFJ5WERIQXl1emQ4Yk1JX0NZd2p5dWMtZE1nekpOdzZ1WnBjZHhzYmotTWtBVHFEdmZ5VHBqRDhueDFqWExzMG1iSEE?oc=5",
+      "domain": "news.google.com",
+      "source": "NewsBreak: Local News & Alerts",
+      "language": "English",
+      "published_at": "2026-12-04T13:11:27+00:00",
+      "summary": "AEP Plans 56-Mile High-Voltage Line From Piketon Toward Pickaway County NewsBreak: Local News & Alerts",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTHB1eHVESlFzVmxkcW90dXZyVXBkR0lkWnRPaTEtSkRZS1Bock1POU4zZzh3QUpnVzlmV21nRGhaWWdISnBTVFp4SmZmbFZEVTl0cV9Ta0FUZzl0dUpiWlFTMjJwNjBKZ1pYZFpYMkJWZ2VYWjBUaWRlS1dOOW5vbDVWOUJBTmI0ZGFrb2k0VFJ5WERIQXl1emQ4Yk1JX0NZd2p5dWMtZE1nekpOdzZ1WnBjZHhzYmotTWtBVHFEdmZ5VHBqRDhueDFqWExzMG1iSEE?oc=5\" target=\"_blank\">AEP Plans 56-Mile High-Voltage Line From Piketon Toward Pickaway County</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NewsBreak: Local News & Alerts</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-19T00:58:54+00:00"
     },
     {
       "id": "1f20665c7d3173c6",

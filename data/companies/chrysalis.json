@@ -2,9 +2,9 @@
   "company": "Chrysalis",
   "slug": "chrysalis",
   "query": "\"Chrysalis\" energy",
-  "last_updated": "2026-12-18T20:15:54+00:00",
+  "last_updated": "2026-12-19T00:59:05+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 40,
+  "count": 41,
   "mentions": [
     {
       "id": "06b193673fb4ecdb",
@@ -75,6 +75,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-15T21:04:01+00:00"
+    },
+    {
+      "id": "4ec190af979325c9",
+      "title": "Google Backs Hourly Clean Energy Market as PJM Certificate Trading Climbs 437% - ESG News",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mWnVsWnlrenNqY09qNjRPeGx2RTJudkpMQ1dfNmhaT1FaamlrVVoxYXYteFVDOTZTcDFtNDRCdVRjUzVyNXUyQ2JSU0ltV0dwQjBGRjR3bHFMR1h1THVGSkRwTG02Qm1oNWVpYlNB?oc=5",
+      "domain": "news.google.com",
+      "source": "ESG News",
+      "language": "English",
+      "published_at": "2026-11-27T08:00:00+00:00",
+      "summary": "Google Backs Hourly Clean Energy Market as PJM Certificate Trading Climbs 437% ESG News",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1mWnVsWnlrenNqY09qNjRPeGx2RTJudkpMQ1dfNmhaT1FaamlrVVoxYXYteFVDOTZTcDFtNDRCdVRjUzVyNXUyQ2JSU0ltV0dwQjBGRjR3bHFMR1h1THVGSkRwTG02Qm1oNWVpYlNB?oc=5\" target=\"_blank\">Google Backs Hourly Clean Energy Market as PJM Certificate Trading Climbs 437%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ESG News</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-19T00:59:05+00:00"
     },
     {
       "id": "e827381350527f38",
