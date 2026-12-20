@@ -2,10 +2,24 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-20T00:21:01+00:00",
+  "last_updated": "2026-12-20T07:29:14+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1155,
+  "count": 1156,
   "mentions": [
+    {
+      "id": "b5d62f58a98e1f5f",
+      "title": "Georgia Power's microgrid plan sat unfunded since 2022 — now it has $5.5 million - The Cool Down",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVWNjUzBoeHlsV0YxbDhDN2xDNEpVT2o5WFRZSGY5N29ZUzNRUzg0VTJlcFFnbTE3LTIwRzR4VjZyRDJLOTEybFRuWUdIaVJyVEZiRjl0YnZiUk5QdF9RRWNkX3VER0ZaVEJBTWNYckJQN1JndFlQQnlLS1pEYVVGOXRzdnFJSXdTMnJuZWlR?oc=5",
+      "domain": "news.google.com",
+      "source": "The Cool Down",
+      "language": "English",
+      "published_at": "2026-12-20T00:39:00+00:00",
+      "summary": "Georgia Power's microgrid plan sat unfunded since 2022 — now it has $5.5 million The Cool Down",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNVWNjUzBoeHlsV0YxbDhDN2xDNEpVT2o5WFRZSGY5N29ZUzNRUzg0VTJlcFFnbTE3LTIwRzR4VjZyRDJLOTEybFRuWUdIaVJyVEZiRjl0YnZiUk5QdF9RRWNkX3VER0ZaVEJBTWNYckJQN1JndFlQQnlLS1pEYVVGOXRzdnFJSXdTMnJuZWlR?oc=5\" target=\"_blank\">Georgia Power's microgrid plan sat unfunded since 2022 — now it has $5.5 million</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Cool Down</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-20T07:29:14+00:00"
+    },
     {
       "id": "3dbb76739abf67e3",
       "title": "Georgia Power customers could see lower bills as data centers take on more fuel costs - 95.5 WSB",
