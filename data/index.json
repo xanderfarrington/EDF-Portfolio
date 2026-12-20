@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T13:59:58+00:00",
+  "last_updated": "2026-12-20T18:13:13+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -27,7 +27,7 @@
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
       "count": 836,
-      "new_mentions_this_run": 20,
+      "new_mentions_this_run": 18,
       "latest_mention": {
         "id": "9f1e8be199dc4ec9",
         "title": "SOJF - Southern Co. (The) | News - OTC Markets",
