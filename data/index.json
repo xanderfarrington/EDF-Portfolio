@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-19T21:06:14+00:00",
+  "last_updated": "2026-12-20T00:21:12+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 155,
-      "new_mentions_this_run": 4,
+      "new_mentions_this_run": 3,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -90,7 +90,7 @@
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
       "count": 1155,
-      "new_mentions_this_run": 25,
+      "new_mentions_this_run": 0,
       "latest_mention": {
         "id": "3dbb76739abf67e3",
         "title": "Georgia Power customers could see lower bills as data centers take on more fuel costs - 95.5 WSB",
