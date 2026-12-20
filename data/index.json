@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T07:29:24+00:00",
+  "last_updated": "2026-12-20T13:59:58+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 835,
-      "new_mentions_this_run": 22,
+      "count": 836,
+      "new_mentions_this_run": 20,
       "latest_mention": {
-        "id": "b7c2d33a7acfc67e",
-        "title": "Christine Carr: Who is the real sovereign in Fenn Church v. Alabama Power? - 1819 News",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWE8xd1JyRnd1T1FWSkRyTGFsRG5rcXNqX2J4VkRUNWFQck8xSndGVGxpZDJYUjhtU0ZfQ1RsVGc4WWpUZG1RTU9zMEppX1VQS1RxM0RfbVAxVTNEWk5faVVKSG9nOFhnYXJoRWdJOGlOOVBtWkUyWkN0MEF5U2NyNkFPOXYyZU1YalBzR29mSjNzWFBUUV9MeGs1YWNaWTBQNHVrZA?oc=5",
+        "id": "9f1e8be199dc4ec9",
+        "title": "SOJF - Southern Co. (The) | News - OTC Markets",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLWRqZjQ2Sm9UU1N6VGhyZUpnUWIxWDBzeVRzcldCUWcwc2RBeHgzdHFLcEFOQzBIQjZaMmVUNklNc1BHcU1tRGlKQ3dxQTRoX1E4RGh2bkI1QlJjU2dyNFp1cWROanRwOGpxVDN4RWh3RlhMRlVNemNEbDB6MXFSdExaZk9sakFrYzQxV1I2Ul9IZ0FhVUdHMktEQnIxYzR4SXBVdmtvYmFqTHYwWjVRM3g2X3RSaUo0VkE?oc=5",
         "domain": "news.google.com",
-        "source": "1819 News",
+        "source": "OTC Markets",
         "language": "English",
-        "published_at": "2026-12-16T11:06:35+00:00",
-        "summary": "Christine Carr: Who is the real sovereign in Fenn Church v. Alabama Power? 1819 News",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOWE8xd1JyRnd1T1FWSkRyTGFsRG5rcXNqX2J4VkRUNWFQck8xSndGVGxpZDJYUjhtU0ZfQ1RsVGc4WWpUZG1RTU9zMEppX1VQS1RxM0RfbVAxVTNEWk5faVVKSG9nOFhnYXJoRWdJOGlOOVBtWkUyWkN0MEF5U2NyNkFPOXYyZU1YalBzR29mSjNzWFBUUV9MeGs1YWNaWTBQNHVrZA?oc=5\" target=\"_blank\">Christine Carr: Who is the real sovereign in Fenn Church v. Alabama Power?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">1819 News</font>",
+        "published_at": "2026-12-18T08:00:00+00:00",
+        "summary": "SOJF - Southern Co. (The) | News OTC Markets",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOLWRqZjQ2Sm9UU1N6VGhyZUpnUWIxWDBzeVRzcldCUWcwc2RBeHgzdHFLcEFOQzBIQjZaMmVUNklNc1BHcU1tRGlKQ3dxQTRoX1E4RGh2bkI1QlJjU2dyNFp1cWROanRwOGpxVDN4RWh3RlhMRlVNemNEbDB6MXFSdExaZk9sakFrYzQxV1I2Ul9IZ0FhVUdHMktEQnIxYzR4SXBVdmtvYmFqTHYwWjVRM3g2X3RSaUo0VkE?oc=5\" target=\"_blank\">SOJF - Southern Co. (The) | News</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OTC Markets</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-16T19:44:41+00:00"
+        "collected_at": "2026-12-20T13:59:31+00:00"
       }
     },
     {

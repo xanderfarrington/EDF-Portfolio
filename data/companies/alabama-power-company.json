@@ -2,10 +2,24 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-12-20T07:28:57+00:00",
+  "last_updated": "2026-12-20T13:59:31+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 835,
+  "count": 836,
   "mentions": [
+    {
+      "id": "9f1e8be199dc4ec9",
+      "title": "SOJF - Southern Co. (The) | News - OTC Markets",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLWRqZjQ2Sm9UU1N6VGhyZUpnUWIxWDBzeVRzcldCUWcwc2RBeHgzdHFLcEFOQzBIQjZaMmVUNklNc1BHcU1tRGlKQ3dxQTRoX1E4RGh2bkI1QlJjU2dyNFp1cWROanRwOGpxVDN4RWh3RlhMRlVNemNEbDB6MXFSdExaZk9sakFrYzQxV1I2Ul9IZ0FhVUdHMktEQnIxYzR4SXBVdmtvYmFqTHYwWjVRM3g2X3RSaUo0VkE?oc=5",
+      "domain": "news.google.com",
+      "source": "OTC Markets",
+      "language": "English",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "summary": "SOJF - Southern Co. (The) | News OTC Markets",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOLWRqZjQ2Sm9UU1N6VGhyZUpnUWIxWDBzeVRzcldCUWcwc2RBeHgzdHFLcEFOQzBIQjZaMmVUNklNc1BHcU1tRGlKQ3dxQTRoX1E4RGh2bkI1QlJjU2dyNFp1cWROanRwOGpxVDN4RWh3RlhMRlVNemNEbDB6MXFSdExaZk9sakFrYzQxV1I2Ul9IZ0FhVUdHMktEQnIxYzR4SXBVdmtvYmFqTHYwWjVRM3g2X3RSaUo0VkE?oc=5\" target=\"_blank\">SOJF - Southern Co. (The) | News</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OTC Markets</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-20T13:59:31+00:00"
+    },
     {
       "id": "b7c2d33a7acfc67e",
       "title": "Christine Carr: Who is the real sovereign in Fenn Church v. Alabama Power? - 1819 News",
