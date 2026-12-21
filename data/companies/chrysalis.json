@@ -2,10 +2,24 @@
   "company": "Chrysalis",
   "slug": "chrysalis",
   "query": "\"Chrysalis\" energy",
-  "last_updated": "2026-12-21T03:34:58+00:00",
+  "last_updated": "2026-12-21T11:26:44+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 42,
+  "count": 43,
   "mentions": [
+    {
+      "id": "01142271fed5b027",
+      "title": "SHINE raises more than $300 million to expand medical isotope production - DOTmed",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJemtKcEg0alJhZjJsaFNIQklGcWswN1BQdmJCU29SVU1WN01PaS1vd0kzTms1SXZZUDVxUlh3NGpoYUxHYVdaVVJ1TmNSWFlZ?oc=5",
+      "domain": "news.google.com",
+      "source": "DOTmed",
+      "language": "English",
+      "published_at": "2026-12-21T06:33:04+00:00",
+      "summary": "SHINE raises more than $300 million to expand medical isotope production DOTmed",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJemtKcEg0alJhZjJsaFNIQklGcWswN1BQdmJCU29SVU1WN01PaS1vd0kzTms1SXZZUDVxUlh3NGpoYUxHYVdaVVJ1TmNSWFlZ?oc=5\" target=\"_blank\">SHINE raises more than $300 million to expand medical isotope production</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DOTmed</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-21T11:26:44+00:00"
+    },
     {
       "id": "06b193673fb4ecdb",
       "title": "SHINE Raises Over $300 Million for Fusion Isotope Plant - ESG News",
