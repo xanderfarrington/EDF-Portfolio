@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-21T11:27:05+00:00",
+  "last_updated": "2026-12-21T20:41:36+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 155,
-      "new_mentions_this_run": 4,
+      "new_mentions_this_run": 0,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 836,
-      "new_mentions_this_run": 18,
+      "count": 838,
+      "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "9f1e8be199dc4ec9",
-        "title": "SOJF - Southern Co. (The) | News - OTC Markets",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLWRqZjQ2Sm9UU1N6VGhyZUpnUWIxWDBzeVRzcldCUWcwc2RBeHgzdHFLcEFOQzBIQjZaMmVUNklNc1BHcU1tRGlKQ3dxQTRoX1E4RGh2bkI1QlJjU2dyNFp1cWROanRwOGpxVDN4RWh3RlhMRlVNemNEbDB6MXFSdExaZk9sakFrYzQxV1I2Ul9IZ0FhVUdHMktEQnIxYzR4SXBVdmtvYmFqTHYwWjVRM3g2X3RSaUo0VkE?oc=5",
+        "id": "e459a3c7b7775966",
+        "title": "Alabama Power Hires Lobbyists to Advance Federal Energy Policy - Legis1",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JeW1yLXRFakdTRXBwTUN1eGwzVlJneGRlUWp2MVdXVUVzQndONHpqeHI1ZkxQX0pZQUVwbEFkRGtkZDZNaFpId1lOM0xhV19uREFkaE5mVTZ4YVd4NzFGcktMVGs0WHZrT1d2dWlfUDlhRWNpR3Q5MDRR?oc=5",
         "domain": "news.google.com",
-        "source": "OTC Markets",
+        "source": "Legis1",
         "language": "English",
-        "published_at": "2026-12-18T08:00:00+00:00",
-        "summary": "SOJF - Southern Co. (The) | News OTC Markets",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOLWRqZjQ2Sm9UU1N6VGhyZUpnUWIxWDBzeVRzcldCUWcwc2RBeHgzdHFLcEFOQzBIQjZaMmVUNklNc1BHcU1tRGlKQ3dxQTRoX1E4RGh2bkI1QlJjU2dyNFp1cWROanRwOGpxVDN4RWh3RlhMRlVNemNEbDB6MXFSdExaZk9sakFrYzQxV1I2Ul9IZ0FhVUdHMktEQnIxYzR4SXBVdmtvYmFqTHYwWjVRM3g2X3RSaUo0VkE?oc=5\" target=\"_blank\">SOJF - Southern Co. (The) | News</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OTC Markets</font>",
+        "published_at": "2026-12-21T18:27:39+00:00",
+        "summary": "Alabama Power Hires Lobbyists to Advance Federal Energy Policy Legis1",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9JeW1yLXRFakdTRXBwTUN1eGwzVlJneGRlUWp2MVdXVUVzQndONHpqeHI1ZkxQX0pZQUVwbEFkRGtkZDZNaFpId1lOM0xhV19uREFkaE5mVTZ4YVd4NzFGcktMVGs0WHZrT1d2dWlfUDlhRWNpR3Q5MDRR?oc=5\" target=\"_blank\">Alabama Power Hires Lobbyists to Advance Federal Energy Policy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Legis1</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-20T13:59:31+00:00"
+        "collected_at": "2026-12-21T20:41:09+00:00"
       }
     },
     {
@@ -48,7 +48,7 @@
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
       "count": 43,
-      "new_mentions_this_run": 7,
+      "new_mentions_this_run": 6,
       "latest_mention": {
         "id": "01142271fed5b027",
         "title": "SHINE raises more than $300 million to expand medical isotope production - DOTmed",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1156,
+      "count": 1158,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "b5d62f58a98e1f5f",
-        "title": "Georgia Power's microgrid plan sat unfunded since 2022 — now it has $5.5 million - The Cool Down",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVWNjUzBoeHlsV0YxbDhDN2xDNEpVT2o5WFRZSGY5N29ZUzNRUzg0VTJlcFFnbTE3LTIwRzR4VjZyRDJLOTEybFRuWUdIaVJyVEZiRjl0YnZiUk5QdF9RRWNkX3VER0ZaVEJBTWNYckJQN1JndFlQQnlLS1pEYVVGOXRzdnFJSXdTMnJuZWlR?oc=5",
+        "id": "db4740fb15a1ab44",
+        "title": "Georgia Power prepared for potential severe weather this week - WRDW",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1MzTTc1dm9XMlliOUE3TjZyUWN0ZEFmeTlDQ05zR3RFYkJ6aFRPZkpQMlM2M21UdnFSazN5R1lKckZJME9SMXpObWUyOVBnYXRCbDdfUkpycFFpTVl5dkxFZzlBLWlZR18xaTJkdWp5N3NjSHVucEVFWFBHQi1IcFg5di1JMHNQR1p6YUtwTzhJa3Ez?oc=5",
         "domain": "news.google.com",
-        "source": "The Cool Down",
+        "source": "WRDW",
         "language": "English",
-        "published_at": "2026-12-20T00:39:00+00:00",
-        "summary": "Georgia Power's microgrid plan sat unfunded since 2022 — now it has $5.5 million The Cool Down",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNVWNjUzBoeHlsV0YxbDhDN2xDNEpVT2o5WFRZSGY5N29ZUzNRUzg0VTJlcFFnbTE3LTIwRzR4VjZyRDJLOTEybFRuWUdIaVJyVEZiRjl0YnZiUk5QdF9RRWNkX3VER0ZaVEJBTWNYckJQN1JndFlQQnlLS1pEYVVGOXRzdnFJSXdTMnJuZWlR?oc=5\" target=\"_blank\">Georgia Power's microgrid plan sat unfunded since 2022 — now it has $5.5 million</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Cool Down</font>",
+        "published_at": "2026-12-21T18:10:00+00:00",
+        "summary": "Georgia Power prepared for potential severe weather this week WRDW",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1MzTTc1dm9XMlliOUE3TjZyUWN0ZEFmeTlDQ05zR3RFYkJ6aFRPZkpQMlM2M21UdnFSazN5R1lKckZJME9SMXpObWUyOVBnYXRCbDdfUkpycFFpTVl5dkxFZzlBLWlZR18xaTJkdWp5N3NjSHVucEVFWFBHQi1IcFg5di1JMHNQR1p6YUtwTzhJa3Ez?oc=5\" target=\"_blank\">Georgia Power prepared for potential severe weather this week</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WRDW</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-20T07:29:14+00:00"
+        "collected_at": "2026-12-21T20:41:25+00:00"
       }
     },
     {
