@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T23:00:24+00:00",
+  "last_updated": "2026-12-21T03:35:20+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -48,7 +48,7 @@
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
       "count": 42,
-      "new_mentions_this_run": 5,
+      "new_mentions_this_run": 4,
       "latest_mention": {
         "id": "06b193673fb4ecdb",
         "title": "SHINE Raises Over $300 Million for Fusion Isotope Plant - ESG News",
