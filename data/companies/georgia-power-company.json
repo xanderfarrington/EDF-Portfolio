@@ -2,10 +2,24 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-21T20:41:25+00:00",
+  "last_updated": "2026-12-22T02:58:45+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1158,
+  "count": 1159,
   "mentions": [
+    {
+      "id": "49ca50a3d68c95a6",
+      "title": "Storm prep tips: chill fridges, charge phones, and use outage alerts and the outage map - WGXA",
+      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQU1ZERjY0c0hDYkJtRWtRRTRKTXhtelczOEItcVVMVGZiVEw3Z2p5WENYb19sOElyN2ltOFVxSE5yRGlaNXZwT01KZ2F4MDBmYWJLTGFxNW1jOWJOZDZfZ3FnNU5lNDgxRFF4bko0eDVCdXRFaGlfYWJRelBsRmh6cVBDMjBjdVU4MzBIamV2MVRfbTJ4WWc1bk9temhldXlRcURGUmNEUmxwdkVVOFNvTHZlSVoyTmd1Yjlvckg5ZWJlcl84dmRSc3Q3WWotMUFaWm9OdC1VdWZKM2p6azR3UWlBSl9velI3ZlBvMy1OZlpGTi1ZeXBZRlFVZXdiZDUyQ0dUbzkwNVJlTTBkbnhhTW5lM0djMlByMUZzcFRqOF9RQ3Qwc01XUklMbGdrSGlBVXZ3WTA3eVYzV2U4MUVObTZtZl9Vdl9PdzUwZy1YS0N6eXRDVXFGRU1wdEZJVHlma3JSSlg1QmRWMTRlR2FIUXFYZFQ5NzRPeVN3VnpGdDg4M1l5OHJHZnhkVUJRREd5bkRn?oc=5",
+      "domain": "news.google.com",
+      "source": "WGXA",
+      "language": "English",
+      "published_at": "2026-12-21T22:52:28+00:00",
+      "summary": "Storm prep tips: chill fridges, charge phones, and use outage alerts and the outage map WGXA",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMikwNBVV95cUxQU1ZERjY0c0hDYkJtRWtRRTRKTXhtelczOEItcVVMVGZiVEw3Z2p5WENYb19sOElyN2ltOFVxSE5yRGlaNXZwT01KZ2F4MDBmYWJLTGFxNW1jOWJOZDZfZ3FnNU5lNDgxRFF4bko0eDVCdXRFaGlfYWJRelBsRmh6cVBDMjBjdVU4MzBIamV2MVRfbTJ4WWc1bk9temhldXlRcURGUmNEUmxwdkVVOFNvTHZlSVoyTmd1Yjlvckg5ZWJlcl84dmRSc3Q3WWotMUFaWm9OdC1VdWZKM2p6azR3UWlBSl9velI3ZlBvMy1OZlpGTi1ZeXBZRlFVZXdiZDUyQ0dUbzkwNVJlTTBkbnhhTW5lM0djMlByMUZzcFRqOF9RQ3Qwc01XUklMbGdrSGlBVXZ3WTA3eVYzV2U4MUVObTZtZl9Vdl9PdzUwZy1YS0N6eXRDVXFGRU1wdEZJVHlma3JSSlg1QmRWMTRlR2FIUXFYZFQ5NzRPeVN3VnpGdDg4M1l5OHJHZnhkVUJRREd5bkRn?oc=5\" target=\"_blank\">Storm prep tips: chill fridges, charge phones, and use outage alerts and the outage map</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WGXA</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-22T02:58:45+00:00"
+    },
     {
       "id": "db4740fb15a1ab44",
       "title": "Georgia Power prepared for potential severe weather this week - WRDW",

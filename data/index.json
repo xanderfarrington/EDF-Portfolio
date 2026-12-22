@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-21T20:41:36+00:00",
+  "last_updated": "2026-12-22T02:58:55+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 155,
-      "new_mentions_this_run": 0,
+      "new_mentions_this_run": 5,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 838,
+      "count": 839,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "e459a3c7b7775966",
-        "title": "Alabama Power Hires Lobbyists to Advance Federal Energy Policy - Legis1",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JeW1yLXRFakdTRXBwTUN1eGwzVlJneGRlUWp2MVdXVUVzQndONHpqeHI1ZkxQX0pZQUVwbEFkRGtkZDZNaFpId1lOM0xhV19uREFkaE5mVTZ4YVd4NzFGcktMVGs0WHZrT1d2dWlfUDlhRWNpR3Q5MDRR?oc=5",
+        "id": "858caa95298d9fd2",
+        "title": "Alabama Power reports outage affecting 276 customers - WTVM.com",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd05RSlE2alBEUkFVaHdtSEJIUjVfTktEZ0NuN0dTTjFYYlJESGEtS2VTMHFaSUcwcm04cV94Q3k5bTd4NERNZjQ3SWFIdEhtT3FtVExHRXZfbkhPdnpjODVKWkZBZ2lmU0JxNEVMeUVsRkc2czlIVjZ0cGEwLW1RSUdkV2JzWlB5b1FNMHdn?oc=5",
         "domain": "news.google.com",
-        "source": "Legis1",
+        "source": "WTVM.com",
         "language": "English",
-        "published_at": "2026-12-21T18:27:39+00:00",
-        "summary": "Alabama Power Hires Lobbyists to Advance Federal Energy Policy Legis1",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9JeW1yLXRFakdTRXBwTUN1eGwzVlJneGRlUWp2MVdXVUVzQndONHpqeHI1ZkxQX0pZQUVwbEFkRGtkZDZNaFpId1lOM0xhV19uREFkaE5mVTZ4YVd4NzFGcktMVGs0WHZrT1d2dWlfUDlhRWNpR3Q5MDRR?oc=5\" target=\"_blank\">Alabama Power Hires Lobbyists to Advance Federal Energy Policy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Legis1</font>",
+        "published_at": "2026-12-21T23:38:00+00:00",
+        "summary": "Alabama Power reports outage affecting 276 customers WTVM.com",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPd05RSlE2alBEUkFVaHdtSEJIUjVfTktEZ0NuN0dTTjFYYlJESGEtS2VTMHFaSUcwcm04cV94Q3k5bTd4NERNZjQ3SWFIdEhtT3FtVExHRXZfbkhPdnpjODVKWkZBZ2lmU0JxNEVMeUVsRkc2czlIVjZ0cGEwLW1RSUdkV2JzWlB5b1FNMHdn?oc=5\" target=\"_blank\">Alabama Power reports outage affecting 276 customers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WTVM.com</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-21T20:41:09+00:00"
+        "collected_at": "2026-12-22T02:58:28+00:00"
       }
     },
     {
@@ -48,7 +48,7 @@
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
       "count": 43,
-      "new_mentions_this_run": 6,
+      "new_mentions_this_run": 4,
       "latest_mention": {
         "id": "01142271fed5b027",
         "title": "SHINE raises more than $300 million to expand medical isotope production - DOTmed",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1158,
+      "count": 1159,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "db4740fb15a1ab44",
-        "title": "Georgia Power prepared for potential severe weather this week - WRDW",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1MzTTc1dm9XMlliOUE3TjZyUWN0ZEFmeTlDQ05zR3RFYkJ6aFRPZkpQMlM2M21UdnFSazN5R1lKckZJME9SMXpObWUyOVBnYXRCbDdfUkpycFFpTVl5dkxFZzlBLWlZR18xaTJkdWp5N3NjSHVucEVFWFBHQi1IcFg5di1JMHNQR1p6YUtwTzhJa3Ez?oc=5",
+        "id": "49ca50a3d68c95a6",
+        "title": "Storm prep tips: chill fridges, charge phones, and use outage alerts and the outage map - WGXA",
+        "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQU1ZERjY0c0hDYkJtRWtRRTRKTXhtelczOEItcVVMVGZiVEw3Z2p5WENYb19sOElyN2ltOFVxSE5yRGlaNXZwT01KZ2F4MDBmYWJLTGFxNW1jOWJOZDZfZ3FnNU5lNDgxRFF4bko0eDVCdXRFaGlfYWJRelBsRmh6cVBDMjBjdVU4MzBIamV2MVRfbTJ4WWc1bk9temhldXlRcURGUmNEUmxwdkVVOFNvTHZlSVoyTmd1Yjlvckg5ZWJlcl84dmRSc3Q3WWotMUFaWm9OdC1VdWZKM2p6azR3UWlBSl9velI3ZlBvMy1OZlpGTi1ZeXBZRlFVZXdiZDUyQ0dUbzkwNVJlTTBkbnhhTW5lM0djMlByMUZzcFRqOF9RQ3Qwc01XUklMbGdrSGlBVXZ3WTA3eVYzV2U4MUVObTZtZl9Vdl9PdzUwZy1YS0N6eXRDVXFGRU1wdEZJVHlma3JSSlg1QmRWMTRlR2FIUXFYZFQ5NzRPeVN3VnpGdDg4M1l5OHJHZnhkVUJRREd5bkRn?oc=5",
         "domain": "news.google.com",
-        "source": "WRDW",
+        "source": "WGXA",
         "language": "English",
-        "published_at": "2026-12-21T18:10:00+00:00",
-        "summary": "Georgia Power prepared for potential severe weather this week WRDW",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQU1MzTTc1dm9XMlliOUE3TjZyUWN0ZEFmeTlDQ05zR3RFYkJ6aFRPZkpQMlM2M21UdnFSazN5R1lKckZJME9SMXpObWUyOVBnYXRCbDdfUkpycFFpTVl5dkxFZzlBLWlZR18xaTJkdWp5N3NjSHVucEVFWFBHQi1IcFg5di1JMHNQR1p6YUtwTzhJa3Ez?oc=5\" target=\"_blank\">Georgia Power prepared for potential severe weather this week</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WRDW</font>",
+        "published_at": "2026-12-21T22:52:28+00:00",
+        "summary": "Storm prep tips: chill fridges, charge phones, and use outage alerts and the outage map WGXA",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMikwNBVV95cUxQU1ZERjY0c0hDYkJtRWtRRTRKTXhtelczOEItcVVMVGZiVEw3Z2p5WENYb19sOElyN2ltOFVxSE5yRGlaNXZwT01KZ2F4MDBmYWJLTGFxNW1jOWJOZDZfZ3FnNU5lNDgxRFF4bko0eDVCdXRFaGlfYWJRelBsRmh6cVBDMjBjdVU4MzBIamV2MVRfbTJ4WWc1bk9temhldXlRcURGUmNEUmxwdkVVOFNvTHZlSVoyTmd1Yjlvckg5ZWJlcl84dmRSc3Q3WWotMUFaWm9OdC1VdWZKM2p6azR3UWlBSl9velI3ZlBvMy1OZlpGTi1ZeXBZRlFVZXdiZDUyQ0dUbzkwNVJlTTBkbnhhTW5lM0djMlByMUZzcFRqOF9RQ3Qwc01XUklMbGdrSGlBVXZ3WTA3eVYzV2U4MUVObTZtZl9Vdl9PdzUwZy1YS0N6eXRDVXFGRU1wdEZJVHlma3JSSlg1QmRWMTRlR2FIUXFYZFQ5NzRPeVN3VnpGdDg4M1l5OHJHZnhkVUJRREd5bkRn?oc=5\" target=\"_blank\">Storm prep tips: chill fridges, charge phones, and use outage alerts and the outage map</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WGXA</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-21T20:41:25+00:00"
+        "collected_at": "2026-12-22T02:58:45+00:00"
       }
     },
     {
