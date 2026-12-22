@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-22T10:57:26+00:00",
+  "last_updated": "2026-12-22T18:38:18+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 155,
-      "new_mentions_this_run": 4,
+      "new_mentions_this_run": 5,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -27,7 +27,7 @@
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
       "count": 839,
-      "new_mentions_this_run": 24,
+      "new_mentions_this_run": 17,
       "latest_mention": {
         "id": "858caa95298d9fd2",
         "title": "Alabama Power reports outage affecting 276 customers - WTVM.com",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1162,
+      "count": 1165,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "70a66902b7001dbd",
-        "title": "Savannah could see heavy rain, flooding just before Christmas - Savannah Morning News",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSk5IbUM3QWV3Zlcxa21QN2RJOWRXb3FKT0N2M0NxN2JNTm5EQk5XTHNTT0dNbGUyc05sTkVhWG5xUkFFRGU4VWxNRFdYZ29OOFVHNFkwNmIwb0hCeVlObmZfS0x2RFdNbm92VXBtcEM3dzJTRXlKUjVteHg0TXNYNE5lOV9BVVBtcXpRN1h4cXRqRFpSaTJLdzJYMm9idGI1OVJTU2RWVzQ4S1hhT01pWmxiRDdzUHVJYU1Qb1JCS1Vzb3h2V2wyTFZ0WUFwb0JQakxBMTF6OUIwbVE?oc=5",
+        "id": "4af2a53247594b40",
+        "title": "Severe weather possible on Wednesday - WRGA Rome's Newstalk",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwREthb3psVFdEUzBrRkIzVnh2N0lzOGZJWE5scmJIc0szR29JeUpDSng1WW53SGgzNFotTGRJVUI5T0RBVGJjd2ZUR1lzdXFmekIyR2kzVVhRMFNTR1VtY0M4NWF5c2JKOFk1RjVZeU5iUUV5WDRybWIzZkljdw?oc=5",
         "domain": "news.google.com",
-        "source": "Savannah Morning News",
+        "source": "WRGA Rome's Newstalk",
         "language": "English",
-        "published_at": "2026-12-22T10:09:00+00:00",
-        "summary": "Savannah could see heavy rain, flooding just before Christmas Savannah Morning News",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSk5IbUM3QWV3Zlcxa21QN2RJOWRXb3FKT0N2M0NxN2JNTm5EQk5XTHNTT0dNbGUyc05sTkVhWG5xUkFFRGU4VWxNRFdYZ29OOFVHNFkwNmIwb0hCeVlObmZfS0x2RFdNbm92VXBtcEM3dzJTRXlKUjVteHg0TXNYNE5lOV9BVVBtcXpRN1h4cXRqRFpSaTJLdzJYMm9idGI1OVJTU2RWVzQ4S1hhT01pWmxiRDdzUHVJYU1Qb1JCS1Vzb3h2V2wyTFZ0WUFwb0JQakxBMTF6OUIwbVE?oc=5\" target=\"_blank\">Savannah could see heavy rain, flooding just before Christmas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Savannah Morning News</font>",
+        "published_at": "2026-12-22T17:52:34+00:00",
+        "summary": "Severe weather possible on Wednesday WRGA Rome's Newstalk",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFAwREthb3psVFdEUzBrRkIzVnh2N0lzOGZJWE5scmJIc0szR29JeUpDSng1WW53SGgzNFotTGRJVUI5T0RBVGJjd2ZUR1lzdXFmekIyR2kzVVhRMFNTR1VtY0M4NWF5c2JKOFk1RjVZeU5iUUV5WDRybWIzZkljdw?oc=5\" target=\"_blank\">Severe weather possible on Wednesday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WRGA Rome's Newstalk</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-22T10:57:15+00:00"
+        "collected_at": "2026-12-22T18:38:08+00:00"
       }
     },
     {
