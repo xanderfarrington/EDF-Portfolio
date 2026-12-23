@@ -2,10 +2,24 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-23T00:06:30+00:00",
+  "last_updated": "2026-12-23T08:11:08+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1169,
+  "count": 1170,
   "mentions": [
+    {
+      "id": "2b77428fc540ad0f",
+      "title": "Daly honored as Georgia Power Ambassador of the Year - The Brunswick News",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTUNJVjlYZ1NQUExpenFXNUFUT2dPYng5MExQbU14bV9HVDFlSi1HUFU3U2NfUVVJM250eXdlbVdJRjY5aG02ZG5WenhEdG9sR0trejhvdFowOGRCNjVPZ0t1dkpVVTItSzhzNm1uV2w5OHU4ZjFWdTZkOWFHTnlnM1h4aTBFR0phT3Q1MVRIb3lxVGtxakV1RkFyTGcwVUIxLVZ4UWJqUE9WN2ZleWlvVnVxa0Y2bnVsZzk4WjdPYnJHbl85Wkl3eklPUW9rNGVnaXBYUU9rVEdBRDI3OVR3?oc=5",
+      "domain": "news.google.com",
+      "source": "The Brunswick News",
+      "language": "English",
+      "published_at": "2026-12-23T05:00:00+00:00",
+      "summary": "Daly honored as Georgia Power Ambassador of the Year The Brunswick News",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTUNJVjlYZ1NQUExpenFXNUFUT2dPYng5MExQbU14bV9HVDFlSi1HUFU3U2NfUVVJM250eXdlbVdJRjY5aG02ZG5WenhEdG9sR0trejhvdFowOGRCNjVPZ0t1dkpVVTItSzhzNm1uV2w5OHU4ZjFWdTZkOWFHTnlnM1h4aTBFR0phT3Q1MVRIb3lxVGtxakV1RkFyTGcwVUIxLVZ4UWJqUE9WN2ZleWlvVnVxa0Y2bnVsZzk4WjdPYnJHbl85Wkl3eklPUW9rNGVnaXBYUU9rVEdBRDI3OVR3?oc=5\" target=\"_blank\">Daly honored as Georgia Power Ambassador of the Year</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Brunswick News</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-23T08:11:08+00:00"
+    },
     {
       "id": "5a5421da4e3830d4",
       "title": "Jones County EMA, Georgia Power prepare for severe weather ahead of Christmas - 41NBC News",

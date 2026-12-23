@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T00:06:40+00:00",
+  "last_updated": "2026-12-23T08:11:18+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 841,
-      "new_mentions_this_run": 18,
+      "count": 844,
+      "new_mentions_this_run": 19,
       "latest_mention": {
-        "id": "67d7e63d5e5bdc6c",
+        "id": "1951ebe7e7bb620c",
         "title": "Alabama Power crews prepare for pre-Christmas storms - WBMA",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUU15M29yWV85dEJPZW1XRVJ4OHpDSlkyV1kwQkVTNzV2Q2VkYVVKN0JHY05mWmQ4cWVDWVRCQUYtMXhPYTE0TkVNekZkMU8zYVpBS2U3NEhpc21jRmRUa0hxZXlWY3dObVI3YWgzeFZBZG10LUFPQXhVWmdDb21SZmVEOXZJMG0ybU4w?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMTVVeVRnQUxGRHFNLVpOY2NhQ0lSM3lIVzhCUThVSnJfS0R0Yl9ubk85b21OaUw2TU9NZVdTYXNGZ1MzRmtpb0lJRVdxN1o2Q244VWF2RURBWWM5VnNubUN6ZGJzX2VqeVBab2VpclV3TjZwLVhuYmtUY2VOODhJeXBUd2ttaFB6d1J3S0hOOE9XVUU2d3ktNTRPM2pLVU1OTERYb0NqYzM?oc=5",
         "domain": "news.google.com",
         "source": "WBMA",
         "language": "English",
-        "published_at": "2026-12-22T21:54:47+00:00",
+        "published_at": "2026-12-23T01:12:36+00:00",
         "summary": "Alabama Power crews prepare for pre-Christmas storms WBMA",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUU15M29yWV85dEJPZW1XRVJ4OHpDSlkyV1kwQkVTNzV2Q2VkYVVKN0JHY05mWmQ4cWVDWVRCQUYtMXhPYTE0TkVNekZkMU8zYVpBS2U3NEhpc21jRmRUa0hxZXlWY3dObVI3YWgzeFZBZG10LUFPQXhVWmdDb21SZmVEOXZJMG0ybU4w?oc=5\" target=\"_blank\">Alabama Power crews prepare for pre-Christmas storms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WBMA</font>",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMTVVeVRnQUxGRHFNLVpOY2NhQ0lSM3lIVzhCUThVSnJfS0R0Yl9ubk85b21OaUw2TU9NZVdTYXNGZ1MzRmtpb0lJRVdxN1o2Q244VWF2RURBWWM5VnNubUN6ZGJzX2VqeVBab2VpclV3TjZwLVhuYmtUY2VOODhJeXBUd2ttaFB6d1J3S0hOOE9XVUU2d3ktNTRPM2pLVU1OTERYb0NqYzM?oc=5\" target=\"_blank\">Alabama Power crews prepare for pre-Christmas storms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WBMA</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-23T00:06:14+00:00"
+        "collected_at": "2026-12-23T08:10:51+00:00"
       }
     },
     {
@@ -48,7 +48,7 @@
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
       "count": 43,
-      "new_mentions_this_run": 2,
+      "new_mentions_this_run": 0,
       "latest_mention": {
         "id": "01142271fed5b027",
         "title": "SHINE raises more than $300 million to expand medical isotope production - DOTmed",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1169,
+      "count": 1170,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "5a5421da4e3830d4",
-        "title": "Jones County EMA, Georgia Power prepare for severe weather ahead of Christmas - 41NBC News",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZUt0MGRfMTVxYnl5ajFBanVwNFlaZTc4R2lsU19SNWg4VHFZcmdRWFRHYjVBYWg2RnRINW50T09DdEVuZ0ZYSEtNejFRaF81ZDZFUDdqQmZWeE5KaG11ZVdmRjJQOF94SHNRMHdnNTFZdVJ3QW95YTYtZkp0bTJnM2pHa3ZUNk1sWVpKUE9zZ3l5Mnpyd19FT295eWgzbmVr?oc=5",
+        "id": "2b77428fc540ad0f",
+        "title": "Daly honored as Georgia Power Ambassador of the Year - The Brunswick News",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTUNJVjlYZ1NQUExpenFXNUFUT2dPYng5MExQbU14bV9HVDFlSi1HUFU3U2NfUVVJM250eXdlbVdJRjY5aG02ZG5WenhEdG9sR0trejhvdFowOGRCNjVPZ0t1dkpVVTItSzhzNm1uV2w5OHU4ZjFWdTZkOWFHTnlnM1h4aTBFR0phT3Q1MVRIb3lxVGtxakV1RkFyTGcwVUIxLVZ4UWJqUE9WN2ZleWlvVnVxa0Y2bnVsZzk4WjdPYnJHbl85Wkl3eklPUW9rNGVnaXBYUU9rVEdBRDI3OVR3?oc=5",
         "domain": "news.google.com",
-        "source": "41NBC News",
+        "source": "The Brunswick News",
         "language": "English",
-        "published_at": "2026-12-22T22:52:39+00:00",
-        "summary": "Jones County EMA, Georgia Power prepare for severe weather ahead of Christmas 41NBC News",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOZUt0MGRfMTVxYnl5ajFBanVwNFlaZTc4R2lsU19SNWg4VHFZcmdRWFRHYjVBYWg2RnRINW50T09DdEVuZ0ZYSEtNejFRaF81ZDZFUDdqQmZWeE5KaG11ZVdmRjJQOF94SHNRMHdnNTFZdVJ3QW95YTYtZkp0bTJnM2pHa3ZUNk1sWVpKUE9zZ3l5Mnpyd19FT295eWgzbmVr?oc=5\" target=\"_blank\">Jones County EMA, Georgia Power prepare for severe weather ahead of Christmas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">41NBC News</font>",
+        "published_at": "2026-12-23T05:00:00+00:00",
+        "summary": "Daly honored as Georgia Power Ambassador of the Year The Brunswick News",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTUNJVjlYZ1NQUExpenFXNUFUT2dPYng5MExQbU14bV9HVDFlSi1HUFU3U2NfUVVJM250eXdlbVdJRjY5aG02ZG5WenhEdG9sR0trejhvdFowOGRCNjVPZ0t1dkpVVTItSzhzNm1uV2w5OHU4ZjFWdTZkOWFHTnlnM1h4aTBFR0phT3Q1MVRIb3lxVGtxakV1RkFyTGcwVUIxLVZ4UWJqUE9WN2ZleWlvVnVxa0Y2bnVsZzk4WjdPYnJHbl85Wkl3eklPUW9rNGVnaXBYUU9rVEdBRDI3OVR3?oc=5\" target=\"_blank\">Daly honored as Georgia Power Ambassador of the Year</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Brunswick News</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-23T00:06:30+00:00"
+        "collected_at": "2026-12-23T08:11:08+00:00"
       }
     },
     {
