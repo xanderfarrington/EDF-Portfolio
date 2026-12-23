@@ -2,9 +2,9 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-23T08:11:08+00:00",
+  "last_updated": "2026-12-23T16:58:52+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1170,
+  "count": 1171,
   "mentions": [
     {
       "id": "2b77428fc540ad0f",
@@ -19,6 +19,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-23T08:11:08+00:00"
+    },
+    {
+      "id": "63ddeb45be780aaa",
+      "title": "Georgia Power: Electric utility | Notable - Chattanooga Times Free Press",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50Rnljczk2Uy1DaTYtS3MxMEU0M1J6UjJaeVRySzczb3k2YlViVExtYnB4cVpscDV4dEhhZERDZ21kT2JtM0hvQ1dCMjlldWZMXzJLamRJdk5fQ0pDdWlmMHhNNGI5SWotbHJkbFUtaWdrZw?oc=5",
+      "domain": "news.google.com",
+      "source": "Chattanooga Times Free Press",
+      "language": "English",
+      "published_at": "2026-12-23T04:14:45+00:00",
+      "summary": "Georgia Power: Electric utility | Notable Chattanooga Times Free Press",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE50Rnljczk2Uy1DaTYtS3MxMEU0M1J6UjJaeVRySzczb3k2YlViVExtYnB4cVpscDV4dEhhZERDZ21kT2JtM0hvQ1dCMjlldWZMXzJLamRJdk5fQ0pDdWlmMHhNNGI5SWotbHJkbFUtaWdrZw?oc=5\" target=\"_blank\">Georgia Power: Electric utility | Notable</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chattanooga Times Free Press</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-23T16:58:52+00:00"
     },
     {
       "id": "5a5421da4e3830d4",

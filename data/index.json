@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T08:11:18+00:00",
+  "last_updated": "2026-12-23T16:59:02+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -48,7 +48,7 @@
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
       "count": 43,
-      "new_mentions_this_run": 0,
+      "new_mentions_this_run": 3,
       "latest_mention": {
         "id": "01142271fed5b027",
         "title": "SHINE raises more than $300 million to expand medical isotope production - DOTmed",
@@ -89,7 +89,7 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1170,
+      "count": 1171,
       "new_mentions_this_run": 25,
       "latest_mention": {
         "id": "2b77428fc540ad0f",
