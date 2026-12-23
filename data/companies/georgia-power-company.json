@@ -2,10 +2,38 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-22T18:38:08+00:00",
+  "last_updated": "2026-12-23T00:06:30+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1165,
+  "count": 1169,
   "mentions": [
+    {
+      "id": "5a5421da4e3830d4",
+      "title": "Jones County EMA, Georgia Power prepare for severe weather ahead of Christmas - 41NBC News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZUt0MGRfMTVxYnl5ajFBanVwNFlaZTc4R2lsU19SNWg4VHFZcmdRWFRHYjVBYWg2RnRINW50T09DdEVuZ0ZYSEtNejFRaF81ZDZFUDdqQmZWeE5KaG11ZVdmRjJQOF94SHNRMHdnNTFZdVJ3QW95YTYtZkp0bTJnM2pHa3ZUNk1sWVpKUE9zZ3l5Mnpyd19FT295eWgzbmVr?oc=5",
+      "domain": "news.google.com",
+      "source": "41NBC News",
+      "language": "English",
+      "published_at": "2026-12-22T22:52:39+00:00",
+      "summary": "Jones County EMA, Georgia Power prepare for severe weather ahead of Christmas 41NBC News",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOZUt0MGRfMTVxYnl5ajFBanVwNFlaZTc4R2lsU19SNWg4VHFZcmdRWFRHYjVBYWg2RnRINW50T09DdEVuZ0ZYSEtNejFRaF81ZDZFUDdqQmZWeE5KaG11ZVdmRjJQOF94SHNRMHdnNTFZdVJ3QW95YTYtZkp0bTJnM2pHa3ZUNk1sWVpKUE9zZ3l5Mnpyd19FT295eWgzbmVr?oc=5\" target=\"_blank\">Jones County EMA, Georgia Power prepare for severe weather ahead of Christmas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">41NBC News</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-23T00:06:30+00:00"
+    },
+    {
+      "id": "a557baa905a5102a",
+      "title": "Georgia Power prepared for potential severe weather during the holidays - Grice Connect",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmZxc1VRMEhHbXB3ZXo1dXFkak55eGpORDlEOW5HLWFyV2VxekVtNk84Q3JVakxFNGdfSERSNHhGSm9obk9xc3gycXBFNjVCMjVSaldDNERhS3lCYzZqQmdhYndUM1JjRVZVUENiWFpNVGNnNjVzNEMzcGlyZ1RiWmZfTERtTjZSaGJKV1k1QVBuT1Q0a09sem8xUE5pNWVpV190ZF9BNjNsSGVEbTQyQXdLV3ZmMGQyNXJCMg?oc=5",
+      "domain": "news.google.com",
+      "source": "Grice Connect",
+      "language": "English",
+      "published_at": "2026-12-22T19:39:00+00:00",
+      "summary": "Georgia Power prepared for potential severe weather during the holidays Grice Connect",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmZxc1VRMEhHbXB3ZXo1dXFkak55eGpORDlEOW5HLWFyV2VxekVtNk84Q3JVakxFNGdfSERSNHhGSm9obk9xc3gycXBFNjVCMjVSaldDNERhS3lCYzZqQmdhYndUM1JjRVZVUENiWFpNVGNnNjVzNEMzcGlyZ1RiWmZfTERtTjZSaGJKV1k1QVBuT1Q0a09sem8xUE5pNWVpV190ZF9BNjNsSGVEbTQyQXdLV3ZmMGQyNXJCMg?oc=5\" target=\"_blank\">Georgia Power prepared for potential severe weather during the holidays</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Grice Connect</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-23T00:06:30+00:00"
+    },
     {
       "id": "4af2a53247594b40",
       "title": "Severe weather possible on Wednesday - WRGA Rome's Newstalk",
@@ -21,6 +49,20 @@
       "collected_at": "2026-12-22T18:38:08+00:00"
     },
     {
+      "id": "955f50870c4c8146",
+      "title": "Severe weather possible on Wednesday - wrganews.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwREthb3psVFdEUzBrRkIzVnh2N0lzOGZJWE5scmJIc0szR29JeUpDSng1WW53SGgzNFotTGRJVUI5T0RBVGJjd2ZUR1lzdXFmekIyR2kzVVhRMFNTR1VtY0M4NWF5c2JKOFk1RjVZeU5iUUV5WDRybWIzZkljdw?oc=5",
+      "domain": "news.google.com",
+      "source": "wrganews.com",
+      "language": "English",
+      "published_at": "2026-12-22T17:52:34+00:00",
+      "summary": "Severe weather possible on Wednesday wrganews.com",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFAwREthb3psVFdEUzBrRkIzVnh2N0lzOGZJWE5scmJIc0szR29JeUpDSng1WW53SGgzNFotTGRJVUI5T0RBVGJjd2ZUR1lzdXFmekIyR2kzVVhRMFNTR1VtY0M4NWF5c2JKOFk1RjVZeU5iUUV5WDRybWIzZkljdw?oc=5\" target=\"_blank\">Severe weather possible on Wednesday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">wrganews.com</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-23T00:06:30+00:00"
+    },
+    {
       "id": "3958160a3b69fdca",
       "title": "Georgia Power prepared for potential severe weather during the holidays - The Christian Index",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeXZicmMyeGNUZ1gwUlJFMzBUczNNTmJfYTBVaHdWbGZKdFhRa0JqNHkwbl9Pandyck5lUlZVREd3MXlGYmhOcTdpdlp2MjFMa05UU1lqMWlPWE5RdTdEV1Z2aFdXNFJmNU1sNS1hakdWZmhvSUdCUlNGWkphMm9rU05qMHBXZzBQemxOeFNYZEZ5MGdsUlY3SFpzVlpPNEZyOWpmdXJxQnB0U29UMjQyWFoxQQ?oc=5",
@@ -33,6 +75,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-22T18:38:08+00:00"
+    },
+    {
+      "id": "0e537ea57fa9a6e5",
+      "title": "Georgia Power EV Charger Rebates for Atlanta Shopping Centers and Grocery Stores Are Coordinated by Wallace Energy - The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPdUhuWnAzQ1c3dUtRVkJ3bGRDVHdadHEtdWNod1dfb3piMkdOdF96aklIOVZJa095SXZEMVdtb3lJamwzOXJfWXBKV0c5MWdtdmVuVmhyb2xPc3hvbzVLazFaTFY4YzNzV0tIZjRhSk5SVUdqZUtaYUdkSWduZ1RCa3AwQlYtU1VvTG1PaU9KZkczRUNHU3Jwek5KdXJjMGM0bHpvMUxzZ0dST3dzcnk3LW5GeUUteFN0SjJjRDVOZDJpUzNCQ3l5MmVNNERaNFhvd0ttYXYzOXl6VnNTQnhKbnpWUmowN0tQd0V6S3hQLWpHZDJneDdsTGI4OXlsdjk5d01YREltMC1rYkMtLVJscnFMN2hzU2_SAZwCQVVfeXFMTzRwenFsWUJLX2NKNXZIWUhGWVhsRUNWVHMxUGJwLWQ2TThJLUhRbENTSEVvM3IyVWRtckVqa1N2RUxVQXVBZlhucUdMMzhqQW9yQTdEcURqZE5Makx3VDRxMTg0OEQzZ0hjZU9LZUJpcFFMVlZFMnp6dlhqLUlNUXhMbExmQkUwNEhXVXpKX2JPSGtsWk1DNElIdE1tOWFwNnRwbXdDaTZ3V09YX2JwZDN4dzV4cXNVNlRWX0xlYTViQkRnUDBaLVZ5SDRmUlczcHo3QjJoNkxvY1gwc0dRNzBFckpKOVJHYlNpclNsYm9NZXJ4ZmxIaHhaWkYyMS05YzJRMTQ5MEs3OC1McDJfN2IwT0NHOEZuVFVGcUQ?oc=5",
+      "domain": "news.google.com",
+      "source": "The Manila Times",
+      "language": "English",
+      "published_at": "2026-12-22T12:09:33+00:00",
+      "summary": "Georgia Power EV Charger Rebates for Atlanta Shopping Centers and Grocery Stores Are Coordinated by Wallace Energy The Manila Times",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMilwJBVV95cUxPdUhuWnAzQ1c3dUtRVkJ3bGRDVHdadHEtdWNod1dfb3piMkdOdF96aklIOVZJa095SXZEMVdtb3lJamwzOXJfWXBKV0c5MWdtdmVuVmhyb2xPc3hvbzVLazFaTFY4YzNzV0tIZjRhSk5SVUdqZUtaYUdkSWduZ1RCa3AwQlYtU1VvTG1PaU9KZkczRUNHU3Jwek5KdXJjMGM0bHpvMUxzZ0dST3dzcnk3LW5GeUUteFN0SjJjRDVOZDJpUzNCQ3l5MmVNNERaNFhvd0ttYXYzOXl6VnNTQnhKbnpWUmowN0tQd0V6S3hQLWpHZDJneDdsTGI4OXlsdjk5d01YREltMC1rYkMtLVJscnFMN2hzU2_SAZwCQVVfeXFMTzRwenFsWUJLX2NKNXZIWUhGWVhsRUNWVHMxUGJwLWQ2TThJLUhRbENTSEVvM3IyVWRtckVqa1N2RUxVQXVBZlhucUdMMzhqQW9yQTdEcURqZE5Makx3VDRxMTg0OEQzZ0hjZU9LZUJpcFFMVlZFMnp6dlhqLUlNUXhMbExmQkUwNEhXVXpKX2JPSGtsWk1DNElIdE1tOWFwNnRwbXdDaTZ3V09YX2JwZDN4dzV4cXNVNlRWX0xlYTViQkRnUDBaLVZ5SDRmUlczcHo3QjJoNkxvY1gwc0dRNzBFckpKOVJHYlNpclNsYm9NZXJ4ZmxIaHhaWkYyMS05YzJRMTQ5MEs3OC1McDJfN2IwT0NHOEZuVFVGcUQ?oc=5\" target=\"_blank\">Georgia Power EV Charger Rebates for Atlanta Shopping Centers and Grocery Stores Are Coordinated by Wallace Energy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Manila Times</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-23T00:06:30+00:00"
     },
     {
       "id": "b2848ea7d70248df",

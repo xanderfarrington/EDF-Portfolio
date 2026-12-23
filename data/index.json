@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T18:38:18+00:00",
+  "last_updated": "2026-12-23T00:06:40+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 839,
-      "new_mentions_this_run": 17,
+      "count": 841,
+      "new_mentions_this_run": 18,
       "latest_mention": {
-        "id": "858caa95298d9fd2",
-        "title": "Alabama Power reports outage affecting 276 customers - WTVM.com",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd05RSlE2alBEUkFVaHdtSEJIUjVfTktEZ0NuN0dTTjFYYlJESGEtS2VTMHFaSUcwcm04cV94Q3k5bTd4NERNZjQ3SWFIdEhtT3FtVExHRXZfbkhPdnpjODVKWkZBZ2lmU0JxNEVMeUVsRkc2czlIVjZ0cGEwLW1RSUdkV2JzWlB5b1FNMHdn?oc=5",
+        "id": "67d7e63d5e5bdc6c",
+        "title": "Alabama Power crews prepare for pre-Christmas storms - WBMA",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUU15M29yWV85dEJPZW1XRVJ4OHpDSlkyV1kwQkVTNzV2Q2VkYVVKN0JHY05mWmQ4cWVDWVRCQUYtMXhPYTE0TkVNekZkMU8zYVpBS2U3NEhpc21jRmRUa0hxZXlWY3dObVI3YWgzeFZBZG10LUFPQXhVWmdDb21SZmVEOXZJMG0ybU4w?oc=5",
         "domain": "news.google.com",
-        "source": "WTVM.com",
+        "source": "WBMA",
         "language": "English",
-        "published_at": "2026-12-21T23:38:00+00:00",
-        "summary": "Alabama Power reports outage affecting 276 customers WTVM.com",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPd05RSlE2alBEUkFVaHdtSEJIUjVfTktEZ0NuN0dTTjFYYlJESGEtS2VTMHFaSUcwcm04cV94Q3k5bTd4NERNZjQ3SWFIdEhtT3FtVExHRXZfbkhPdnpjODVKWkZBZ2lmU0JxNEVMeUVsRkc2czlIVjZ0cGEwLW1RSUdkV2JzWlB5b1FNMHdn?oc=5\" target=\"_blank\">Alabama Power reports outage affecting 276 customers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WTVM.com</font>",
+        "published_at": "2026-12-22T21:54:47+00:00",
+        "summary": "Alabama Power crews prepare for pre-Christmas storms WBMA",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUU15M29yWV85dEJPZW1XRVJ4OHpDSlkyV1kwQkVTNzV2Q2VkYVVKN0JHY05mWmQ4cWVDWVRCQUYtMXhPYTE0TkVNekZkMU8zYVpBS2U3NEhpc21jRmRUa0hxZXlWY3dObVI3YWgzeFZBZG10LUFPQXhVWmdDb21SZmVEOXZJMG0ybU4w?oc=5\" target=\"_blank\">Alabama Power crews prepare for pre-Christmas storms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WBMA</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-22T02:58:28+00:00"
+        "collected_at": "2026-12-23T00:06:14+00:00"
       }
     },
     {
@@ -48,7 +48,7 @@
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
       "count": 43,
-      "new_mentions_this_run": 3,
+      "new_mentions_this_run": 2,
       "latest_mention": {
         "id": "01142271fed5b027",
         "title": "SHINE raises more than $300 million to expand medical isotope production - DOTmed",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1165,
+      "count": 1169,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "4af2a53247594b40",
-        "title": "Severe weather possible on Wednesday - WRGA Rome's Newstalk",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwREthb3psVFdEUzBrRkIzVnh2N0lzOGZJWE5scmJIc0szR29JeUpDSng1WW53SGgzNFotTGRJVUI5T0RBVGJjd2ZUR1lzdXFmekIyR2kzVVhRMFNTR1VtY0M4NWF5c2JKOFk1RjVZeU5iUUV5WDRybWIzZkljdw?oc=5",
+        "id": "5a5421da4e3830d4",
+        "title": "Jones County EMA, Georgia Power prepare for severe weather ahead of Christmas - 41NBC News",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZUt0MGRfMTVxYnl5ajFBanVwNFlaZTc4R2lsU19SNWg4VHFZcmdRWFRHYjVBYWg2RnRINW50T09DdEVuZ0ZYSEtNejFRaF81ZDZFUDdqQmZWeE5KaG11ZVdmRjJQOF94SHNRMHdnNTFZdVJ3QW95YTYtZkp0bTJnM2pHa3ZUNk1sWVpKUE9zZ3l5Mnpyd19FT295eWgzbmVr?oc=5",
         "domain": "news.google.com",
-        "source": "WRGA Rome's Newstalk",
+        "source": "41NBC News",
         "language": "English",
-        "published_at": "2026-12-22T17:52:34+00:00",
-        "summary": "Severe weather possible on Wednesday WRGA Rome's Newstalk",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFAwREthb3psVFdEUzBrRkIzVnh2N0lzOGZJWE5scmJIc0szR29JeUpDSng1WW53SGgzNFotTGRJVUI5T0RBVGJjd2ZUR1lzdXFmekIyR2kzVVhRMFNTR1VtY0M4NWF5c2JKOFk1RjVZeU5iUUV5WDRybWIzZkljdw?oc=5\" target=\"_blank\">Severe weather possible on Wednesday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WRGA Rome's Newstalk</font>",
+        "published_at": "2026-12-22T22:52:39+00:00",
+        "summary": "Jones County EMA, Georgia Power prepare for severe weather ahead of Christmas 41NBC News",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOZUt0MGRfMTVxYnl5ajFBanVwNFlaZTc4R2lsU19SNWg4VHFZcmdRWFRHYjVBYWg2RnRINW50T09DdEVuZ0ZYSEtNejFRaF81ZDZFUDdqQmZWeE5KaG11ZVdmRjJQOF94SHNRMHdnNTFZdVJ3QW95YTYtZkp0bTJnM2pHa3ZUNk1sWVpKUE9zZ3l5Mnpyd19FT295eWgzbmVr?oc=5\" target=\"_blank\">Jones County EMA, Georgia Power prepare for severe weather ahead of Christmas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">41NBC News</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-22T18:38:08+00:00"
+        "collected_at": "2026-12-23T00:06:30+00:00"
       }
     },
     {
