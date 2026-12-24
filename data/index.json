@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T04:32:34+00:00",
+  "last_updated": "2026-12-24T13:04:19+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 844,
-      "new_mentions_this_run": 20,
+      "count": 845,
+      "new_mentions_this_run": 19,
       "latest_mention": {
-        "id": "1951ebe7e7bb620c",
-        "title": "Alabama Power crews prepare for pre-Christmas storms - WBMA",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMTVVeVRnQUxGRHFNLVpOY2NhQ0lSM3lIVzhCUThVSnJfS0R0Yl9ubk85b21OaUw2TU9NZVdTYXNGZ1MzRmtpb0lJRVdxN1o2Q244VWF2RURBWWM5VnNubUN6ZGJzX2VqeVBab2VpclV3TjZwLVhuYmtUY2VOODhJeXBUd2ttaFB6d1J3S0hOOE9XVUU2d3ktNTRPM2pLVU1OTERYb0NqYzM?oc=5",
+        "id": "6477243adeae0a70",
+        "title": "‘I never meant for it to get this big‘ — Fenn Church talks Alabama… - 1819 News",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMTlfQ0dqemctVVlkOUx2MEYyWGJKcnZWcGFhVWdpSHE2Y0RqdG5nUTFXNVFBTlg2eU9hMEtrakRxT2ViQVNUOEVMUXhYR3dJdlNTN2o4aXJ5UWd2Vm9FWnBHcDhlVTFnYU5udlhlY0Njclo5WVVRT25qak9oU21wQjh6eEVJOG0wYmR5eGlqMWtQMTItWjd5RTA4d0ZadzF1WGZkMW5JVV9ZWjVNbUlOXzVYZTVjTGFFNm9DOWdlSkowOTFUQURVMEtJZl9GaG5SaXdlb3JJYVk3QjZpc05fMnhkWVRNX1NaZ2p2YXgxUHVRTmxrczVoNUxfTmJJa3Vm?oc=5",
         "domain": "news.google.com",
-        "source": "WBMA",
+        "source": "1819 News",
         "language": "English",
-        "published_at": "2026-12-23T01:12:36+00:00",
-        "summary": "Alabama Power crews prepare for pre-Christmas storms WBMA",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMTVVeVRnQUxGRHFNLVpOY2NhQ0lSM3lIVzhCUThVSnJfS0R0Yl9ubk85b21OaUw2TU9NZVdTYXNGZ1MzRmtpb0lJRVdxN1o2Q244VWF2RURBWWM5VnNubUN6ZGJzX2VqeVBab2VpclV3TjZwLVhuYmtUY2VOODhJeXBUd2ttaFB6d1J3S0hOOE9XVUU2d3ktNTRPM2pLVU1OTERYb0NqYzM?oc=5\" target=\"_blank\">Alabama Power crews prepare for pre-Christmas storms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WBMA</font>",
+        "published_at": "2026-12-24T11:08:45+00:00",
+        "summary": "‘I never meant for it to get this big‘ — Fenn Church talks Alabama… 1819 News",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxQMTlfQ0dqemctVVlkOUx2MEYyWGJKcnZWcGFhVWdpSHE2Y0RqdG5nUTFXNVFBTlg2eU9hMEtrakRxT2ViQVNUOEVMUXhYR3dJdlNTN2o4aXJ5UWd2Vm9FWnBHcDhlVTFnYU5udlhlY0Njclo5WVVRT25qak9oU21wQjh6eEVJOG0wYmR5eGlqMWtQMTItWjd5RTA4d0ZadzF1WGZkMW5JVV9ZWjVNbUlOXzVYZTVjTGFFNm9DOWdlSkowOTFUQURVMEtJZl9GaG5SaXdlb3JJYVk3QjZpc05fMnhkWVRNX1NaZ2p2YXgxUHVRTmxrczVoNUxfTmJJa3Vm?oc=5\" target=\"_blank\">‘I never meant for it to get this big‘ — Fenn Church talks Alabama…</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">1819 News</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-23T08:10:51+00:00"
+        "collected_at": "2026-12-24T13:03:53+00:00"
       }
     },
     {
@@ -48,7 +48,7 @@
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
       "count": 45,
-      "new_mentions_this_run": 5,
+      "new_mentions_this_run": 0,
       "latest_mention": {
         "id": "e771353ed42786a9",
         "title": "AGL Energy Partners On Australian Renewable Energy Projects - Finimize",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1175,
+      "count": 1176,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "624ed9889d4123dc",
-        "title": "Georgia Power crews prepared for power outages Christmas storms may bring - WFXG",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNGJHdjFINTI5TkRUMDVMQnRzSEtzQlh5Q0lQeHBIY09oYnZiR3JZOU1sSXBEcS1LczFYNGwyVDhZdzVyOW5tXy0wMHdhdEU1RXR6eVVYMy1Ub0NCOVVxNU1qOW5pU3o5ajJqZGZLRTQ3R2prc3VvQlVvWVZDVnlJUy1rM1YwVHR1TU5HVUIxd1ZjWllaeXVJcDFzYjlMaVdNTjFJRWdXanNuMGlld09TdXZQX2E4VjUxemx0WnhnV0ZxNk14enctWnFPdGZEdmtsdzRzQkJabVVqQXRSaEl1aW5QRnQydkhFU1E?oc=5",
+        "id": "0e90fbde73e57042",
+        "title": "Ga. CEO: Audrey King on 40 Years of Impact at The Georgia Power Foundation - James Magazine",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHJRS1V6d0lJWmlIRW94SFAzOTY4NXpZOEk1UUZaLTlHWlQwNTA4ampxWHJyOGtFa3doa3B2QXhEOXJ2eGxzQ0tWamI5Z1RpSXNDdm1US0ZEX3ZSbDhVd2x5dWxWckhHSmZ1aUtMZFRVRFhQRzNxZm9aY1JQQmU0NDZxREFNQklZcFNzMElBSS1XOE96TDZHTG5DYWMwd25lRmJMWW53YXVJMWFUZjRxdlhn?oc=5",
         "domain": "news.google.com",
-        "source": "WFXG",
+        "source": "James Magazine",
         "language": "English",
-        "published_at": "2026-12-24T02:14:56+00:00",
-        "summary": "Georgia Power crews prepared for power outages Christmas storms may bring WFXG",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNGJHdjFINTI5TkRUMDVMQnRzSEtzQlh5Q0lQeHBIY09oYnZiR3JZOU1sSXBEcS1LczFYNGwyVDhZdzVyOW5tXy0wMHdhdEU1RXR6eVVYMy1Ub0NCOVVxNU1qOW5pU3o5ajJqZGZLRTQ3R2prc3VvQlVvWVZDVnlJUy1rM1YwVHR1TU5HVUIxd1ZjWllaeXVJcDFzYjlMaVdNTjFJRWdXanNuMGlld09TdXZQX2E4VjUxemx0WnhnV0ZxNk14enctWnFPdGZEdmtsdzRzQkJabVVqQXRSaEl1aW5QRnQydkhFU1E?oc=5\" target=\"_blank\">Georgia Power crews prepared for power outages Christmas storms may bring</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WFXG</font>",
+        "published_at": "2026-12-24T12:06:25+00:00",
+        "summary": "Ga. CEO: Audrey King on 40 Years of Impact at The Georgia Power Foundation James Magazine",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHJRS1V6d0lJWmlIRW94SFAzOTY4NXpZOEk1UUZaLTlHWlQwNTA4ampxWHJyOGtFa3doa3B2QXhEOXJ2eGxzQ0tWamI5Z1RpSXNDdm1US0ZEX3ZSbDhVd2x5dWxWckhHSmZ1aUtMZFRVRFhQRzNxZm9aY1JQQmU0NDZxREFNQklZcFNzMElBSS1XOE96TDZHTG5DYWMwd25lRmJMWW53YXVJMWFUZjRxdlhn?oc=5\" target=\"_blank\">Ga. CEO: Audrey King on 40 Years of Impact at The Georgia Power Foundation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">James Magazine</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-24T04:32:24+00:00"
+        "collected_at": "2026-12-24T13:04:09+00:00"
       }
     },
     {

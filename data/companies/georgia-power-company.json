@@ -2,10 +2,24 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-24T04:32:24+00:00",
+  "last_updated": "2026-12-24T13:04:09+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1175,
+  "count": 1176,
   "mentions": [
+    {
+      "id": "0e90fbde73e57042",
+      "title": "Ga. CEO: Audrey King on 40 Years of Impact at The Georgia Power Foundation - James Magazine",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHJRS1V6d0lJWmlIRW94SFAzOTY4NXpZOEk1UUZaLTlHWlQwNTA4ampxWHJyOGtFa3doa3B2QXhEOXJ2eGxzQ0tWamI5Z1RpSXNDdm1US0ZEX3ZSbDhVd2x5dWxWckhHSmZ1aUtMZFRVRFhQRzNxZm9aY1JQQmU0NDZxREFNQklZcFNzMElBSS1XOE96TDZHTG5DYWMwd25lRmJMWW53YXVJMWFUZjRxdlhn?oc=5",
+      "domain": "news.google.com",
+      "source": "James Magazine",
+      "language": "English",
+      "published_at": "2026-12-24T12:06:25+00:00",
+      "summary": "Ga. CEO: Audrey King on 40 Years of Impact at The Georgia Power Foundation James Magazine",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHJRS1V6d0lJWmlIRW94SFAzOTY4NXpZOEk1UUZaLTlHWlQwNTA4ampxWHJyOGtFa3doa3B2QXhEOXJ2eGxzQ0tWamI5Z1RpSXNDdm1US0ZEX3ZSbDhVd2x5dWxWckhHSmZ1aUtMZFRVRFhQRzNxZm9aY1JQQmU0NDZxREFNQklZcFNzMElBSS1XOE96TDZHTG5DYWMwd25lRmJMWW53YXVJMWFUZjRxdlhn?oc=5\" target=\"_blank\">Ga. CEO: Audrey King on 40 Years of Impact at The Georgia Power Foundation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">James Magazine</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-24T13:04:09+00:00"
+    },
     {
       "id": "624ed9889d4123dc",
       "title": "Georgia Power crews prepared for power outages Christmas storms may bring - WFXG",

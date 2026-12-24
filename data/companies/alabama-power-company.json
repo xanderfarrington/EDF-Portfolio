@@ -2,10 +2,24 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-12-24T04:32:07+00:00",
+  "last_updated": "2026-12-24T13:03:53+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 844,
+  "count": 845,
   "mentions": [
+    {
+      "id": "6477243adeae0a70",
+      "title": "‘I never meant for it to get this big‘ — Fenn Church talks Alabama… - 1819 News",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMTlfQ0dqemctVVlkOUx2MEYyWGJKcnZWcGFhVWdpSHE2Y0RqdG5nUTFXNVFBTlg2eU9hMEtrakRxT2ViQVNUOEVMUXhYR3dJdlNTN2o4aXJ5UWd2Vm9FWnBHcDhlVTFnYU5udlhlY0Njclo5WVVRT25qak9oU21wQjh6eEVJOG0wYmR5eGlqMWtQMTItWjd5RTA4d0ZadzF1WGZkMW5JVV9ZWjVNbUlOXzVYZTVjTGFFNm9DOWdlSkowOTFUQURVMEtJZl9GaG5SaXdlb3JJYVk3QjZpc05fMnhkWVRNX1NaZ2p2YXgxUHVRTmxrczVoNUxfTmJJa3Vm?oc=5",
+      "domain": "news.google.com",
+      "source": "1819 News",
+      "language": "English",
+      "published_at": "2026-12-24T11:08:45+00:00",
+      "summary": "‘I never meant for it to get this big‘ — Fenn Church talks Alabama… 1819 News",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxQMTlfQ0dqemctVVlkOUx2MEYyWGJKcnZWcGFhVWdpSHE2Y0RqdG5nUTFXNVFBTlg2eU9hMEtrakRxT2ViQVNUOEVMUXhYR3dJdlNTN2o4aXJ5UWd2Vm9FWnBHcDhlVTFnYU5udlhlY0Njclo5WVVRT25qak9oU21wQjh6eEVJOG0wYmR5eGlqMWtQMTItWjd5RTA4d0ZadzF1WGZkMW5JVV9ZWjVNbUlOXzVYZTVjTGFFNm9DOWdlSkowOTFUQURVMEtJZl9GaG5SaXdlb3JJYVk3QjZpc05fMnhkWVRNX1NaZ2p2YXgxUHVRTmxrczVoNUxfTmJJa3Vm?oc=5\" target=\"_blank\">‘I never meant for it to get this big‘ — Fenn Church talks Alabama…</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">1819 News</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-24T13:03:53+00:00"
+    },
     {
       "id": "1951ebe7e7bb620c",
       "title": "Alabama Power crews prepare for pre-Christmas storms - WBMA",
