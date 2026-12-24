@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T13:04:19+00:00",
+  "last_updated": "2026-12-24T19:44:54+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -47,21 +47,21 @@
       "name": "Chrysalis",
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
-      "count": 45,
-      "new_mentions_this_run": 0,
+      "count": 47,
+      "new_mentions_this_run": 5,
       "latest_mention": {
-        "id": "e771353ed42786a9",
-        "title": "AGL Energy Partners On Australian Renewable Energy Projects - Finimize",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcEw2aVlfVElHQ2hZd1FfRGtnYkV2N2VrVDVDb3ozZS1YQW4ySFFPOW1zWVdsQ0tDbmxmSl9XUXp6d19qUmFFZlpNRVZJZ3IwR1ZhUmZkeDJURDZfZjY3NENSclhNeHl6dXh2c3ZSejhRdDhSUzM3SDZrOXVfUnlNTjJ6cURoVERNRHlfU0VUMXdWZw?oc=5",
+        "id": "1dff601e861449fc",
+        "title": "Australian Retirement Trust and Morrison establish A$5bn renewables platform - Infrastructure Investor",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcXR4czZaRVVQQ0Q0U2p2a285eXZUb0RvTDhYRDlGbkp1VzFLemFZT1JYdW9hTm9NaFdOeGU0QkZSY3p5YmhTaFRybHk0cWo5Nlk2M1VhRFlPLTJRZDQtZ3hBQlJNeVFxUHNUOUE0RVRpNUxCVWxrMk8zN2p6djgzMFlQX2o1VE92ZzBWemxnM0dwR1ZvZkxXVjhrV3pkS0VPYVVlOFRmc0hhaldXRTNDTGFBREtMQQ?oc=5",
         "domain": "news.google.com",
-        "source": "Finimize",
+        "source": "Infrastructure Investor",
         "language": "English",
-        "published_at": "2026-12-23T22:52:02+00:00",
-        "summary": "AGL Energy Partners On Australian Renewable Energy Projects Finimize",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPcEw2aVlfVElHQ2hZd1FfRGtnYkV2N2VrVDVDb3ozZS1YQW4ySFFPOW1zWVdsQ0tDbmxmSl9XUXp6d19qUmFFZlpNRVZJZ3IwR1ZhUmZkeDJURDZfZjY3NENSclhNeHl6dXh2c3ZSejhRdDhSUzM3SDZrOXVfUnlNTjJ6cURoVERNRHlfU0VUMXdWZw?oc=5\" target=\"_blank\">AGL Energy Partners On Australian Renewable Energy Projects</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Finimize</font>",
+        "published_at": "2026-12-23T23:44:08+00:00",
+        "summary": "Australian Retirement Trust and Morrison establish A$5bn renewables platform Infrastructure Investor",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOcXR4czZaRVVQQ0Q0U2p2a285eXZUb0RvTDhYRDlGbkp1VzFLemFZT1JYdW9hTm9NaFdOeGU0QkZSY3p5YmhTaFRybHk0cWo5Nlk2M1VhRFlPLTJRZDQtZ3hBQlJNeVFxUHNUOUE0RVRpNUxCVWxrMk8zN2p6djgzMFlQX2o1VE92ZzBWemxnM0dwR1ZvZkxXVjhrV3pkS0VPYVVlOFRmc0hhaldXRTNDTGFBREtMQQ?oc=5\" target=\"_blank\">Australian Retirement Trust and Morrison establish A$5bn renewables platform</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infrastructure Investor</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-24T04:32:13+00:00"
+        "collected_at": "2026-12-24T19:44:33+00:00"
       }
     },
     {

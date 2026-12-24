@@ -2,10 +2,24 @@
   "company": "Chrysalis",
   "slug": "chrysalis",
   "query": "\"Chrysalis\" energy",
-  "last_updated": "2026-12-24T13:03:58+00:00",
+  "last_updated": "2026-12-24T19:44:33+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 45,
+  "count": 47,
   "mentions": [
+    {
+      "id": "1dff601e861449fc",
+      "title": "Australian Retirement Trust and Morrison establish A$5bn renewables platform - Infrastructure Investor",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcXR4czZaRVVQQ0Q0U2p2a285eXZUb0RvTDhYRDlGbkp1VzFLemFZT1JYdW9hTm9NaFdOeGU0QkZSY3p5YmhTaFRybHk0cWo5Nlk2M1VhRFlPLTJRZDQtZ3hBQlJNeVFxUHNUOUE0RVRpNUxCVWxrMk8zN2p6djgzMFlQX2o1VE92ZzBWemxnM0dwR1ZvZkxXVjhrV3pkS0VPYVVlOFRmc0hhaldXRTNDTGFBREtMQQ?oc=5",
+      "domain": "news.google.com",
+      "source": "Infrastructure Investor",
+      "language": "English",
+      "published_at": "2026-12-23T23:44:08+00:00",
+      "summary": "Australian Retirement Trust and Morrison establish A$5bn renewables platform Infrastructure Investor",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOcXR4czZaRVVQQ0Q0U2p2a285eXZUb0RvTDhYRDlGbkp1VzFLemFZT1JYdW9hTm9NaFdOeGU0QkZSY3p5YmhTaFRybHk0cWo5Nlk2M1VhRFlPLTJRZDQtZ3hBQlJNeVFxUHNUOUE0RVRpNUxCVWxrMk8zN2p6djgzMFlQX2o1VE92ZzBWemxnM0dwR1ZvZkxXVjhrV3pkS0VPYVVlOFRmc0hhaldXRTNDTGFBREtMQQ?oc=5\" target=\"_blank\">Australian Retirement Trust and Morrison establish A$5bn renewables platform</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infrastructure Investor</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-24T19:44:33+00:00"
+    },
     {
       "id": "e771353ed42786a9",
       "title": "AGL Energy Partners On Australian Renewable Energy Projects - Finimize",
@@ -131,6 +145,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-19T07:18:39+00:00"
+    },
+    {
+      "id": "5e2e329e304fa26a",
+      "title": "SHINE Lands $300M+ for Fusion Tech That Fights Cancer and Fuels the Grid - finance.biggo.com",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XWlRQYUp4STFabFYzWjUwMUVaVWFEZ2t2RlhYR09nSTBrVDNLRDg0dkpockJtYV9XdjVVTjZfbENTMmttbWtZaEllRE1jTlk1NW9pallMSXI2VGh1Tm1RaXlaQU4wdzlnQjZtajR5ZVFheFVVYVE?oc=5",
+      "domain": "news.google.com",
+      "source": "finance.biggo.com",
+      "language": "English",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "summary": "SHINE Lands $300M+ for Fusion Tech That Fights Cancer and Fuels the Grid finance.biggo.com",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1XWlRQYUp4STFabFYzWjUwMUVaVWFEZ2t2RlhYR09nSTBrVDNLRDg0dkpockJtYV9XdjVVTjZfbENTMmttbWtZaEllRE1jTlk1NW9pallMSXI2VGh1Tm1RaXlaQU4wdzlnQjZtajR5ZVFheFVVYVE?oc=5\" target=\"_blank\">SHINE Lands $300M+ for Fusion Tech That Fights Cancer and Fuels the Grid</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">finance.biggo.com</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-24T19:44:33+00:00"
     },
     {
       "id": "4ec190af979325c9",
