@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T19:44:54+00:00",
+  "last_updated": "2026-12-24T23:52:16+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1176,
+      "count": 1177,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "0e90fbde73e57042",
-        "title": "Ga. CEO: Audrey King on 40 Years of Impact at The Georgia Power Foundation - James Magazine",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHJRS1V6d0lJWmlIRW94SFAzOTY4NXpZOEk1UUZaLTlHWlQwNTA4ampxWHJyOGtFa3doa3B2QXhEOXJ2eGxzQ0tWamI5Z1RpSXNDdm1US0ZEX3ZSbDhVd2x5dWxWckhHSmZ1aUtMZFRVRFhQRzNxZm9aY1JQQmU0NDZxREFNQklZcFNzMElBSS1XOE96TDZHTG5DYWMwd25lRmJMWW53YXVJMWFUZjRxdlhn?oc=5",
+        "id": "5151e23a5fd14ade",
+        "title": "Georgia Power Foundation celebrates 40 years of investing in Georgia communities - Grice Connect",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT3NXNU9FTDNIZ0w1UjVDYnRlUXRQNkdMRWwwNERLaXJuUU10OVgyTEVURi13eU1Qd1J0QUFJQTFCd1hhWjlFQXRtaDFqVHJoc3NLejlIdEFsMW9ySmJXVFRURDN4TzNKOURkRXFFS1lzbHlsTnZXekxXYnQxUV9PcjY5Y2RnTkZWTTBnRDkyQW5ZTktTQkNDbDNCWGx2d0lfalk2NzBISUpXTDRsYl9nR0lWWW1tdERERVppdEFxd1FFdHRlb2QyedIBzgFBVV95cUxQNXk2ckloT3RON1NOYXRyTjBjbHhYaERPLWhnODZZNE9Cemh3WWp0OEI1MHJBb2YxcFd3SGQ2ZHZSUGIxWUs5YVRvTTJkRXN6VFpiR1E0Z3hVNFZZcTFhTzJBeElGeGh0dm40TXNQMkdaS3NIT1hMQmlQaWZVaHJYVHNnQmc4WXJBTHR6NHpSTHU4YW9KX1J0VXdfeUV6QTZRemlfelVUdXZmTkNaMC1WZDJIejhYQmE1WUFGWWlLSjA5MUFVVWhKY0FzRFhRZw?oc=5",
         "domain": "news.google.com",
-        "source": "James Magazine",
+        "source": "Grice Connect",
         "language": "English",
-        "published_at": "2026-12-24T12:06:25+00:00",
-        "summary": "Ga. CEO: Audrey King on 40 Years of Impact at The Georgia Power Foundation James Magazine",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNWHJRS1V6d0lJWmlIRW94SFAzOTY4NXpZOEk1UUZaLTlHWlQwNTA4ampxWHJyOGtFa3doa3B2QXhEOXJ2eGxzQ0tWamI5Z1RpSXNDdm1US0ZEX3ZSbDhVd2x5dWxWckhHSmZ1aUtMZFRVRFhQRzNxZm9aY1JQQmU0NDZxREFNQklZcFNzMElBSS1XOE96TDZHTG5DYWMwd25lRmJMWW53YXVJMWFUZjRxdlhn?oc=5\" target=\"_blank\">Ga. CEO: Audrey King on 40 Years of Impact at The Georgia Power Foundation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">James Magazine</font>",
+        "published_at": "2026-12-24T19:11:00+00:00",
+        "summary": "Georgia Power Foundation celebrates 40 years of investing in Georgia communities Grice Connect",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT3NXNU9FTDNIZ0w1UjVDYnRlUXRQNkdMRWwwNERLaXJuUU10OVgyTEVURi13eU1Qd1J0QUFJQTFCd1hhWjlFQXRtaDFqVHJoc3NLejlIdEFsMW9ySmJXVFRURDN4TzNKOURkRXFFS1lzbHlsTnZXekxXYnQxUV9PcjY5Y2RnTkZWTTBnRDkyQW5ZTktTQkNDbDNCWGx2d0lfalk2NzBISUpXTDRsYl9nR0lWWW1tdERERVppdEFxd1FFdHRlb2QyedIBzgFBVV95cUxQNXk2ckloT3RON1NOYXRyTjBjbHhYaERPLWhnODZZNE9Cemh3WWp0OEI1MHJBb2YxcFd3SGQ2ZHZSUGIxWUs5YVRvTTJkRXN6VFpiR1E0Z3hVNFZZcTFhTzJBeElGeGh0dm40TXNQMkdaS3NIT1hMQmlQaWZVaHJYVHNnQmc4WXJBTHR6NHpSTHU4YW9KX1J0VXdfeUV6QTZRemlfelVUdXZmTkNaMC1WZDJIejhYQmE1WUFGWWlLSjA5MUFVVWhKY0FzRFhRZw?oc=5\" target=\"_blank\">Georgia Power Foundation celebrates 40 years of investing in Georgia communities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Grice Connect</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-24T13:04:09+00:00"
+        "collected_at": "2026-12-24T23:52:06+00:00"
       }
     },
     {

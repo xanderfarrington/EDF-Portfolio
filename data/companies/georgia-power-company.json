@@ -2,10 +2,24 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-24T19:44:44+00:00",
+  "last_updated": "2026-12-24T23:52:06+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1176,
+  "count": 1177,
   "mentions": [
+    {
+      "id": "5151e23a5fd14ade",
+      "title": "Georgia Power Foundation celebrates 40 years of investing in Georgia communities - Grice Connect",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT3NXNU9FTDNIZ0w1UjVDYnRlUXRQNkdMRWwwNERLaXJuUU10OVgyTEVURi13eU1Qd1J0QUFJQTFCd1hhWjlFQXRtaDFqVHJoc3NLejlIdEFsMW9ySmJXVFRURDN4TzNKOURkRXFFS1lzbHlsTnZXekxXYnQxUV9PcjY5Y2RnTkZWTTBnRDkyQW5ZTktTQkNDbDNCWGx2d0lfalk2NzBISUpXTDRsYl9nR0lWWW1tdERERVppdEFxd1FFdHRlb2QyedIBzgFBVV95cUxQNXk2ckloT3RON1NOYXRyTjBjbHhYaERPLWhnODZZNE9Cemh3WWp0OEI1MHJBb2YxcFd3SGQ2ZHZSUGIxWUs5YVRvTTJkRXN6VFpiR1E0Z3hVNFZZcTFhTzJBeElGeGh0dm40TXNQMkdaS3NIT1hMQmlQaWZVaHJYVHNnQmc4WXJBTHR6NHpSTHU4YW9KX1J0VXdfeUV6QTZRemlfelVUdXZmTkNaMC1WZDJIejhYQmE1WUFGWWlLSjA5MUFVVWhKY0FzRFhRZw?oc=5",
+      "domain": "news.google.com",
+      "source": "Grice Connect",
+      "language": "English",
+      "published_at": "2026-12-24T19:11:00+00:00",
+      "summary": "Georgia Power Foundation celebrates 40 years of investing in Georgia communities Grice Connect",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT3NXNU9FTDNIZ0w1UjVDYnRlUXRQNkdMRWwwNERLaXJuUU10OVgyTEVURi13eU1Qd1J0QUFJQTFCd1hhWjlFQXRtaDFqVHJoc3NLejlIdEFsMW9ySmJXVFRURDN4TzNKOURkRXFFS1lzbHlsTnZXekxXYnQxUV9PcjY5Y2RnTkZWTTBnRDkyQW5ZTktTQkNDbDNCWGx2d0lfalk2NzBISUpXTDRsYl9nR0lWWW1tdERERVppdEFxd1FFdHRlb2QyedIBzgFBVV95cUxQNXk2ckloT3RON1NOYXRyTjBjbHhYaERPLWhnODZZNE9Cemh3WWp0OEI1MHJBb2YxcFd3SGQ2ZHZSUGIxWUs5YVRvTTJkRXN6VFpiR1E0Z3hVNFZZcTFhTzJBeElGeGh0dm40TXNQMkdaS3NIT1hMQmlQaWZVaHJYVHNnQmc4WXJBTHR6NHpSTHU4YW9KX1J0VXdfeUV6QTZRemlfelVUdXZmTkNaMC1WZDJIejhYQmE1WUFGWWlLSjA5MUFVVWhKY0FzRFhRZw?oc=5\" target=\"_blank\">Georgia Power Foundation celebrates 40 years of investing in Georgia communities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Grice Connect</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-24T23:52:06+00:00"
+    },
     {
       "id": "0e90fbde73e57042",
       "title": "Ga. CEO: Audrey King on 40 Years of Impact at The Georgia Power Foundation - James Magazine",
