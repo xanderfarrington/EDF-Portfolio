@@ -2,10 +2,24 @@
   "company": "Chrysalis",
   "slug": "chrysalis",
   "query": "\"Chrysalis\" energy",
-  "last_updated": "2026-12-23T22:28:55+00:00",
+  "last_updated": "2026-12-24T04:32:13+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 44,
+  "count": 45,
   "mentions": [
+    {
+      "id": "e771353ed42786a9",
+      "title": "AGL Energy Partners On Australian Renewable Energy Projects - Finimize",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcEw2aVlfVElHQ2hZd1FfRGtnYkV2N2VrVDVDb3ozZS1YQW4ySFFPOW1zWVdsQ0tDbmxmSl9XUXp6d19qUmFFZlpNRVZJZ3IwR1ZhUmZkeDJURDZfZjY3NENSclhNeHl6dXh2c3ZSejhRdDhSUzM3SDZrOXVfUnlNTjJ6cURoVERNRHlfU0VUMXdWZw?oc=5",
+      "domain": "news.google.com",
+      "source": "Finimize",
+      "language": "English",
+      "published_at": "2026-12-23T22:52:02+00:00",
+      "summary": "AGL Energy Partners On Australian Renewable Energy Projects Finimize",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPcEw2aVlfVElHQ2hZd1FfRGtnYkV2N2VrVDVDb3ozZS1YQW4ySFFPOW1zWVdsQ0tDbmxmSl9XUXp6d19qUmFFZlpNRVZJZ3IwR1ZhUmZkeDJURDZfZjY3NENSclhNeHl6dXh2c3ZSejhRdDhSUzM3SDZrOXVfUnlNTjJ6cURoVERNRHlfU0VUMXdWZw?oc=5\" target=\"_blank\">AGL Energy Partners On Australian Renewable Energy Projects</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Finimize</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-24T04:32:13+00:00"
+    },
     {
       "id": "d3b40ae3ce7077bf",
       "title": "ART and Morrison establish strategic platform with AGL to deliver $5bn investment in Australian renewable energy - HRL Morrison & Co",

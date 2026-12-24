@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T22:29:17+00:00",
+  "last_updated": "2026-12-24T04:32:34+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -47,21 +47,21 @@
       "name": "Chrysalis",
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
-      "count": 44,
+      "count": 45,
       "new_mentions_this_run": 5,
       "latest_mention": {
-        "id": "d3b40ae3ce7077bf",
-        "title": "ART and Morrison establish strategic platform with AGL to deliver $5bn investment in Australian renewable energy - HRL Morrison & Co",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdmJ1Z2c0OEF1YU0tR0pGWTlIZ0JhYldueWlxaVVxUGotYy0zd1NmT09yOEFfOWNoMnpmNzJKRlFUZVRYV0t6SG5rdV8zeXRfMWpvUTAzbHB1WWRtNlpOcnlsZ21QdVNJMnFZYXFXRFd0cFpnNTE3RVMzWEpsLUJpMGFyY2tJZWNUUHlzZ2lzaU82cEFuS3A2SjFER182NGd0TnROVzRaaGxkbUItQUZVcUlCTTRueERFd3FVYjBZeFlUb3NHVXFQQ1JfU3otM1F2NWxRYko4YjJWdVp2Z2IyazYzM2ZpNVJUenc?oc=5",
+        "id": "e771353ed42786a9",
+        "title": "AGL Energy Partners On Australian Renewable Energy Projects - Finimize",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcEw2aVlfVElHQ2hZd1FfRGtnYkV2N2VrVDVDb3ozZS1YQW4ySFFPOW1zWVdsQ0tDbmxmSl9XUXp6d19qUmFFZlpNRVZJZ3IwR1ZhUmZkeDJURDZfZjY3NENSclhNeHl6dXh2c3ZSejhRdDhSUzM3SDZrOXVfUnlNTjJ6cURoVERNRHlfU0VUMXdWZw?oc=5",
         "domain": "news.google.com",
-        "source": "HRL Morrison & Co",
+        "source": "Finimize",
         "language": "English",
-        "published_at": "2026-12-23T21:37:04+00:00",
-        "summary": "ART and Morrison establish strategic platform with AGL to deliver $5bn investment in Australian renewable energy HRL Morrison & Co",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdmJ1Z2c0OEF1YU0tR0pGWTlIZ0JhYldueWlxaVVxUGotYy0zd1NmT09yOEFfOWNoMnpmNzJKRlFUZVRYV0t6SG5rdV8zeXRfMWpvUTAzbHB1WWRtNlpOcnlsZ21QdVNJMnFZYXFXRFd0cFpnNTE3RVMzWEpsLUJpMGFyY2tJZWNUUHlzZ2lzaU82cEFuS3A2SjFER182NGd0TnROVzRaaGxkbUItQUZVcUlCTTRueERFd3FVYjBZeFlUb3NHVXFQQ1JfU3otM1F2NWxRYko4YjJWdVp2Z2IyazYzM2ZpNVJUenc?oc=5\" target=\"_blank\">ART and Morrison establish strategic platform with AGL to deliver $5bn investment in Australian renewable energy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">HRL Morrison & Co</font>",
+        "published_at": "2026-12-23T22:52:02+00:00",
+        "summary": "AGL Energy Partners On Australian Renewable Energy Projects Finimize",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPcEw2aVlfVElHQ2hZd1FfRGtnYkV2N2VrVDVDb3ozZS1YQW4ySFFPOW1zWVdsQ0tDbmxmSl9XUXp6d19qUmFFZlpNRVZJZ3IwR1ZhUmZkeDJURDZfZjY3NENSclhNeHl6dXh2c3ZSejhRdDhSUzM3SDZrOXVfUnlNTjJ6cURoVERNRHlfU0VUMXdWZw?oc=5\" target=\"_blank\">AGL Energy Partners On Australian Renewable Energy Projects</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Finimize</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-23T22:28:55+00:00"
+        "collected_at": "2026-12-24T04:32:13+00:00"
       }
     },
     {
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1173,
+      "count": 1175,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "42cd97dc2da96082",
-        "title": "Georgia Power shares storm safety guidance as crews respond to outages across Georgia - WTOC",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2JZaWptNm9PLUlwNXEydDhBVVJOcXRuek1tUEtCa3hOYkYzVHZIV2NPT0c1dHk4amhLOHhhV240Sl9Tc0tTRGQ5dnc5d1A1YWhkVE1wTkVtQ042alowMXJEcXl2d3ZMRmVheTJZZ2FpYnBJbUtKSU1UVEdYT3diRWxRblFXWGdqckpwQzlNN0EwaHJYN05BWlZpc1JmQjZhekZFZGR5Q0tabDR0Uzh0QW9n?oc=5",
+        "id": "624ed9889d4123dc",
+        "title": "Georgia Power crews prepared for power outages Christmas storms may bring - WFXG",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNGJHdjFINTI5TkRUMDVMQnRzSEtzQlh5Q0lQeHBIY09oYnZiR3JZOU1sSXBEcS1LczFYNGwyVDhZdzVyOW5tXy0wMHdhdEU1RXR6eVVYMy1Ub0NCOVVxNU1qOW5pU3o5ajJqZGZLRTQ3R2prc3VvQlVvWVZDVnlJUy1rM1YwVHR1TU5HVUIxd1ZjWllaeXVJcDFzYjlMaVdNTjFJRWdXanNuMGlld09TdXZQX2E4VjUxemx0WnhnV0ZxNk14enctWnFPdGZEdmtsdzRzQkJabVVqQXRSaEl1aW5QRnQydkhFU1E?oc=5",
         "domain": "news.google.com",
-        "source": "WTOC",
+        "source": "WFXG",
         "language": "English",
-        "published_at": "2026-12-23T18:26:00+00:00",
-        "summary": "Georgia Power shares storm safety guidance as crews respond to outages across Georgia WTOC",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2JZaWptNm9PLUlwNXEydDhBVVJOcXRuek1tUEtCa3hOYkYzVHZIV2NPT0c1dHk4amhLOHhhV240Sl9Tc0tTRGQ5dnc5d1A1YWhkVE1wTkVtQ042alowMXJEcXl2d3ZMRmVheTJZZ2FpYnBJbUtKSU1UVEdYT3diRWxRblFXWGdqckpwQzlNN0EwaHJYN05BWlZpc1JmQjZhekZFZGR5Q0tabDR0Uzh0QW9n?oc=5\" target=\"_blank\">Georgia Power shares storm safety guidance as crews respond to outages across Georgia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WTOC</font>",
+        "published_at": "2026-12-24T02:14:56+00:00",
+        "summary": "Georgia Power crews prepared for power outages Christmas storms may bring WFXG",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNGJHdjFINTI5TkRUMDVMQnRzSEtzQlh5Q0lQeHBIY09oYnZiR3JZOU1sSXBEcS1LczFYNGwyVDhZdzVyOW5tXy0wMHdhdEU1RXR6eVVYMy1Ub0NCOVVxNU1qOW5pU3o5ajJqZGZLRTQ3R2prc3VvQlVvWVZDVnlJUy1rM1YwVHR1TU5HVUIxd1ZjWllaeXVJcDFzYjlMaVdNTjFJRWdXanNuMGlld09TdXZQX2E4VjUxemx0WnhnV0ZxNk14enctWnFPdGZEdmtsdzRzQkJabVVqQXRSaEl1aW5QRnQydkhFU1E?oc=5\" target=\"_blank\">Georgia Power crews prepared for power outages Christmas storms may bring</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WFXG</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-23T22:29:06+00:00"
+        "collected_at": "2026-12-24T04:32:24+00:00"
       }
     },
     {
