@@ -2,9 +2,9 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-25T04:11:53+00:00",
+  "last_updated": "2026-12-25T12:55:57+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1177,
+  "count": 1178,
   "mentions": [
     {
       "id": "5151e23a5fd14ade",
@@ -215,6 +215,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-22T18:38:08+00:00"
+    },
+    {
+      "id": "acacacb0042b8c67",
+      "title": "Georgia Power EV Charger Rebates for Atlanta Shopping - GlobeNewswire",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOd3NZWmh0Mk0tRHFxVzZBRlJCY2daanhZQURvc0ZoX3gtaXdta3BTeWIzUHQyQW1pWmdKQ19ubDVaNzRzOEJ4VXVRQ2ZPNzFJam9JRHV6NWJTYld2VGlvbmh6VjFaRDhnQnZPLXlLQkZFcE90Zl9xemhmeGtHRGxQaFdMRURfT1g4Z21XRGhudDNrcWxFV2Q5cXdvRGVpVHp6ZDhSc1BJRVk4S1d1ZV9waVlqbTZwT3dQNnQ4N01sbHA2aEdjTnVxTl9nYjhCaDlJSTQwZmdFVm96ZDRVbXVvajR1SkdzX3RYZUFvN0ZMLWo3TTh5VjIxWHlWcnRSZ3F1d2FKMFNSWXFhdmNnTFFYdXhucXg?oc=5",
+      "domain": "news.google.com",
+      "source": "GlobeNewswire",
+      "language": "English",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "summary": "Georgia Power EV Charger Rebates for Atlanta Shopping GlobeNewswire",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMilAJBVV95cUxOd3NZWmh0Mk0tRHFxVzZBRlJCY2daanhZQURvc0ZoX3gtaXdta3BTeWIzUHQyQW1pWmdKQ19ubDVaNzRzOEJ4VXVRQ2ZPNzFJam9JRHV6NWJTYld2VGlvbmh6VjFaRDhnQnZPLXlLQkZFcE90Zl9xemhmeGtHRGxQaFdMRURfT1g4Z21XRGhudDNrcWxFV2Q5cXdvRGVpVHp6ZDhSc1BJRVk4S1d1ZV9waVlqbTZwT3dQNnQ4N01sbHA2aEdjTnVxTl9nYjhCaDlJSTQwZmdFVm96ZDRVbXVvajR1SkdzX3RYZUFvN0ZMLWo3TTh5VjIxWHlWcnRSZ3F1d2FKMFNSWXFhdmNnTFFYdXhucXg?oc=5\" target=\"_blank\">Georgia Power EV Charger Rebates for Atlanta Shopping</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GlobeNewswire</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-25T12:55:57+00:00"
     },
     {
       "id": "70a66902b7001dbd",

@@ -2,10 +2,24 @@
   "company": "Chrysalis",
   "slug": "chrysalis",
   "query": "\"Chrysalis\" energy",
-  "last_updated": "2026-12-25T04:11:42+00:00",
+  "last_updated": "2026-12-25T12:55:46+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 47,
+  "count": 48,
   "mentions": [
+    {
+      "id": "98b6ab9f184e9938",
+      "title": "AGL teams up with ART and Morrison to fund over 2 GW - energynews.pro",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR3Q4bmlUSkNRVTVMbTFTUW41TnlKVy1KYVB5anoxWWYwSXY0dVdWSUFCSmhqRElJVTZUU0ZTN3JQRmZtTlE1RTN3aXdVdzBiaVFwWWxuMUdYZVJyQVI4TjNxTldTd3RxU3J4NzUxTC1kbk1WR3VVUlpXd2FJNTRibQ?oc=5",
+      "domain": "news.google.com",
+      "source": "energynews.pro",
+      "language": "English",
+      "published_at": "2026-12-25T11:35:29+00:00",
+      "summary": "AGL teams up with ART and Morrison to fund over 2 GW energynews.pro",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPR3Q4bmlUSkNRVTVMbTFTUW41TnlKVy1KYVB5anoxWWYwSXY0dVdWSUFCSmhqRElJVTZUU0ZTN3JQRmZtTlE1RTN3aXdVdzBiaVFwWWxuMUdYZVJyQVI4TjNxTldTd3RxU3J4NzUxTC1kbk1WR3VVUlpXd2FJNTRibQ?oc=5\" target=\"_blank\">AGL teams up with ART and Morrison to fund over 2 GW</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">energynews.pro</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-25T12:55:46+00:00"
+    },
     {
       "id": "1dff601e861449fc",
       "title": "Australian Retirement Trust and Morrison establish A$5bn renewables platform - Infrastructure Investor",
