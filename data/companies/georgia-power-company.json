@@ -2,10 +2,24 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-26T12:15:41+00:00",
+  "last_updated": "2026-12-26T18:35:25+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1178,
+  "count": 1179,
   "mentions": [
+    {
+      "id": "a2980e967c59e0aa",
+      "title": "Georgia Power Is Warning Older Customers About Scammers Using AI, Fake Websites and Visits to the Door, Who Threaten to Shut Off Power Unless They Pay by Gift Card or Cash App - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ2xaUjFqRVUyTmNZVld4WG9vZVQ2VGRhVlNCNzlzRVY2VjFWU1gyS3pXRzZnSW9ZX1J3VEsxMkRZSVZiSmVZaU1IbUZwam9wRFV6R1Joel9kc2FCcFZjY19zN0Fzejk5WVFUVTJ1ZHF1UUxEMDdVanpuOTFrWW5xdnpQTGpOdEww?oc=5",
+      "domain": "news.google.com",
+      "source": "AOL.com",
+      "language": "English",
+      "published_at": "2026-12-26T14:15:00+00:00",
+      "summary": "Georgia Power Is Warning Older Customers About Scammers Using AI, Fake Websites and Visits to the Door, Who Threaten to Shut Off Power Unless They Pay by Gift Card or Cash App AOL.com",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ2xaUjFqRVUyTmNZVld4WG9vZVQ2VGRhVlNCNzlzRVY2VjFWU1gyS3pXRzZnSW9ZX1J3VEsxMkRZSVZiSmVZaU1IbUZwam9wRFV6R1Joel9kc2FCcFZjY19zN0Fzejk5WVFUVTJ1ZHF1UUxEMDdVanpuOTFrWW5xdnpQTGpOdEww?oc=5\" target=\"_blank\">Georgia Power Is Warning Older Customers About Scammers Using AI, Fake Websites and Visits to the Door, Who Threaten to Shut Off Power Unless They Pay by Gift Card or Cash App</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AOL.com</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-26T18:35:25+00:00"
+    },
     {
       "id": "5151e23a5fd14ade",
       "title": "Georgia Power Foundation celebrates 40 years of investing in Georgia communities - Grice Connect",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T12:15:52+00:00",
+  "last_updated": "2026-12-26T18:35:36+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -27,7 +27,7 @@
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
       "count": 845,
-      "new_mentions_this_run": 16,
+      "new_mentions_this_run": 22,
       "latest_mention": {
         "id": "6477243adeae0a70",
         "title": "‘I never meant for it to get this big‘ — Fenn Church talks Alabama… - 1819 News",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1178,
+      "count": 1179,
       "new_mentions_this_run": 25,
       "latest_mention": {
-        "id": "5151e23a5fd14ade",
-        "title": "Georgia Power Foundation celebrates 40 years of investing in Georgia communities - Grice Connect",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT3NXNU9FTDNIZ0w1UjVDYnRlUXRQNkdMRWwwNERLaXJuUU10OVgyTEVURi13eU1Qd1J0QUFJQTFCd1hhWjlFQXRtaDFqVHJoc3NLejlIdEFsMW9ySmJXVFRURDN4TzNKOURkRXFFS1lzbHlsTnZXekxXYnQxUV9PcjY5Y2RnTkZWTTBnRDkyQW5ZTktTQkNDbDNCWGx2d0lfalk2NzBISUpXTDRsYl9nR0lWWW1tdERERVppdEFxd1FFdHRlb2QyedIBzgFBVV95cUxQNXk2ckloT3RON1NOYXRyTjBjbHhYaERPLWhnODZZNE9Cemh3WWp0OEI1MHJBb2YxcFd3SGQ2ZHZSUGIxWUs5YVRvTTJkRXN6VFpiR1E0Z3hVNFZZcTFhTzJBeElGeGh0dm40TXNQMkdaS3NIT1hMQmlQaWZVaHJYVHNnQmc4WXJBTHR6NHpSTHU4YW9KX1J0VXdfeUV6QTZRemlfelVUdXZmTkNaMC1WZDJIejhYQmE1WUFGWWlLSjA5MUFVVWhKY0FzRFhRZw?oc=5",
+        "id": "a2980e967c59e0aa",
+        "title": "Georgia Power Is Warning Older Customers About Scammers Using AI, Fake Websites and Visits to the Door, Who Threaten to Shut Off Power Unless They Pay by Gift Card or Cash App - AOL.com",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ2xaUjFqRVUyTmNZVld4WG9vZVQ2VGRhVlNCNzlzRVY2VjFWU1gyS3pXRzZnSW9ZX1J3VEsxMkRZSVZiSmVZaU1IbUZwam9wRFV6R1Joel9kc2FCcFZjY19zN0Fzejk5WVFUVTJ1ZHF1UUxEMDdVanpuOTFrWW5xdnpQTGpOdEww?oc=5",
         "domain": "news.google.com",
-        "source": "Grice Connect",
+        "source": "AOL.com",
         "language": "English",
-        "published_at": "2026-12-24T19:11:00+00:00",
-        "summary": "Georgia Power Foundation celebrates 40 years of investing in Georgia communities Grice Connect",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT3NXNU9FTDNIZ0w1UjVDYnRlUXRQNkdMRWwwNERLaXJuUU10OVgyTEVURi13eU1Qd1J0QUFJQTFCd1hhWjlFQXRtaDFqVHJoc3NLejlIdEFsMW9ySmJXVFRURDN4TzNKOURkRXFFS1lzbHlsTnZXekxXYnQxUV9PcjY5Y2RnTkZWTTBnRDkyQW5ZTktTQkNDbDNCWGx2d0lfalk2NzBISUpXTDRsYl9nR0lWWW1tdERERVppdEFxd1FFdHRlb2QyedIBzgFBVV95cUxQNXk2ckloT3RON1NOYXRyTjBjbHhYaERPLWhnODZZNE9Cemh3WWp0OEI1MHJBb2YxcFd3SGQ2ZHZSUGIxWUs5YVRvTTJkRXN6VFpiR1E0Z3hVNFZZcTFhTzJBeElGeGh0dm40TXNQMkdaS3NIT1hMQmlQaWZVaHJYVHNnQmc4WXJBTHR6NHpSTHU4YW9KX1J0VXdfeUV6QTZRemlfelVUdXZmTkNaMC1WZDJIejhYQmE1WUFGWWlLSjA5MUFVVWhKY0FzRFhRZw?oc=5\" target=\"_blank\">Georgia Power Foundation celebrates 40 years of investing in Georgia communities</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Grice Connect</font>",
+        "published_at": "2026-12-26T14:15:00+00:00",
+        "summary": "Georgia Power Is Warning Older Customers About Scammers Using AI, Fake Websites and Visits to the Door, Who Threaten to Shut Off Power Unless They Pay by Gift Card or Cash App AOL.com",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ2xaUjFqRVUyTmNZVld4WG9vZVQ2VGRhVlNCNzlzRVY2VjFWU1gyS3pXRzZnSW9ZX1J3VEsxMkRZSVZiSmVZaU1IbUZwam9wRFV6R1Joel9kc2FCcFZjY19zN0Fzejk5WVFUVTJ1ZHF1UUxEMDdVanpuOTFrWW5xdnpQTGpOdEww?oc=5\" target=\"_blank\">Georgia Power Is Warning Older Customers About Scammers Using AI, Fake Websites and Visits to the Door, Who Threaten to Shut Off Power Unless They Pay by Gift Card or Cash App</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AOL.com</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-24T23:52:06+00:00"
+        "collected_at": "2026-12-26T18:35:25+00:00"
       }
     },
     {
