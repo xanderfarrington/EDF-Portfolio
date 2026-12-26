@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T23:39:35+00:00",
+  "last_updated": "2026-12-26T04:10:02+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -27,7 +27,7 @@
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
       "count": 845,
-      "new_mentions_this_run": 23,
+      "new_mentions_this_run": 17,
       "latest_mention": {
         "id": "6477243adeae0a70",
         "title": "‘I never meant for it to get this big‘ — Fenn Church talks Alabama… - 1819 News",
