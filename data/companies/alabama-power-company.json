@@ -2,10 +2,24 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-12-29T04:05:43+00:00",
+  "last_updated": "2026-12-29T14:23:21+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 845,
+  "count": 846,
   "mentions": [
+    {
+      "id": "660facdc478471c8",
+      "title": "Fenn Church claims Alabama Power ‘short-circuited’ eminent domain in State Supreme Court filings - 1819 News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR0F1cVJtME14OHRPS1ZjOXZtR25xR3NsWUdua1lBaTVrdU5ORzNrM2tRamdmMnhfVnVwRWhNdUVVdzFDYkFwejE3WkIwSHRuM3RvYTBqLUpUSEVKa1JYWWN3Q25zNjRkQUhvOVU0MnFVbU43NHVINjZJdFhzLXhJQkwxQWJXd19jVlVPN2lpU3V2SGZEQ19nS2FUVEJ1WnEyM2lZbDh4dVNybm4wd1JWaHNObWpLS01YWnBKcEw0eUVFX1U?oc=5",
+      "domain": "news.google.com",
+      "source": "1819 News",
+      "language": "English",
+      "published_at": "2026-12-29T11:07:09+00:00",
+      "summary": "Fenn Church claims Alabama Power ‘short-circuited’ eminent domain in State Supreme Court filings 1819 News",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR0F1cVJtME14OHRPS1ZjOXZtR25xR3NsWUdua1lBaTVrdU5ORzNrM2tRamdmMnhfVnVwRWhNdUVVdzFDYkFwejE3WkIwSHRuM3RvYTBqLUpUSEVKa1JYWWN3Q25zNjRkQUhvOVU0MnFVbU43NHVINjZJdFhzLXhJQkwxQWJXd19jVlVPN2lpU3V2SGZEQ19nS2FUVEJ1WnEyM2lZbDh4dVNybm4wd1JWaHNObWpLS01YWnBKcEw0eUVFX1U?oc=5\" target=\"_blank\">Fenn Church claims Alabama Power ‘short-circuited’ eminent domain in State Supreme Court filings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">1819 News</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-29T14:23:21+00:00"
+    },
     {
       "id": "6477243adeae0a70",
       "title": "‘I never meant for it to get this big‘ — Fenn Church talks Alabama… - 1819 News",

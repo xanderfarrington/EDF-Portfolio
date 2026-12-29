@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-29T04:06:10+00:00",
+  "last_updated": "2026-12-29T14:23:49+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 155,
-      "new_mentions_this_run": 5,
+      "new_mentions_this_run": 4,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 845,
-      "new_mentions_this_run": 13,
+      "count": 846,
+      "new_mentions_this_run": 20,
       "latest_mention": {
-        "id": "6477243adeae0a70",
-        "title": "‘I never meant for it to get this big‘ — Fenn Church talks Alabama… - 1819 News",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMTlfQ0dqemctVVlkOUx2MEYyWGJKcnZWcGFhVWdpSHE2Y0RqdG5nUTFXNVFBTlg2eU9hMEtrakRxT2ViQVNUOEVMUXhYR3dJdlNTN2o4aXJ5UWd2Vm9FWnBHcDhlVTFnYU5udlhlY0Njclo5WVVRT25qak9oU21wQjh6eEVJOG0wYmR5eGlqMWtQMTItWjd5RTA4d0ZadzF1WGZkMW5JVV9ZWjVNbUlOXzVYZTVjTGFFNm9DOWdlSkowOTFUQURVMEtJZl9GaG5SaXdlb3JJYVk3QjZpc05fMnhkWVRNX1NaZ2p2YXgxUHVRTmxrczVoNUxfTmJJa3Vm?oc=5",
+        "id": "660facdc478471c8",
+        "title": "Fenn Church claims Alabama Power ‘short-circuited’ eminent domain in State Supreme Court filings - 1819 News",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR0F1cVJtME14OHRPS1ZjOXZtR25xR3NsWUdua1lBaTVrdU5ORzNrM2tRamdmMnhfVnVwRWhNdUVVdzFDYkFwejE3WkIwSHRuM3RvYTBqLUpUSEVKa1JYWWN3Q25zNjRkQUhvOVU0MnFVbU43NHVINjZJdFhzLXhJQkwxQWJXd19jVlVPN2lpU3V2SGZEQ19nS2FUVEJ1WnEyM2lZbDh4dVNybm4wd1JWaHNObWpLS01YWnBKcEw0eUVFX1U?oc=5",
         "domain": "news.google.com",
         "source": "1819 News",
         "language": "English",
-        "published_at": "2026-12-24T11:08:45+00:00",
-        "summary": "‘I never meant for it to get this big‘ — Fenn Church talks Alabama… 1819 News",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxQMTlfQ0dqemctVVlkOUx2MEYyWGJKcnZWcGFhVWdpSHE2Y0RqdG5nUTFXNVFBTlg2eU9hMEtrakRxT2ViQVNUOEVMUXhYR3dJdlNTN2o4aXJ5UWd2Vm9FWnBHcDhlVTFnYU5udlhlY0Njclo5WVVRT25qak9oU21wQjh6eEVJOG0wYmR5eGlqMWtQMTItWjd5RTA4d0ZadzF1WGZkMW5JVV9ZWjVNbUlOXzVYZTVjTGFFNm9DOWdlSkowOTFUQURVMEtJZl9GaG5SaXdlb3JJYVk3QjZpc05fMnhkWVRNX1NaZ2p2YXgxUHVRTmxrczVoNUxfTmJJa3Vm?oc=5\" target=\"_blank\">‘I never meant for it to get this big‘ — Fenn Church talks Alabama…</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">1819 News</font>",
+        "published_at": "2026-12-29T11:07:09+00:00",
+        "summary": "Fenn Church claims Alabama Power ‘short-circuited’ eminent domain in State Supreme Court filings 1819 News",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR0F1cVJtME14OHRPS1ZjOXZtR25xR3NsWUdua1lBaTVrdU5ORzNrM2tRamdmMnhfVnVwRWhNdUVVdzFDYkFwejE3WkIwSHRuM3RvYTBqLUpUSEVKa1JYWWN3Q25zNjRkQUhvOVU0MnFVbU43NHVINjZJdFhzLXhJQkwxQWJXd19jVlVPN2lpU3V2SGZEQ19nS2FUVEJ1WnEyM2lZbDh4dVNybm4wd1JWaHNObWpLS01YWnBKcEw0eUVFX1U?oc=5\" target=\"_blank\">Fenn Church claims Alabama Power ‘short-circuited’ eminent domain in State Supreme Court filings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">1819 News</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-24T13:03:53+00:00"
+        "collected_at": "2026-12-29T14:23:21+00:00"
       }
     },
     {
@@ -48,7 +48,7 @@
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
       "count": 49,
-      "new_mentions_this_run": 6,
+      "new_mentions_this_run": 5,
       "latest_mention": {
         "id": "98b6ab9f184e9938",
         "title": "AGL teams up with ART and Morrison to fund over 2 GW - energynews.pro",
@@ -89,8 +89,8 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1179,
-      "new_mentions_this_run": 0,
+      "count": 1180,
+      "new_mentions_this_run": 22,
       "latest_mention": {
         "id": "a2980e967c59e0aa",
         "title": "Georgia Power Is Warning Older Customers About Scammers Using AI, Fake Websites and Visits to the Door, Who Threaten to Shut Off Power Unless They Pay by Gift Card or Cash App - AOL.com",
