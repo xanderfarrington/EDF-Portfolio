@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-28T20:31:41+00:00",
+  "last_updated": "2026-12-29T04:06:10+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 155,
-      "new_mentions_this_run": 0,
+      "new_mentions_this_run": 5,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -47,8 +47,8 @@
       "name": "Chrysalis",
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
-      "count": 48,
-      "new_mentions_this_run": 0,
+      "count": 49,
+      "new_mentions_this_run": 6,
       "latest_mention": {
         "id": "98b6ab9f184e9938",
         "title": "AGL teams up with ART and Morrison to fund over 2 GW - energynews.pro",
@@ -90,7 +90,7 @@
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
       "count": 1179,
-      "new_mentions_this_run": 25,
+      "new_mentions_this_run": 0,
       "latest_mention": {
         "id": "a2980e967c59e0aa",
         "title": "Georgia Power Is Warning Older Customers About Scammers Using AI, Fake Websites and Visits to the Door, Who Threaten to Shut Off Power Unless They Pay by Gift Card or Cash App - AOL.com",
