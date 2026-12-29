@@ -2,9 +2,9 @@
   "company": "Chrysalis",
   "slug": "chrysalis",
   "query": "\"Chrysalis\" energy",
-  "last_updated": "2026-12-29T14:23:27+00:00",
+  "last_updated": "2026-12-29T21:59:12+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 49,
+  "count": 50,
   "mentions": [
     {
       "id": "98b6ab9f184e9938",
@@ -131,6 +131,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-16T19:44:46+00:00"
+    },
+    {
+      "id": "317a21658f71f82a",
+      "title": "SHINE raises $300M Series F to scale its commercial-first fusion bet - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdmZXWk55SGlJVzdFTUQtQkQ4TnJHM0lySXMxd3FIN0pLb2NnOGItMnYzQWhfenNUZXF5QXdzMTcweFR2d3dOdXlDNndZVjlRNmpGd0tQTTR0ZUFudFVaTE5GVDYwZGpLZTlOTm5xMzQtNDNNdVh6VVIyUDlWSzgxcHRQNXI1ckI3V1B4SHFBUXg1bmtCUHEwNExOZ1VqNVhjcFA0?oc=5",
+      "domain": "news.google.com",
+      "source": "Dealroom",
+      "language": "English",
+      "published_at": "2026-12-15T19:00:50+00:00",
+      "summary": "SHINE raises $300M Series F to scale its commercial-first fusion bet Dealroom",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOdmZXWk55SGlJVzdFTUQtQkQ4TnJHM0lySXMxd3FIN0pLb2NnOGItMnYzQWhfenNUZXF5QXdzMTcweFR2d3dOdXlDNndZVjlRNmpGd0tQTTR0ZUFudFVaTE5GVDYwZGpLZTlOTm5xMzQtNDNNdVh6VVIyUDlWSzgxcHRQNXI1ckI3V1B4SHFBUXg1bmtCUHEwNExOZ1VqNVhjcFA0?oc=5\" target=\"_blank\">SHINE raises $300M Series F to scale its commercial-first fusion bet</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dealroom</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-29T21:59:12+00:00"
     },
     {
       "id": "4f5065b3247f2f65",

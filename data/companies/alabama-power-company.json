@@ -2,10 +2,24 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2026-12-29T14:23:21+00:00",
+  "last_updated": "2026-12-29T21:59:07+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 846,
+  "count": 847,
   "mentions": [
+    {
+      "id": "20b4dfe7c8933b58",
+      "title": "Alabama Power gets $103M tax credit for Meta solar project - Lagniappe Daily",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZzYtRFd1Ni12U2xUQml3VUhkQVhQN1NOVlA4VnlqUGxBMl8tVjgxZUwyeGRTU1lQSkQ5MEoxLV9vRTV2SGw1RTFyeGliZmp2aktoZWpQb2VFT1JFVWlfNENLMGtaVUtUOHpEU2ZqbjAzVHJnaGtYTDRmMTNpN3JzQjRWdVpiSDFZVmNZRUZibFliazNBa0IzbU01VWh4OGlqaklYWTN1ZTdGQUlwVy1QQl9scmtVeDFscnc5eVg2SksyZVM4cFNzU3ZXVGZLcTUzcUw0RjAyUQ?oc=5",
+      "domain": "news.google.com",
+      "source": "Lagniappe Daily",
+      "language": "English",
+      "published_at": "2026-12-29T19:43:00+00:00",
+      "summary": "Alabama Power gets $103M tax credit for Meta solar project Lagniappe Daily",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZzYtRFd1Ni12U2xUQml3VUhkQVhQN1NOVlA4VnlqUGxBMl8tVjgxZUwyeGRTU1lQSkQ5MEoxLV9vRTV2SGw1RTFyeGliZmp2aktoZWpQb2VFT1JFVWlfNENLMGtaVUtUOHpEU2ZqbjAzVHJnaGtYTDRmMTNpN3JzQjRWdVpiSDFZVmNZRUZibFliazNBa0IzbU01VWh4OGlqaklYWTN1ZTdGQUlwVy1QQl9scmtVeDFscnc5eVg2SksyZVM4cFNzU3ZXVGZLcTUzcUw0RjAyUQ?oc=5\" target=\"_blank\">Alabama Power gets $103M tax credit for Meta solar project</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lagniappe Daily</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-29T21:59:07+00:00"
+    },
     {
       "id": "660facdc478471c8",
       "title": "Fenn Church claims Alabama Power ‘short-circuited’ eminent domain in State Supreme Court filings - 1819 News",
