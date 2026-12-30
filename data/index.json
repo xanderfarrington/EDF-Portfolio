@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T21:59:33+00:00",
+  "last_updated": "2026-12-30T02:31:13+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -69,7 +69,7 @@
       "slug": "crane-restart",
       "file": "data/companies/crane-restart.json",
       "count": 121,
-      "new_mentions_this_run": 3,
+      "new_mentions_this_run": 0,
       "latest_mention": {
         "id": "ec82a277a38a19e4",
         "title": "Sky View 21 | Testing starts at Crane Clean Energy Center - WHP Harrisburg",
