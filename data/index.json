@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-30T02:31:13+00:00",
+  "last_updated": "2026-12-30T11:29:35+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 155,
-      "new_mentions_this_run": 4,
+      "new_mentions_this_run": 0,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 847,
+      "count": 849,
       "new_mentions_this_run": 20,
       "latest_mention": {
-        "id": "20b4dfe7c8933b58",
-        "title": "Alabama Power gets $103M tax credit for Meta solar project - Lagniappe Daily",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZzYtRFd1Ni12U2xUQml3VUhkQVhQN1NOVlA4VnlqUGxBMl8tVjgxZUwyeGRTU1lQSkQ5MEoxLV9vRTV2SGw1RTFyeGliZmp2aktoZWpQb2VFT1JFVWlfNENLMGtaVUtUOHpEU2ZqbjAzVHJnaGtYTDRmMTNpN3JzQjRWdVpiSDFZVmNZRUZibFliazNBa0IzbU01VWh4OGlqaklYWTN1ZTdGQUlwVy1QQl9scmtVeDFscnc5eVg2SksyZVM4cFNzU3ZXVGZLcTUzcUw0RjAyUQ?oc=5",
+        "id": "ac4dbd4c1faad448",
+        "title": "Alabama Power — Energy company - Energynews.pro",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQR1Q1bjZVZktHYjdUZVR1MDZtYmd4QmZvTExZNEhteW5KQTUyUVdCcjJzV0tLYXVxa2ZKYjg0N1VhM0NrMkJxa19lSExqOW0yekI5bUZrSQ?oc=5",
         "domain": "news.google.com",
-        "source": "Lagniappe Daily",
+        "source": "Energynews.pro",
         "language": "English",
-        "published_at": "2026-12-29T19:43:00+00:00",
-        "summary": "Alabama Power gets $103M tax credit for Meta solar project Lagniappe Daily",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZzYtRFd1Ni12U2xUQml3VUhkQVhQN1NOVlA4VnlqUGxBMl8tVjgxZUwyeGRTU1lQSkQ5MEoxLV9vRTV2SGw1RTFyeGliZmp2aktoZWpQb2VFT1JFVWlfNENLMGtaVUtUOHpEU2ZqbjAzVHJnaGtYTDRmMTNpN3JzQjRWdVpiSDFZVmNZRUZibFliazNBa0IzbU01VWh4OGlqaklYWTN1ZTdGQUlwVy1QQl9scmtVeDFscnc5eVg2SksyZVM4cFNzU3ZXVGZLcTUzcUw0RjAyUQ?oc=5\" target=\"_blank\">Alabama Power gets $103M tax credit for Meta solar project</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lagniappe Daily</font>",
+        "published_at": "2026-12-30T02:09:10+00:00",
+        "summary": "Alabama Power — Energy company Energynews.pro",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQR1Q1bjZVZktHYjdUZVR1MDZtYmd4QmZvTExZNEhteW5KQTUyUVdCcjJzV0tLYXVxa2ZKYjg0N1VhM0NrMkJxa19lSExqOW0yekI5bUZrSQ?oc=5\" target=\"_blank\">Alabama Power — Energy company</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Energynews.pro</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-29T21:59:07+00:00"
+        "collected_at": "2026-12-30T11:29:08+00:00"
       }
     },
     {
@@ -48,7 +48,7 @@
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
       "count": 50,
-      "new_mentions_this_run": 6,
+      "new_mentions_this_run": 5,
       "latest_mention": {
         "id": "98b6ab9f184e9938",
         "title": "AGL teams up with ART and Morrison to fund over 2 GW - energynews.pro",
@@ -69,7 +69,7 @@
       "slug": "crane-restart",
       "file": "data/companies/crane-restart.json",
       "count": 121,
-      "new_mentions_this_run": 0,
+      "new_mentions_this_run": 3,
       "latest_mention": {
         "id": "ec82a277a38a19e4",
         "title": "Sky View 21 | Testing starts at Crane Clean Energy Center - WHP Harrisburg",
