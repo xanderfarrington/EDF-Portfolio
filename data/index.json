@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-31T08:52:53+00:00",
+  "last_updated": "2026-12-31T17:39:55+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 155,
-      "new_mentions_this_run": 3,
+      "new_mentions_this_run": 2,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -27,7 +27,7 @@
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
       "count": 854,
-      "new_mentions_this_run": 18,
+      "new_mentions_this_run": 23,
       "latest_mention": {
         "id": "eff4fc4392d975d4",
         "title": "Fenn Church Files Alabama Supreme Court Brief as Alabama Power Seeks 14 Acres of His Land - Energy News Beat",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1183,
-      "new_mentions_this_run": 22,
+      "count": 1185,
+      "new_mentions_this_run": 23,
       "latest_mention": {
-        "id": "21c013d8a8f717d0",
-        "title": "Georgia Power Outages — 1,114 Without Power - Electric Choice",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OZ0M0cGFNNTJULVpRVXExQTJDeWJsWWFxSDRhY3lXdmtLRzZ0WnhEQjNMMjZaU0JmTUFMMFlpMEJGS09vbFFYV2VQc1I5UGxmSFlVWEVRcV9KYlE?oc=5",
+        "id": "0f90f56b86d378a7",
+        "title": "Broxton PD: Beware of scammers posing as Georgia Power representatives - Douglas Now",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGt5WlUzbWtkbXFnX0NTU3V2cU8wZ1huZ2VBNG1OTmFveG16VVUwNU4wa3BpME51eWdqZ1NydFY0ck5rOGxYTUlWQmpsSzdGd3hZLWhlYzVRQjNpYk1IaDFJbGhkM09ldjdpdW9uWDc4ZlY3T3BwMjFyRmVmTnd3QmlPSHNNdExPR2h2cVNzQ0JZNVYtMmU3LQ?oc=5",
         "domain": "news.google.com",
-        "source": "Electric Choice",
+        "source": "Douglas Now",
         "language": "English",
-        "published_at": "2026-12-30T20:00:21+00:00",
-        "summary": "Georgia Power Outages — 1,114 Without Power Electric Choice",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OZ0M0cGFNNTJULVpRVXExQTJDeWJsWWFxSDRhY3lXdmtLRzZ0WnhEQjNMMjZaU0JmTUFMMFlpMEJGS09vbFFYV2VQc1I5UGxmSFlVWEVRcV9KYlE?oc=5\" target=\"_blank\">Georgia Power Outages — 1,114 Without Power</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Electric Choice</font>",
+        "published_at": "2026-12-31T12:19:38+00:00",
+        "summary": "Broxton PD: Beware of scammers posing as Georgia Power representatives Douglas Now",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGt5WlUzbWtkbXFnX0NTU3V2cU8wZ1huZ2VBNG1OTmFveG16VVUwNU4wa3BpME51eWdqZ1NydFY0ck5rOGxYTUlWQmpsSzdGd3hZLWhlYzVRQjNpYk1IaDFJbGhkM09ldjdpdW9uWDc4ZlY3T3BwMjFyRmVmTnd3QmlPSHNNdExPR2h2cVNzQ0JZNVYtMmU3LQ?oc=5\" target=\"_blank\">Broxton PD: Beware of scammers posing as Georgia Power representatives</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Douglas Now</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-31T08:52:42+00:00"
+        "collected_at": "2026-12-31T17:39:44+00:00"
       }
     },
     {
