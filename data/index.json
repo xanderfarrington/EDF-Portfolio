@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-31T17:39:55+00:00",
+  "last_updated": "2026-12-31T23:01:58+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 155,
-      "new_mentions_this_run": 2,
+      "new_mentions_this_run": 3,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -27,7 +27,7 @@
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
       "count": 854,
-      "new_mentions_this_run": 23,
+      "new_mentions_this_run": 21,
       "latest_mention": {
         "id": "eff4fc4392d975d4",
         "title": "Fenn Church Files Alabama Supreme Court Brief as Alabama Power Seeks 14 Acres of His Land - Energy News Beat",
@@ -69,7 +69,7 @@
       "slug": "crane-restart",
       "file": "data/companies/crane-restart.json",
       "count": 121,
-      "new_mentions_this_run": 3,
+      "new_mentions_this_run": 0,
       "latest_mention": {
         "id": "ec82a277a38a19e4",
         "title": "Sky View 21 | Testing starts at Crane Clean Energy Center - WHP Harrisburg",
@@ -111,7 +111,7 @@
       "slug": "energy-dominance-financing",
       "file": "data/companies/energy-dominance-financing.json",
       "count": 77,
-      "new_mentions_this_run": 2,
+      "new_mentions_this_run": 1,
       "latest_mention": {
         "id": "6fafa278a3b282d6",
         "title": "Bridging Regional Grids: DOE's Energy Dominance Financing Commits $2.8B for 106-Mile Wyoming Intertie Transmission Project - TD World",
