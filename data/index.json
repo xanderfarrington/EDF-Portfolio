@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T23:16:47+00:00",
+  "last_updated": "2026-12-31T00:49:03+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 851,
+      "count": 853,
       "new_mentions_this_run": 22,
       "latest_mention": {
-        "id": "58579543ea9bf1f1",
-        "title": "Fenn Church seeks oral arguments as Alabama Power warns of shrinking construction timeline - WBMA",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWC12ck1kcWZSOGJCd29pSVV2TWo5YnFFNHVQb2J1YnZxRUVyNmNGVEFxaDFCQ3VQbmFPeF81cEN2NkZWSnBhdlE2NjBlVjhpQXpMbnAyV05iUjIza1lBWkFtM0NUYkVKUGFaT1lwWlZqMW82Y3lVSkUzaW9xYkN5WHROeE9jMXRJeUpIVUhLYWpMMnF0WS04dkFGR0pmb05FQnNJcnlhNFBMSlhmVE05ZGhsQTRMelNZc0hzWjN3?oc=5",
+        "id": "eff4fc4392d975d4",
+        "title": "Fenn Church Files Alabama Supreme Court Brief as Alabama Power Seeks 14 Acres of His Land - Energy News Beat",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeTBjMWprWU5fdklGMUdBTEx1eUhjekZPcFhqdjFzMXdjWHpiSDI2NUR1aDVOM2JUczBZeFRnRXpQZjlwUXNoYzdsY0pwUFB4a3hzNzE4UHNqamd1bEJKMV82RHRVaDlQVDNDYnlzc1BaSnZva3dHcXFaMFFjTnNwMnlFT3ZKa1I5MU5fbklLU1d3SExlMG9rRzNTZEJPUnF0V19WZDBOa3FfQ3ItWnlIeENLSXllVjZ0THRSWEZ0Zw?oc=5",
         "domain": "news.google.com",
-        "source": "WBMA",
+        "source": "Energy News Beat",
         "language": "English",
-        "published_at": "2026-12-30T21:13:15+00:00",
-        "summary": "Fenn Church seeks oral arguments as Alabama Power warns of shrinking construction timeline WBMA",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQWC12ck1kcWZSOGJCd29pSVV2TWo5YnFFNHVQb2J1YnZxRUVyNmNGVEFxaDFCQ3VQbmFPeF81cEN2NkZWSnBhdlE2NjBlVjhpQXpMbnAyV05iUjIza1lBWkFtM0NUYkVKUGFaT1lwWlZqMW82Y3lVSkUzaW9xYkN5WHROeE9jMXRJeUpIVUhLYWpMMnF0WS04dkFGR0pmb05FQnNJcnlhNFBMSlhmVE05ZGhsQTRMelNZc0hzWjN3?oc=5\" target=\"_blank\">Fenn Church seeks oral arguments as Alabama Power warns of shrinking construction timeline</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WBMA</font>",
+        "published_at": "2026-12-31T00:31:33+00:00",
+        "summary": "Fenn Church Files Alabama Supreme Court Brief as Alabama Power Seeks 14 Acres of His Land Energy News Beat",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQeTBjMWprWU5fdklGMUdBTEx1eUhjekZPcFhqdjFzMXdjWHpiSDI2NUR1aDVOM2JUczBZeFRnRXpQZjlwUXNoYzdsY0pwUFB4a3hzNzE4UHNqamd1bEJKMV82RHRVaDlQVDNDYnlzc1BaSnZva3dHcXFaMFFjTnNwMnlFT3ZKa1I5MU5fbklLU1d3SExlMG9rRzNTZEJPUnF0V19WZDBOa3FfQ3ItWnlIeENLSXllVjZ0THRSWEZ0Zw?oc=5\" target=\"_blank\">Fenn Church Files Alabama Supreme Court Brief as Alabama Power Seeks 14 Acres of His Land</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Energy News Beat</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-30T23:16:20+00:00"
+        "collected_at": "2026-12-31T00:48:36+00:00"
       }
     },
     {
