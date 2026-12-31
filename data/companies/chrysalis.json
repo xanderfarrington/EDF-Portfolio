@@ -2,9 +2,9 @@
   "company": "Chrysalis",
   "slug": "chrysalis",
   "query": "\"Chrysalis\" energy",
-  "last_updated": "2026-12-31T00:48:42+00:00",
+  "last_updated": "2026-12-31T08:52:31+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 50,
+  "count": 51,
   "mentions": [
     {
       "id": "98b6ab9f184e9938",
@@ -201,6 +201,20 @@
       "image": null,
       "source_api": "google_news_rss",
       "collected_at": "2026-12-24T19:44:33+00:00"
+    },
+    {
+      "id": "2fac9caa11443497",
+      "title": "SHINE Raises More Than $300 Million From Leading Institutional Investors to Accelerate Commercial Fusion Technology - Eastern Progress",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ3ZsY1ZpZF96anlTNXQzTEZSSlF3VU5iOWZMLUhrNS1PN0FRc0dDY0Z4VXJsODdIUmpETzN0aGlSNkZ4OTB0am55dFBPNXA4RWhuV2xfQlZub0N3d2JnY2VzM3Mta21vZXp6V0NwQlZFTklFTTdDRzMzY1R2ak1BeVVvcDRvcFA2UThIR3luT3E2YS1Gc1A5V3dSR1FROFMxRGZmakRjNlM0MkV6YnV1QTVvR1RXcmJlbWZpOWJySEh2WjVCWUtRcTNscnNqbWFkMVViOHloNVVTWFdsb1NGSWlVbzJza3BuQnNaRnpGX1M3TUE3dXFvcmk0bkd3SnZtTkE2OFN5NG4tRGtvRF9EUmxVdVF6UVBmd0I0STlMR2lnQQ?oc=5",
+      "domain": "news.google.com",
+      "source": "Eastern Progress",
+      "language": "English",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "summary": "SHINE Raises More Than $300 Million From Leading Institutional Investors to Accelerate Commercial Fusion Technology Eastern Progress",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiogJBVV95cUxQQ3ZsY1ZpZF96anlTNXQzTEZSSlF3VU5iOWZMLUhrNS1PN0FRc0dDY0Z4VXJsODdIUmpETzN0aGlSNkZ4OTB0am55dFBPNXA4RWhuV2xfQlZub0N3d2JnY2VzM3Mta21vZXp6V0NwQlZFTklFTTdDRzMzY1R2ak1BeVVvcDRvcFA2UThIR3luT3E2YS1Gc1A5V3dSR1FROFMxRGZmakRjNlM0MkV6YnV1QTVvR1RXcmJlbWZpOWJySEh2WjVCWUtRcTNscnNqbWFkMVViOHloNVVTWFdsb1NGSWlVbzJza3BuQnNaRnpGX1M3TUE3dXFvcmk0bkd3SnZtTkE2OFN5NG4tRGtvRF9EUmxVdVF6UVBmd0I0STlMR2lnQQ?oc=5\" target=\"_blank\">SHINE Raises More Than $300 Million From Leading Institutional Investors to Accelerate Commercial Fusion Technology</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eastern Progress</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-31T08:52:31+00:00"
     },
     {
       "id": "4ec190af979325c9",

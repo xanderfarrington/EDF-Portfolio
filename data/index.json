@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-31T00:49:03+00:00",
+  "last_updated": "2026-12-31T08:52:53+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 155,
-      "new_mentions_this_run": 4,
+      "new_mentions_this_run": 3,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -26,8 +26,8 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 853,
-      "new_mentions_this_run": 22,
+      "count": 854,
+      "new_mentions_this_run": 18,
       "latest_mention": {
         "id": "eff4fc4392d975d4",
         "title": "Fenn Church Files Alabama Supreme Court Brief as Alabama Power Seeks 14 Acres of His Land - Energy News Beat",
@@ -47,8 +47,8 @@
       "name": "Chrysalis",
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
-      "count": 50,
-      "new_mentions_this_run": 4,
+      "count": 51,
+      "new_mentions_this_run": 5,
       "latest_mention": {
         "id": "98b6ab9f184e9938",
         "title": "AGL teams up with ART and Morrison to fund over 2 GW - energynews.pro",
@@ -89,21 +89,21 @@
       "name": "Georgia Power Company",
       "slug": "georgia-power-company",
       "file": "data/companies/georgia-power-company.json",
-      "count": 1182,
+      "count": 1183,
       "new_mentions_this_run": 22,
       "latest_mention": {
-        "id": "fd108a796c34f660",
-        "title": "Georgia Power begins condemnation for data center - mymcr.net",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ2wtOVBYOWRWeDVoLVk4eVVLdjlfUTBzVHBqWkFmTVFSZ2IzTnA2eF9MbXhxZmx1a1JqZkdjMXVtRDdndmlyWklmN0VoY1RCOEVST3dYdmdQZ01lZUU4aE1mVHhjNnNnaWxuWU5HQmdPdmFuR281UG5zZGNYdktUSFFhd3kxSUhOOHlVZGxjeERkS1NJTzlMVlRDTXFacXJMQ3d3YzB4UlVWNXBsZXQ1QjBTeTA5ay02NDdLV2NSeHZKSFNt?oc=5",
+        "id": "21c013d8a8f717d0",
+        "title": "Georgia Power Outages — 1,114 Without Power - Electric Choice",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OZ0M0cGFNNTJULVpRVXExQTJDeWJsWWFxSDRhY3lXdmtLRzZ0WnhEQjNMMjZaU0JmTUFMMFlpMEJGS09vbFFYV2VQc1I5UGxmSFlVWEVRcV9KYlE?oc=5",
         "domain": "news.google.com",
-        "source": "mymcr.net",
+        "source": "Electric Choice",
         "language": "English",
-        "published_at": "2026-12-30T18:33:00+00:00",
-        "summary": "Georgia Power begins condemnation for data center mymcr.net",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ2wtOVBYOWRWeDVoLVk4eVVLdjlfUTBzVHBqWkFmTVFSZ2IzTnA2eF9MbXhxZmx1a1JqZkdjMXVtRDdndmlyWklmN0VoY1RCOEVST3dYdmdQZ01lZUU4aE1mVHhjNnNnaWxuWU5HQmdPdmFuR281UG5zZGNYdktUSFFhd3kxSUhOOHlVZGxjeERkS1NJTzlMVlRDTXFacXJMQ3d3YzB4UlVWNXBsZXQ1QjBTeTA5ay02NDdLV2NSeHZKSFNt?oc=5\" target=\"_blank\">Georgia Power begins condemnation for data center</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">mymcr.net</font>",
+        "published_at": "2026-12-30T20:00:21+00:00",
+        "summary": "Georgia Power Outages — 1,114 Without Power Electric Choice",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OZ0M0cGFNNTJULVpRVXExQTJDeWJsWWFxSDRhY3lXdmtLRzZ0WnhEQjNMMjZaU0JmTUFMMFlpMEJGS09vbFFYV2VQc1I5UGxmSFlVWEVRcV9KYlE?oc=5\" target=\"_blank\">Georgia Power Outages — 1,114 Without Power</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Electric Choice</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-30T23:16:36+00:00"
+        "collected_at": "2026-12-31T08:52:42+00:00"
       }
     },
     {

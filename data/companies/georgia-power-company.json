@@ -2,10 +2,24 @@
   "company": "Georgia Power Company",
   "slug": "georgia-power-company",
   "query": "\"Georgia Power\" OR \"Georgia Power Company\"",
-  "last_updated": "2026-12-31T00:48:53+00:00",
+  "last_updated": "2026-12-31T08:52:42+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 1182,
+  "count": 1183,
   "mentions": [
+    {
+      "id": "21c013d8a8f717d0",
+      "title": "Georgia Power Outages — 1,114 Without Power - Electric Choice",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OZ0M0cGFNNTJULVpRVXExQTJDeWJsWWFxSDRhY3lXdmtLRzZ0WnhEQjNMMjZaU0JmTUFMMFlpMEJGS09vbFFYV2VQc1I5UGxmSFlVWEVRcV9KYlE?oc=5",
+      "domain": "news.google.com",
+      "source": "Electric Choice",
+      "language": "English",
+      "published_at": "2026-12-30T20:00:21+00:00",
+      "summary": "Georgia Power Outages — 1,114 Without Power Electric Choice",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OZ0M0cGFNNTJULVpRVXExQTJDeWJsWWFxSDRhY3lXdmtLRzZ0WnhEQjNMMjZaU0JmTUFMMFlpMEJGS09vbFFYV2VQc1I5UGxmSFlVWEVRcV9KYlE?oc=5\" target=\"_blank\">Georgia Power Outages — 1,114 Without Power</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Electric Choice</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2026-12-31T08:52:42+00:00"
+    },
     {
       "id": "fd108a796c34f660",
       "title": "Georgia Power begins condemnation for data center - mymcr.net",
