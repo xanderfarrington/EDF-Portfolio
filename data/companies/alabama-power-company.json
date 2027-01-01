@@ -2,10 +2,24 @@
   "company": "Alabama Power Company",
   "slug": "alabama-power-company",
   "query": "\"Alabama Power\" OR \"Alabama Power Company\"",
-  "last_updated": "2027-01-01T14:21:01+00:00",
+  "last_updated": "2027-01-01T21:55:05+00:00",
   "archive_policy": "append_only_no_deletion",
-  "count": 855,
+  "count": 856,
   "mentions": [
+    {
+      "id": "4fae919e2153b87a",
+      "title": "‘The entire state is watching’ — Country music star John Rich prods… - 1819 News",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONDlrUVdEaHVpT0NHaXpTZkVGTGhSMFVXYnh5RnlCUjlFX2d5Z0R3c3JKYnY3VlJXeTVEeWRERHlqX0lKcXBVOE43c19LSk83bHJmQ2hUWFlqSWRYb0ZVYlVkbkZxRTFQUUt0UGhnaDc2RUlKSFFzcXF4Y0RSdlJjRko3QXJLQXkzMjVQNXB4QVZKemxScUpJY2szMGpmbHJkQk8zRkw3R3dydzFKSzZpSFoyajJqMVdzMUhhWUE5M0VQRk9EXzl3T2gya2lvWGdtaDZCRmdaazRaU21iOFJXVw?oc=5",
+      "domain": "news.google.com",
+      "source": "1819 News",
+      "language": "English",
+      "published_at": "2027-01-01T20:08:43+00:00",
+      "summary": "‘The entire state is watching’ — Country music star John Rich prods… 1819 News",
+      "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxONDlrUVdEaHVpT0NHaXpTZkVGTGhSMFVXYnh5RnlCUjlFX2d5Z0R3c3JKYnY3VlJXeTVEeWRERHlqX0lKcXBVOE43c19LSk83bHJmQ2hUWFlqSWRYb0ZVYlVkbkZxRTFQUUt0UGhnaDc2RUlKSFFzcXF4Y0RSdlJjRko3QXJLQXkzMjVQNXB4QVZKemxScUpJY2szMGpmbHJkQk8zRkw3R3dydzFKSzZpSFoyajJqMVdzMUhhWUE5M0VQRk9EXzl3T2gya2lvWGdtaDZCRmdaazRaU21iOFJXVw?oc=5\" target=\"_blank\">‘The entire state is watching’ — Country music star John Rich prods…</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">1819 News</font>",
+      "image": null,
+      "source_api": "google_news_rss",
+      "collected_at": "2027-01-01T21:55:05+00:00"
+    },
     {
       "id": "eff4fc4392d975d4",
       "title": "Fenn Church Files Alabama Supreme Court Brief as Alabama Power Seeks 14 Acres of His Land - Energy News Beat",

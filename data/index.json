@@ -1,12 +1,12 @@
 {
-  "last_updated": "2027-01-01T14:21:28+00:00",
+  "last_updated": "2027-01-01T21:55:32+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 155,
-      "new_mentions_this_run": 0,
+      "new_mentions_this_run": 3,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -26,21 +26,21 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 855,
+      "count": 856,
       "new_mentions_this_run": 21,
       "latest_mention": {
-        "id": "eff4fc4392d975d4",
-        "title": "Fenn Church Files Alabama Supreme Court Brief as Alabama Power Seeks 14 Acres of His Land - Energy News Beat",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeTBjMWprWU5fdklGMUdBTEx1eUhjekZPcFhqdjFzMXdjWHpiSDI2NUR1aDVOM2JUczBZeFRnRXpQZjlwUXNoYzdsY0pwUFB4a3hzNzE4UHNqamd1bEJKMV82RHRVaDlQVDNDYnlzc1BaSnZva3dHcXFaMFFjTnNwMnlFT3ZKa1I5MU5fbklLU1d3SExlMG9rRzNTZEJPUnF0V19WZDBOa3FfQ3ItWnlIeENLSXllVjZ0THRSWEZ0Zw?oc=5",
+        "id": "4fae919e2153b87a",
+        "title": "‘The entire state is watching’ — Country music star John Rich prods… - 1819 News",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONDlrUVdEaHVpT0NHaXpTZkVGTGhSMFVXYnh5RnlCUjlFX2d5Z0R3c3JKYnY3VlJXeTVEeWRERHlqX0lKcXBVOE43c19LSk83bHJmQ2hUWFlqSWRYb0ZVYlVkbkZxRTFQUUt0UGhnaDc2RUlKSFFzcXF4Y0RSdlJjRko3QXJLQXkzMjVQNXB4QVZKemxScUpJY2szMGpmbHJkQk8zRkw3R3dydzFKSzZpSFoyajJqMVdzMUhhWUE5M0VQRk9EXzl3T2gya2lvWGdtaDZCRmdaazRaU21iOFJXVw?oc=5",
         "domain": "news.google.com",
-        "source": "Energy News Beat",
+        "source": "1819 News",
         "language": "English",
-        "published_at": "2026-12-31T00:31:33+00:00",
-        "summary": "Fenn Church Files Alabama Supreme Court Brief as Alabama Power Seeks 14 Acres of His Land Energy News Beat",
-        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQeTBjMWprWU5fdklGMUdBTEx1eUhjekZPcFhqdjFzMXdjWHpiSDI2NUR1aDVOM2JUczBZeFRnRXpQZjlwUXNoYzdsY0pwUFB4a3hzNzE4UHNqamd1bEJKMV82RHRVaDlQVDNDYnlzc1BaSnZva3dHcXFaMFFjTnNwMnlFT3ZKa1I5MU5fbklLU1d3SExlMG9rRzNTZEJPUnF0V19WZDBOa3FfQ3ItWnlIeENLSXllVjZ0THRSWEZ0Zw?oc=5\" target=\"_blank\">Fenn Church Files Alabama Supreme Court Brief as Alabama Power Seeks 14 Acres of His Land</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Energy News Beat</font>",
+        "published_at": "2027-01-01T20:08:43+00:00",
+        "summary": "‘The entire state is watching’ — Country music star John Rich prods… 1819 News",
+        "raw_summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxONDlrUVdEaHVpT0NHaXpTZkVGTGhSMFVXYnh5RnlCUjlFX2d5Z0R3c3JKYnY3VlJXeTVEeWRERHlqX0lKcXBVOE43c19LSk83bHJmQ2hUWFlqSWRYb0ZVYlVkbkZxRTFQUUt0UGhnaDc2RUlKSFFzcXF4Y0RSdlJjRko3QXJLQXkzMjVQNXB4QVZKemxScUpJY2szMGpmbHJkQk8zRkw3R3dydzFKSzZpSFoyajJqMVdzMUhhWUE5M0VQRk9EXzl3T2gya2lvWGdtaDZCRmdaazRaU21iOFJXVw?oc=5\" target=\"_blank\">‘The entire state is watching’ — Country music star John Rich prods…</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">1819 News</font>",
         "image": null,
         "source_api": "google_news_rss",
-        "collected_at": "2026-12-31T00:48:36+00:00"
+        "collected_at": "2027-01-01T21:55:05+00:00"
       }
     },
     {
@@ -48,7 +48,7 @@
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
       "count": 51,
-      "new_mentions_this_run": 0,
+      "new_mentions_this_run": 4,
       "latest_mention": {
         "id": "98b6ab9f184e9938",
         "title": "AGL teams up with ART and Morrison to fund over 2 GW - energynews.pro",
