@@ -1,12 +1,12 @@
 {
-  "last_updated": "2027-01-01T04:57:25+00:00",
+  "last_updated": "2027-01-01T14:21:28+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 155,
-      "new_mentions_this_run": 3,
+      "new_mentions_this_run": 0,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -26,7 +26,7 @@
       "name": "Alabama Power Company",
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
-      "count": 854,
+      "count": 855,
       "new_mentions_this_run": 21,
       "latest_mention": {
         "id": "eff4fc4392d975d4",
@@ -48,7 +48,7 @@
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
       "count": 51,
-      "new_mentions_this_run": 5,
+      "new_mentions_this_run": 0,
       "latest_mention": {
         "id": "98b6ab9f184e9938",
         "title": "AGL teams up with ART and Morrison to fund over 2 GW - energynews.pro",
