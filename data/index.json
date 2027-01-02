@@ -1,12 +1,12 @@
 {
-  "last_updated": "2027-01-02T02:22:35+00:00",
+  "last_updated": "2027-01-02T11:01:24+00:00",
   "companies": [
     {
       "name": "AEP Transmission",
       "slug": "aep-transmission",
       "file": "data/companies/aep-transmission.json",
       "count": 155,
-      "new_mentions_this_run": 3,
+      "new_mentions_this_run": 2,
       "latest_mention": {
         "id": "8e6eacf3c148d26e",
         "title": "American Electric Power Company (AEP) Stock Price, News & Analysis - StockTitan",
@@ -27,7 +27,7 @@
       "slug": "alabama-power-company",
       "file": "data/companies/alabama-power-company.json",
       "count": 856,
-      "new_mentions_this_run": 21,
+      "new_mentions_this_run": 0,
       "latest_mention": {
         "id": "4fae919e2153b87a",
         "title": "‘The entire state is watching’ — Country music star John Rich prods… - 1819 News",
@@ -48,7 +48,7 @@
       "slug": "chrysalis",
       "file": "data/companies/chrysalis.json",
       "count": 51,
-      "new_mentions_this_run": 4,
+      "new_mentions_this_run": 3,
       "latest_mention": {
         "id": "98b6ab9f184e9938",
         "title": "AGL teams up with ART and Morrison to fund over 2 GW - energynews.pro",
